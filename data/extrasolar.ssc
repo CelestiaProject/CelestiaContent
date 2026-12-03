@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2019-2026 Thomas W. Tarrants
 # SPDX-License-Identifier: CC-BY-4.0
-# This .ssc file was created by Thomas Tarrants on 23/Oct/2026.
+# This .ssc file was created by Thomas Tarrants on 28/Nov/2026.
 # You can contact me for any reason at e-mail: twtarrants@gmail.com.
 # 
 # In cases where a transiting planet's radius has not been explicitly stated, it has been estimated from
@@ -1068,20 +1068,20 @@
 	Oblateness 0.07
 	EllipticalOrbit
 	{
-		Epoch 2461698.49998843
+		Epoch 2458849.5
 		Period 25
-		SemiMajorAxis 10.4
-		Eccentricity 0.57
-		Inclination 77.58572
-		AscendingNode 143.85877
-		ArgOfPericenter 101.69153
-		MeanAnomaly 204.61283
+		SemiMajorAxis 9.36
+		Eccentricity 0.574
+		Inclination 93.67287
+		AscendingNode 138.60666
+		ArgOfPericenter 97.8315
+		MeanAnomaly 232.53389
 	}
 	UniformRotation
 	{
 		Period 4.707832
-		Inclination 77.58572
-		AscendingNode 143.85877
+		Inclination 93.67287
+		AscendingNode 138.60666
 	}
 	InfoURL "https://arxiv.org/abs/1508.03084"
 }
@@ -1970,25 +1970,25 @@
 	NightTexture "exo-class4night.*"
 	Color [ 0 0.36 1 ]
 	GeomAlbedo 0.05
-	Mass 1147.317
-	Radius 70954
+	Mass 1557.301
+	Radius 70587
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2455197.4
-		Period 24.3
-		SemiMajorAxis 8.996
-		Eccentricity 0.015
-		Inclination 110.53718
-		AscendingNode 334.69145
-		ArgOfPericenter 94.01038
+		Period 24.1
+		SemiMajorAxis 9
+		Eccentricity 0.01
+		Inclination 14.13377
+		AscendingNode 87.5155
+		ArgOfPericenter 182.39604
 		MeanAnomaly 353.2
 	}
 	UniformRotation
 	{
-		Period 5.963419
-		Inclination 110.53718
-		AscendingNode 334.69145
+		Period 5.050246
+		Inclination 14.13377
+		AscendingNode 87.5155
 	}
 	InfoURL "https://arxiv.org/abs/2302.05420"
 }
@@ -2898,15 +2898,15 @@
 		Period 0.20314853
 		SemiMajorAxis 0.3
 		Eccentricity 0.4
-		Inclination 90.94931
-		AscendingNode 86.36451
-		ArgOfPericenter 143.91665
+		Inclination 94.45931
+		AscendingNode 240.46204
+		ArgOfPericenter 347.11539
 	}
 	UniformRotation
 	{
 		Period 870.781191
-		Inclination 90.94931
-		AscendingNode 86.36451
+		Inclination 94.45931
+		AscendingNode 240.46204
 	}
 	InfoURL "https://arxiv.org/abs/2006.14393"
 }
@@ -2917,24 +2917,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 206.581
-	Radius 63878
+	Mass 247.897
+	Radius 65368
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2457915.3
-		Period 4.47364819
-		SemiMajorAxis 2.36
-		Eccentricity 0.05
-		Inclination 90.94931
-		AscendingNode 86.36451
-		ArgOfPericenter 241.87665
+		Period 4.483
+		SemiMajorAxis 2.35
+		Eccentricity 0.065
+		Inclination 94.45931
+		AscendingNode 240.46204
+		ArgOfPericenter 85.07539
 	}
 	UniformRotation
 	{
-		Period 15.15495
-		Inclination 90.94931
-		AscendingNode 86.36451
+		Period 13.723974
+		Inclination 94.45931
+		AscendingNode -119.53796
 	}
 	InfoURL "https://arxiv.org/abs/1412.6591"
 }
@@ -4551,6 +4551,34 @@
 	InfoURL "https://arxiv.org/abs/0905.1921"
 }
 
+"DEL Eri b:b" "HIP 17378"
+{
+	Class "planet"
+	Texture "exo-class2.*"
+	Color [ 0.98 0.97 1 ]
+	GeomAlbedo 0.75
+	Mass 1687.605
+	Radius 70409
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 2.127
+		SemiMajorAxis 1.83
+		Eccentricity 0.92
+		Inclination 61.02438
+		AscendingNode 322.18852
+		ArgOfPericenter 104.11994
+	}
+	UniformRotation
+	{
+		Period 4.834236
+		Inclination 61.02438
+		AscendingNode -37.81148
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "Delorme 1 b:2MASS J01033563-5515561 b:b" "2MASS J01033563-5515561"
 {
 	Class "planet"
@@ -5141,24 +5169,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 3626.286
-	Radius 67007
+	Mass 3400.636
+	Radius 67411
 	Oblateness 0.07
 	EllipticalOrbit
 	{
 		Epoch 2457386.1
-		Period 1.61144422
+		Period 1.57672827
 		SemiMajorAxis 1.2
-		Eccentricity 0.318
-		Inclination 36.72833
-		AscendingNode 21.86441
-		ArgOfPericenter 78.03401
+		Eccentricity 0.319
+		Inclination 45.55139
+		AscendingNode 7.70797
+		ArgOfPericenter 83.91808
 	}
 	UniformRotation
 	{
-		Period 3.188716
-		Inclination 36.72833
-		AscendingNode 21.86441
+		Period 3.302133
+		Inclination 45.55139
+		AscendingNode 7.70797
 	}
 	InfoURL "https://arxiv.org/abs/2410.05654"
 }
@@ -6280,15 +6308,15 @@
 		Period 0.00952717
 		SemiMajorAxis 0.032
 		Eccentricity 0.04
-		Inclination 23.3763
-		AscendingNode 34.83443
-		ArgOfPericenter 119.42541
+		Inclination 60.8749
+		AscendingNode 148.60216
+		ArgOfPericenter 18.32879
 	}
 	UniformRotation
 	{
 		Period 82.720992
-		Inclination 23.3763
-		AscendingNode 34.83443
+		Inclination 60.8749
+		AscendingNode 148.60216
 	}
 	InfoURL "https://arxiv.org/abs/1906.04644"
 }
@@ -6298,24 +6326,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 301.926
-	Radius 66781
+	Mass 312.096
+	Radius 66998
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2457301
+		Epoch 2457519.1
 		Period 6.306
 		SemiMajorAxis 2.424
 		Eccentricity 0.179
-		Inclination 23.3763
-		AscendingNode 34.83443
-		ArgOfPericenter 248.42541
+		Inclination 60.8749
+		AscendingNode 148.60216
+		ArgOfPericenter 173.60035
 	}
 	UniformRotation
 	{
-		Period 12.328142
-		Inclination 23.3763
-		AscendingNode 34.83443
+		Period 12.10795
+		Inclination 60.8749
+		AscendingNode 148.60216
 	}
 	InfoURL "https://arxiv.org/abs/1003.3488"
 }
@@ -6477,7 +6505,7 @@
 	}
 	UniformRotation
 	{
-		Period 10.395549
+		Period 10.395348
 		Inclination 82.46069
 		AscendingNode 90.5973
 	}
@@ -6838,24 +6866,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 962.984
-	Radius 70942
+	Mass 736.063
+	Radius 70609
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2458089.4
-		Period 1.90469541
-		SemiMajorAxis 1.138
+		Epoch 2457932.3
+		Period 1.9028063
+		SemiMajorAxis 1.154
 		Eccentricity 0.0826
-		Inclination 24.1513
-		AscendingNode 89.96071
-		ArgOfPericenter 131.16521
+		Inclination 150.78077
+		AscendingNode 306.77397
+		ArgOfPericenter 281.05625
 	}
 	UniformRotation
 	{
-		Period 6.559561
-		Inclination 24.1513
-		AscendingNode 89.96071
+		Period 7.592099
+		Inclination 150.78077
+		AscendingNode 306.77397
 	}
 	InfoURL "https://arxiv.org/abs/1111.2623"
 }
@@ -6874,17 +6902,17 @@
 		Period 17.79603012
 		SemiMajorAxis 5.04
 		Eccentricity 0.217
-		Inclination 24.1513
-		AscendingNode 89.96071
-		ArgOfPericenter 226.56521
+		Inclination 150.78077
+		AscendingNode 306.77397
+		ArgOfPericenter 28.3292
 	}
 	UniformRotation
 	{
 		Period 7.189467
-		Inclination 24.1513
-		AscendingNode 89.96071
+		Inclination 150.78077
+		AscendingNode 306.77397
 	}
-	InfoURL "https://arxiv.org/abs/1906.04644v1"
+	InfoURL "https://arxiv.org/abs/1111.2623"
 }
 
 "GJ 3222 Aab:b" "GJ 3222 Aa"
@@ -6929,15 +6957,15 @@
 		Epoch 2459945.5
 		Period 0.66201232
 		SemiMajorAxis 0.657
-		Inclination 70.46385
-		AscendingNode 326.85671
-		ArgOfPericenter 281.06893
+		Inclination 102.77156
+		AscendingNode 312.00144
+		ArgOfPericenter 284.09368
 	}
 	UniformRotation
 	{
 		Period 22.790751
-		Inclination 70.46385
-		AscendingNode 326.85671
+		Inclination 102.77156
+		AscendingNode 312.00144
 	}
 	InfoURL "https://arxiv.org/abs/2306.04419"
 }
@@ -6947,24 +6975,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 797.719
-	Radius 70749
+	Mass 734.156
+	Radius 70604
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2456293.5
-		Period 10.32443532
-		SemiMajorAxis 4.11
-		Eccentricity 0.227
-		Inclination 70.46385
-		AscendingNode 326.85671
-		ArgOfPericenter 204.86554
+		Epoch 2454627.9
+		Period 10.31293634
+		SemiMajorAxis 4.062
+		Eccentricity 0.228
+		Inclination 102.77156
+		AscendingNode 312.00144
+		ArgOfPericenter 221.06833
 	}
 	UniformRotation
 	{
-		Period 7.267026
-		Inclination 70.46385
-		AscendingNode 326.85671
+		Period 7.602813
+		Inclination 102.77156
+		AscendingNode 312.00144
 	}
 	InfoURL "https://arxiv.org/abs/1307.7640"
 }
@@ -7807,6 +7835,34 @@
 	InfoURL "https://arxiv.org/abs/1906.04644"
 }
 
+"Gliese 393 c:c" "HIP 51317"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 19.069
+	Radius 28302
+	Oblateness 0.03
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 2.003
+		SemiMajorAxis 1.22
+		Eccentricity 0.84
+		Inclination 67.4882
+		AscendingNode 344.06209
+		ArgOfPericenter 275.43815
+	}
+	UniformRotation
+	{
+		Period 16.314088
+		Inclination 67.4882
+		AscendingNode 344.06209
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "GJ 3942 b:b" "HIP 79126"
 {
 	Class "planet"
@@ -8276,6 +8332,31 @@
 	InfoURL "https://arxiv.org/abs/2412.08863"
 }
 
+"HD 101581 d:TOI-6276.03:d" "HIP 56998"
+{
+	Class "planet"
+	Texture "rocky.*"
+	GeomAlbedo 0.11
+	Radius 6562
+	EllipticalOrbit
+	{
+		Epoch 2460018.572448
+		Period 0.02154927
+		SemiMajorAxis 0.06719
+		Inclination 112.3026
+		AscendingNode 173.7596
+		ArgOfPericenter 43.12539
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 112.3026
+		AscendingNode 173.7596
+	}
+	LunarLambert 1.0
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "Awohali:Gliese 436 b:TOI-1796.01:b" "HIP 57087"
 {
 	Class "planet"
@@ -8362,24 +8443,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 1048.794
-	Radius 70968
+	Mass 1010.021
+	Radius 70961
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2454313
-		Period 9.47022587
-		SemiMajorAxis 3.53
-		Eccentricity 0.146
-		Inclination 121.45553
-		AscendingNode 39.77969
-		ArgOfPericenter 165.76758
+		Epoch 2456737.9
+		Period 9.48555784
+		SemiMajorAxis 3.496
+		Eccentricity 0.138
+		Inclination 118.5233
+		AscendingNode 37.41674
+		ArgOfPericenter 164.02234
 	}
 	UniformRotation
 	{
-		Period 6.261922
-		Inclination 121.45553
-		AscendingNode 39.77969
+		Period 6.39157
+		Inclination 118.5233
+		AscendingNode 37.41674
 	}
 	InfoURL "https://iopscience.iop.org/article/10.3847/1538-3881/ac8e05"
 }
@@ -8492,27 +8573,26 @@
 "Gliese 508.2 b:b" "HIP 65143"
 {
 	Class "planet"
-	Texture "exo-class1.*"
-	Color [ 0.96 0.96 1 ]
-	GeomAlbedo 0.75
-	Mass 1906.899
-	Radius 70072
+	Texture "neptunelike.*"
+	GeomAlbedo 0.45
+	Mass 1854.459
+	Radius 70156
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2460676.5
-		Period 14.51060917
-		SemiMajorAxis 4.85
-		Eccentricity 0.27
-		Inclination 124.02774
-		AscendingNode 71.38593
-		ArgOfPericenter 189.38315
+		Epoch 2450762.8
+		Period 23.52306639
+		SemiMajorAxis 6.661
+		Eccentricity 0.53
+		Inclination 110.66447
+		AscendingNode 86.52311
+		ArgOfPericenter 142.30413
 	}
 	UniformRotation
 	{
-		Period 4.5234
-		Inclination 124.02774
-		AscendingNode 71.38593
+		Period 4.592541
+		Inclination 110.66447
+		AscendingNode 86.52311
 	}
 	InfoURL "https://arxiv.org/abs/2507.15516v1"
 }
@@ -8871,24 +8951,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 81.997
-	Radius 53636
-	Oblateness 0.06
+	Mass 265.377
+	Radius 65879
+	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2454832.5
-		Period 1.64298426
-		SemiMajorAxis 1.112
-		Eccentricity 0.083
-		Inclination 51.37827
-		AscendingNode 36.57367
-		ArgOfPericenter 241.06974
+		Epoch 2457762.2
+		Period 1.64353183
+		SemiMajorAxis 1.116
+		Eccentricity 0.118
+		Inclination 133.36543
+		AscendingNode 133.32219
+		ArgOfPericenter 281.23522
 	}
 	UniformRotation
 	{
-		Period 18.526582
-		Inclination 51.37827
-		AscendingNode 36.57367
+		Period 13.224637
+		Inclination 133.36543
+		AscendingNode 133.32219
 	}
 	InfoURL "https://arxiv.org/abs/0912.2730"
 }
@@ -9012,15 +9092,15 @@
 		Period 0.00985626
 		SemiMajorAxis 0.039
 		Eccentricity 0.192
-		Inclination 63.67836
-		AscendingNode 207.08705
-		ArgOfPericenter 23.2166
+		Inclination 63.01791
+		AscendingNode 329.15104
+		ArgOfPericenter 330.60318
 	}
 	UniformRotation
 	{
 		Period 70.662117
-		Inclination 63.67836
-		AscendingNode 207.08705
+		Inclination 63.01791
+		AscendingNode 329.15104
 	}
 	InfoURL "https://arxiv.org/abs/1206.7118"
 }
@@ -9028,9 +9108,9 @@
 "Gliese 676 Ae:e" "Gliese 676 A"
 {
 	Class "planet"
-	Texture "exo-class2.*"
-	Color [ 0.98 0.97 1 ]
-	GeomAlbedo 0.75
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
 	Mass 6.674
 	Radius 15750
 	EllipticalOrbit
@@ -9039,15 +9119,15 @@
 		Period 0.0971937
 		SemiMajorAxis 0.181
 		Eccentricity 0.152
-		Inclination 63.67836
-		AscendingNode 207.08705
-		ArgOfPericenter 196.0416
+		Inclination 63.01791
+		AscendingNode 329.15104
+		ArgOfPericenter 143.42818
 	}
 	UniformRotation
 	{
 		Period 747.970948
-		Inclination 63.67836
-		AscendingNode 207.08705
+		Inclination 63.01791
+		AscendingNode 329.15104
 	}
 	InfoURL "https://arxiv.org/abs/1206.7118"
 }
@@ -9058,24 +9138,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 1840.793
-	Radius 70178
+	Mass 1701.272
+	Radius 70389
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2453307.81324911
-		Period 2.87857632
-		SemiMajorAxis 1.735
-		Eccentricity 0.319
-		Inclination 38.76566
-		AscendingNode 233.3605
-		ArgOfPericenter 181.66286
+		Epoch 2455410.4
+		Period 2.88268309
+		SemiMajorAxis 1.737
+		Eccentricity 0.316
+		Inclination 65.46867
+		AscendingNode 339.36734
+		ArgOfPericenter 101.95465
 	}
 	UniformRotation
 	{
-		Period 4.611057
-		Inclination 38.76566
-		AscendingNode 233.3605
+		Period 4.813072
+		Inclination 65.46867
+		AscendingNode 339.36734
 	}
 	InfoURL "https://arxiv.org/abs/1012.1168"
 }
@@ -9086,24 +9166,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 4287.98
-	Radius 65849
+	Mass 2941.074
+	Radius 68245
 	Oblateness 0.07
 	EllipticalOrbit
 	{
-		Epoch 2441945.79257624
-		Period 38.11471595
-		SemiMajorAxis 9.726
-		Eccentricity 0.295
-		Inclination 91.53734
-		AscendingNode 190.99014
-		ArgOfPericenter 290.29038
+		Epoch 2456095.1
+		Period 30.2220397
+		SemiMajorAxis 8.361
+		Eccentricity 0.137
+		Inclination 61.33161
+		AscendingNode 318.55411
+		ArgOfPericenter 299.93261
 	}
 	UniformRotation
 	{
-		Period 2.910836
-		Inclination 91.53734
-		AscendingNode 190.99014
+		Period 3.573518
+		Inclination 61.33161
+		AscendingNode 318.55411
 	}
 	InfoURL "https://arxiv.org/abs/1206.7118"
 }
@@ -9785,24 +9865,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 254.253
-	Radius 65560
+	Mass 298.112
+	Radius 66696
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2457470
-		Period 10.54893908
-		SemiMajorAxis 3.53
-		Eccentricity 0.05
-		Inclination 22.58547
-		AscendingNode 284.27343
-		ArgOfPericenter 311.50176
+		Epoch 2457176.5
+		Period 10.23052704
+		SemiMajorAxis 3.58
+		Eccentricity 0.013
+		Inclination 107.76499
+		AscendingNode 197.65098
+		ArgOfPericenter 288.2712
 	}
 	UniformRotation
 	{
-		Period 13.536248
-		Inclination 22.58547
-		AscendingNode 284.27343
+		Period 12.41369
+		Inclination 107.76499
+		AscendingNode 197.65098
 	}
 	InfoURL "https://arxiv.org/abs/0809.0172"
 }
@@ -9812,24 +9892,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 289.531
-	Radius 66497
+	Mass 295.252
+	Radius 66631
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2453736.5
-		Period 5.2712115
-		SemiMajorAxis 2.39
-		Eccentricity 0.038
-		Inclination 109.78552
-		AscendingNode 143.71715
-		ArgOfPericenter 326.99768
+		Epoch 2457819.5
+		Period 5.26105407
+		SemiMajorAxis 2.338
+		Eccentricity 0.048
+		Inclination 163.98847
+		AscendingNode 131.35907
+		ArgOfPericenter 352.05799
 	}
 	UniformRotation
 	{
-		Period 12.612502
-		Inclination 109.78552
-		AscendingNode 143.71715
+		Period 12.478969
+		Inclination 163.98847
+		AscendingNode 131.35907
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0610179"
 }
@@ -9839,24 +9919,24 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 314.638
-	Radius 67050
+	Mass 300.972
+	Radius 66760
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2456293.5
-		Period 16.39972621
-		SemiMajorAxis 4.95
-		Eccentricity 0.092
-		Inclination 109.78552
-		AscendingNode 143.71715
-		ArgOfPericenter 43.66417
+		Epoch 2454572.5
+		Period 16.07939767
+		SemiMajorAxis 4.926
+		Eccentricity 0.058
+		Inclination 119.75076
+		AscendingNode 145.27436
+		ArgOfPericenter 123.90798
 	}
 	UniformRotation
 	{
-		Period 12.054625
-		Inclination 109.78552
-		AscendingNode 143.71715
+		Period 12.349371
+		Inclination 119.75076
+		AscendingNode 145.27436
 	}
 	InfoURL "https://arxiv.org/abs/1307.5849"
 }
@@ -10491,33 +10571,6 @@
 	InfoURL "https://arxiv.org/abs/2204.13573"
 }
 
-"GJ 9404 b:b" "HIP 60093"
-{
-	Class "planet"
-	Texture "exo-class3.*"
-	Color [ 0.53 0.62 1 ]
-	GeomAlbedo 0.1
-	Mass 11.9
-	Radius 22141
-	EllipticalOrbit
-	{
-		Epoch 2457095.3
-		Period 0.03684764
-		SemiMajorAxis 0.0943
-		Eccentricity 0.49
-		Inclination 55.4142
-		AscendingNode 336.1075
-		ArgOfPericenter 2.81745
-	}
-	UniformRotation
-	{
-		Period 119.102257
-		Inclination 55.4142
-		AscendingNode 336.1075
-	}
-	InfoURL "https://iopscience.iop.org/article/10.3847/2515-5172/acefc5"
-}
-
 "GJ 9452 Ab:Gaia-3 b:Gaia-ASOI-1 b:b" "HIP 66074"
 {
 	Class "planet"
@@ -10529,13 +10582,13 @@
 	Oblateness 0.08
 	EllipticalOrbit
 	{
-		Epoch 2459962.48
-		Period 0.85119781
+		Epoch 2459962.586
+		Period 0.90766872
 		SemiMajorAxis 0.799
-		Eccentricity 0.948
+		Eccentricity 0.9462
 		Inclination 161.0188
 		AscendingNode 55.68343
-		ArgOfPericenter 94.94604
+		ArgOfPericenter 98.14464
 	}
 	UniformRotation
 	{
@@ -10577,15 +10630,14 @@
 "GJ 9522 Ab:TOI-1411.01:b" "GJ 9522 A"
 {
 	Class "planet"
-	Texture "venuslike.*"
-	NightTexture "venuslikenight.*"
+	Texture "rocky.*"
 	GeomAlbedo 0.11
 	Mass 2
-	Radius 8665
+	Radius 7664
 	EllipticalOrbit
 	{
 		Epoch 2458739.4762
-		Period 0.00397546
+		Period 0.0039755
 		SemiMajorAxis 0.023
 		Inclination 65.81083
 		AscendingNode 131.20464
@@ -10597,6 +10649,7 @@
 		Inclination 65.81083
 		AscendingNode 131.20464
 	}
+	LunarLambert 1.0
 	InfoURL "https://arxiv.org/abs/2201.12661"
 }
 
@@ -15164,15 +15217,15 @@
 		Period 1.05051335
 		SemiMajorAxis 1.03
 		Eccentricity 0.36
-		Inclination 66.00331
-		AscendingNode 0.77157
-		ArgOfPericenter 117.11599
+		Inclination 66.00326
+		AscendingNode 0.77012
+		ArgOfPericenter 117.11642
 	}
 	UniformRotation
 	{
 		Period 11.059165
-		Inclination 66.00331
-		AscendingNode 0.77157
+		Inclination 66.00326
+		AscendingNode 0.77012
 	}
 	InfoURL "https://arxiv.org/abs/0704.0917"
 }
@@ -15957,23 +16010,23 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 203.403
-	Radius 63744
+	Mass 270.144
+	Radius 66009
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2456782
 		Period 6.6036961
 		SemiMajorAxis 3.38
-		Inclination 63.43633
-		AscendingNode 18.49642
-		ArgOfPericenter 9.1787
+		Inclination 110.3599
+		AscendingNode 172.63526
+		ArgOfPericenter 160.36035
 	}
 	UniformRotation
 	{
-		Period 15.283308
-		Inclination 63.43633
-		AscendingNode 18.49642
+		Period 13.097107
+		Inclination 110.3599
+		AscendingNode 172.63526
 	}
 	InfoURL "https://arxiv.org/abs/2112.09029"
 }
@@ -16159,7 +16212,7 @@
 	Oblateness 0.07
 	EllipticalOrbit
 	{
-		Epoch 2451544.5
+		Epoch 2461041.5
 		Period 4.05291543
 		SemiMajorAxis 3.5
 		Inclination 24.72098
@@ -17348,16 +17401,16 @@
 		Period 0.87136208
 		SemiMajorAxis 1.02056
 		Eccentricity 0.431
-		Inclination 105.79596
-		AscendingNode 110.74556
-		ArgOfPericenter 12.56306
+		Inclination 140.13505
+		AscendingNode 20.16288
+		ArgOfPericenter 89.68009
 		MeanAnomaly 277.12325
 	}
 	UniformRotation
 	{
 		Period 6.350376
-		Inclination 105.79596
-		AscendingNode 110.74556
+		Inclination 140.13505
+		AscendingNode 20.16288
 	}
 	InfoURL "https://arxiv.org/abs/1310.1994"
 }
@@ -17377,15 +17430,15 @@
 		Period 14.86625599
 		SemiMajorAxis 6.805
 		Eccentricity 0.164
-		Inclination 105.79596
-		AscendingNode 110.74556
-		ArgOfPericenter 173.16806
+		Inclination 140.13505
+		AscendingNode 20.16288
+		ArgOfPericenter 250.28509
 	}
 	UniformRotation
 	{
 		Period 2.361255
-		Inclination 105.79596
-		AscendingNode 110.74556
+		Inclination 140.13505
+		AscendingNode 20.16288
 	}
 	InfoURL "https://arxiv.org/abs/1809.09914v1"
 }
@@ -17452,24 +17505,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 114.414
-	Radius 57848
-	Oblateness 0.08
+	Mass 146.196
+	Radius 60573
+	Oblateness 0.09
 	EllipticalOrbit
 	{
 		Epoch 2455500
-		Period 1.81574264
+		Period 1.781
 		SemiMajorAxis 1.24
-		Eccentricity 0.14
-		Inclination 43.7754
-		AscendingNode 59.5101
-		ArgOfPericenter 4.6404
+		Eccentricity 0.304
+		Inclination 111.73646
+		AscendingNode 196.85901
+		ArgOfPericenter 118.18646
 	}
 	UniformRotation
 	{
-		Period 19.084037
-		Inclination 43.7754
-		AscendingNode 59.5101
+		Period 18.291162
+		Inclination 111.73646
+		AscendingNode -163.14099
 	}
 	InfoURL "https://arxiv.org/abs/1012.3830"
 }
@@ -17480,24 +17533,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 295.569
-	Radius 66638
+	Mass 317.816
+	Radius 67115
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2456741
-		Period 4.97741273
-		SemiMajorAxis 2.44
-		Eccentricity 0.2
-		Inclination 43.7754
-		AscendingNode 59.5101
-		ArgOfPericenter 210.6404
+		Period 5.056
+		SemiMajorAxis 2.49
+		Eccentricity 0.186
+		Inclination 113.87175
+		AscendingNode 199.14517
+		ArgOfPericenter 325.07278
 	}
 	UniformRotation
 	{
-		Period 12.471668
-		Inclination 43.7754
-		AscendingNode 59.5101
+		Period 11.988898
+		Inclination 113.87175
+		AscendingNode -160.85483
 	}
 	InfoURL "https://arxiv.org/abs/1012.3830"
 }
@@ -17695,6 +17748,33 @@
 		AscendingNode 113.40994
 	}
 	InfoURL "https://arxiv.org/abs/1601.07595v1"
+}
+
+"HD 114853 b:b" "HIP 64550"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 15.891
+	Radius 24346
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 0.2028
+		SemiMajorAxis 0.34
+		Eccentricity 0.14
+		Inclination 51.10021
+		AscendingNode 55.03046
+		ArgOfPericenter 288.95671
+	}
+	UniformRotation
+	{
+		Period 1590.250934
+		Inclination 51.10021
+		AscendingNode 55.03046
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
 }
 
 "HD 11505 Ab:b" "HD 11505 A"
@@ -18179,6 +18259,34 @@
 	InfoURL "https://arxiv.org/abs/2407.11706"
 }
 
+"HD 118466 b:b" "HIP 66487"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 209.759
+	Radius 64010
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 1.0129
+		SemiMajorAxis 0.945
+		Eccentricity 0.14
+		Inclination 60.62222
+		AscendingNode 50.75885
+		ArgOfPericenter 284.69122
+	}
+	UniformRotation
+	{
+		Period 15.031087
+		Inclination 60.62222
+		AscendingNode 50.75885
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HD 118904 Ab:b" "HD 118904 A"
 {
 	Class "planet"
@@ -18249,16 +18357,16 @@
 		Period 0.10381821
 		SemiMajorAxis 0.2315
 		Eccentricity 0.106
-		Inclination 101.45516
-		AscendingNode 231.01313
-		ArgOfPericenter 263.25947
+		Inclination 60.47556
+		AscendingNode 349.41006
+		ArgOfPericenter 51.84783
 		MeanAnomaly 113.89713
 	}
 	UniformRotation
 	{
 		Period 852.530171
-		Inclination 101.45516
-		AscendingNode 231.01313
+		Inclination 60.47556
+		AscendingNode 349.41006
 	}
 	InfoURL "https://arxiv.org/abs/0812.1582"
 }
@@ -18278,16 +18386,16 @@
 		Period 5.29774127
 		SemiMajorAxis 3.185
 		Eccentricity 0.101
-		Inclination 101.45516
-		AscendingNode 231.01313
-		ArgOfPericenter 323.99299
+		Inclination 60.47556
+		AscendingNode 349.41006
+		ArgOfPericenter 112.58136
 		MeanAnomaly 53.62548
 	}
 	UniformRotation
 	{
-		Period 15.401512
-		Inclination 101.45516
-		AscendingNode 231.01313
+		Period 15.401511
+		Inclination 60.47556
+		AscendingNode -10.58994
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0607493"
 }
@@ -19166,27 +19274,55 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 314.956
-	Radius 67057
+	Mass 1652.646
+	Radius 70458
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2454610.1
-		Period 0.81640246
-		SemiMajorAxis 0.75666
-		Eccentricity 0.749
-		Inclination 70.54076
-		AscendingNode 52.08135
-		ArgOfPericenter 11.36225
-		MeanAnomaly 359.59652
+		Period 0.8163
+		SemiMajorAxis 0.835
+		Eccentricity 0.772
+		Inclination 104.52866
+		AscendingNode 299.26693
+		ArgOfPericenter 199.11011
+		MeanAnomaly 359.65296
 	}
 	UniformRotation
 	{
-		Period 12.048395
-		Inclination 70.54076
-		AscendingNode 52.08135
+		Period 4.889612
+		Inclination 104.52866
+		AscendingNode -60.73307
 	}
 	InfoURL "https://arxiv.org/abs/1603.09391"
+}
+
+"HD 128582 b:b" "HIP 71639"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 1938.681
+	Radius 70021
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 5.6
+		SemiMajorAxis 3.15
+		Eccentricity 0.34
+		Inclination 107.27769
+		AscendingNode 221.34088
+		ArgOfPericenter 58.65424
+	}
+	UniformRotation
+	{
+		Period 4.482908
+		Inclination 107.27769
+		AscendingNode -138.65912
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
 }
 
 "HD 129445 b:b" "HIP 72203"
@@ -21446,15 +21582,15 @@
 		Period 2.7461191
 		SemiMajorAxis 1.9303
 		Eccentricity 0.08
-		Inclination 76.43701
-		AscendingNode 53.21991
-		ArgOfPericenter 254.11856
+		Inclination 76.43729
+		AscendingNode 53.22071
+		ArgOfPericenter 254.11841
 	}
 	UniformRotation
 	{
-		Period 17.777424
-		Inclination 76.43701
-		AscendingNode 53.21991
+		Period 17.77243
+		Inclination 76.43729
+		AscendingNode 53.22071
 	}
 	InfoURL "https://arxiv.org/abs/1109.2497"
 }
@@ -21547,24 +21683,24 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 845.71
-	Radius 70829
+	Mass 842.214
+	Radius 70824
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2456173.2
-		Period 7.99156742
-		SemiMajorAxis 4.187
-		Eccentricity 0.532
-		Inclination 74.6514
-		AscendingNode 97.0171
-		ArgOfPericenter 262.37325
+		Period 8.155
+		SemiMajorAxis 4.02
+		Eccentricity 0.509
+		Inclination 96.93749
+		AscendingNode 255.6006
+		ArgOfPericenter 39.23951
 	}
 	UniformRotation
 	{
-		Period 7.039711
-		Inclination 74.6514
-		AscendingNode 97.0171
+		Period 7.055592
+		Inclination 96.93749
+		AscendingNode -104.3994
 	}
 	InfoURL "https://arxiv.org/abs/1001.4093"
 }
@@ -21776,18 +21912,18 @@
 	EllipticalOrbit
 	{
 		Epoch 2454502
-		Period 1.36728268
-		SemiMajorAxis 1.28
-		Eccentricity 0.34
-		Inclination 77.83513
-		AscendingNode 96.73469
-		ArgOfPericenter 235.65992
+		Period 1.3635
+		SemiMajorAxis 1.3
+		Eccentricity 0.356
+		Inclination 97.2016
+		AscendingNode 261.95464
+		ArgOfPericenter 18.23827
 	}
 	UniformRotation
 	{
-		Period 6.942367
-		Inclination 77.83513
-		AscendingNode 96.73469
+		Period 6.942366
+		Inclination 97.2016
+		AscendingNode -98.04536
 	}
 	InfoURL "https://arxiv.org/abs/0810.4662"
 }
@@ -24618,17 +24754,17 @@
 		Period 2.65659138
 		SemiMajorAxis 1.78
 		Eccentricity 0.06
-		Inclination 79.12145
-		AscendingNode 198.60348
-		ArgOfPericenter 275.04682
+		Inclination 95.94469
+		AscendingNode 119.74069
+		ArgOfPericenter 99.14504
 	}
 	UniformRotation
 	{
-		Period 19.306233
-		Inclination 79.12145
-		AscendingNode -161.39652
+		Period 19.306268
+		Inclination 95.94469
+		AscendingNode 119.74069
 	}
-	InfoURL "https://cdsads.u-strasbg.fr/cgi-bin/nph-bib_query?2010a%26a...512a..47s&db_key=ast&nosetcookie=1"
+	InfoURL "https://arxiv.org/abs/0912.3216"
 }
 
 "HD 183263 Ab:b" "HD 183263 A"
@@ -25888,6 +26024,34 @@
 	InfoURL "https://arxiv.org/abs/2208.12720"
 }
 
+"HD 199847 b:b" "HIP 103854"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 86.128
+	Radius 54294
+	Oblateness 0.07
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 6.76
+		SemiMajorAxis 3.62
+		Eccentricity 0.127
+		Inclination 75.47385
+		AscendingNode 162.87729
+		ArgOfPericenter 315.57442
+	}
+	UniformRotation
+	{
+		Period 18.607636
+		Inclination 75.47385
+		AscendingNode 162.87729
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HD 20003 b:b" "HIP 14530"
 {
 	Class "planet"
@@ -25965,6 +26129,34 @@
 		AscendingNode 163.98424
 	}
 	InfoURL "https://arxiv.org/abs/2602.18207"
+}
+
+"HD 200633 b:b" "HIP 104045"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 197.046
+	Radius 63464
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 6.69
+		SemiMajorAxis 3.52
+		Eccentricity 0.142
+		Inclination 73.11688
+		AscendingNode 314.74016
+		ArgOfPericenter 101.58393
+	}
+	UniformRotation
+	{
+		Period 15.549563
+		Inclination 73.11688
+		AscendingNode -45.25984
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
 }
 
 "HD 200964 b:b" "HIP 104202"
@@ -26245,6 +26437,60 @@
 	}
 	LunarLambert 1.0
 	InfoURL "https://arxiv.org/abs/2211.02547v1"
+}
+
+"HD 203432 b:b" "HIP 105606"
+{
+	Class "planet"
+	Texture "neptunelike.*"
+	GeomAlbedo 0.45
+	Mass 209.759
+	Radius 64010
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2454176
+		Period 17.34428474
+		SemiMajorAxis 6.78
+		Eccentricity 0.63
+		Inclination 61.7664
+		AscendingNode 149.54383
+		ArgOfPericenter 310.78522
+	}
+	UniformRotation
+	{
+		Period 15.029597
+		Inclination 61.7664
+		AscendingNode 149.54383
+	}
+	InfoURL "https://arxiv.org/abs/2611.35711v1"
+}
+
+"HD 203432 c:c" "HIP 105606"
+{
+	Class "planet"
+	Texture "neptunelike.*"
+	GeomAlbedo 0.45
+	Mass 772.294
+	Radius 70697
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2455586
+		Period 46.67761807
+		SemiMajorAxis 13.1
+		Eccentricity 0.49
+		Inclination 32.33414
+		AscendingNode 292.42527
+		ArgOfPericenter 53.2304
+	}
+	UniformRotation
+	{
+		Period 7.396213
+		Inclination 32.33414
+		AscendingNode 292.42527
+	}
+	InfoURL "https://arxiv.org/abs/2611.35711v1"
 }
 
 "HD 2039 b:b" "HIP 1931"
@@ -26737,15 +26983,15 @@
 		Period 1.63467296
 		SemiMajorAxis 1.374
 		Eccentricity 0.95
-		Inclination 71.12083
-		AscendingNode 263.04001
-		ArgOfPericenter 99.64595
+		Inclination 74.45744
+		AscendingNode 51.71863
+		ArgOfPericenter 186.5343
 	}
 	UniformRotation
 	{
 		Period 9.658662
-		Inclination 71.12083
-		AscendingNode 263.04001
+		Inclination 74.45744
+		AscendingNode 51.71863
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0603335"
 }
@@ -27656,7 +27902,7 @@
 	}
 	UniformRotation
 	{
-		Period 39.62228
+		Period 446.985048
 		Inclination 85.84859
 		AscendingNode 187.39277
 	}
@@ -27684,7 +27930,7 @@
 	}
 	UniformRotation
 	{
-		Period 18.448038
+		Period 18.44804
 		Inclination 85.84859
 		AscendingNode 187.39277
 	}
@@ -27908,7 +28154,7 @@
 	}
 	UniformRotation
 	{
-		Period 17.810151
+		Period 17.814572
 		Inclination 105.35299
 		AscendingNode 180.41971
 	}
@@ -28568,25 +28814,25 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Mass 2504.394
-	Radius 69038
+	Mass 2860.348
+	Radius 68392
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2453054.2
-		Period 1.56752088
-		SemiMajorAxis 1.335
-		Eccentricity 0.7615
-		Inclination 113.05173
-		AscendingNode 179.0618
-		ArgOfPericenter 235.11504
-		MeanAnomaly 34.63085
+		Period 1.56755
+		SemiMajorAxis 1.36
+		Eccentricity 0.7608
+		Inclination 68.1682
+		AscendingNode 9.04766
+		ArgOfPericenter 40.09404
+		MeanAnomaly 34.74729
 	}
 	UniformRotation
 	{
-		Period 3.90004
-		Inclination 113.05173
-		AscendingNode 179.0618
+		Period 3.628034
+		Inclination 68.1682
+		AscendingNode 9.04766
 	}
 	InfoURL "https://iopscience.iop.org/0004-637x/536/2/902/fulltext/"
 }
@@ -28701,6 +28947,34 @@
 		AscendingNode 357.21203
 	}
 	InfoURL "https://arxiv.org/abs/2508.13684"
+}
+
+"HD 224230 b:b" "HIP 118009"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 187.512
+	Radius 63016
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 3.192
+		SemiMajorAxis 2
+		Eccentricity 0.096
+		Inclination 67.51335
+		AscendingNode 359.29857
+		ArgOfPericenter 18.27943
+	}
+	UniformRotation
+	{
+		Period 15.974824
+		Inclination 67.51335
+		AscendingNode -0.70143
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
 }
 
 "HD 224538 b:b" "HIP 118228"
@@ -29023,16 +29297,16 @@
 		Period 0.38786858
 		SemiMajorAxis 0.56674
 		Eccentricity 0.063
-		Inclination 75.48984
-		AscendingNode 81.55822
-		ArgOfPericenter 296.5895
+		Inclination 75.49005
+		AscendingNode 81.55889
+		ArgOfPericenter 296.58935
 		MeanAnomaly 23.57977
 	}
 	UniformRotation
 	{
 		Period 11.560257
-		Inclination 75.48984
-		AscendingNode 81.55822
+		Inclination 75.49005
+		AscendingNode 81.55889
 	}
 	InfoURL "https://arxiv.org/abs/0704.1191"
 }
@@ -29574,8 +29848,8 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 290.802
-	Radius 66527
+	Mass 387.736
+	Radius 68278
 	Oblateness 0.08
 	EllipticalOrbit
 	{
@@ -29583,15 +29857,15 @@
 		Period 4.9344011
 		SemiMajorAxis 2.971
 		Eccentricity 0.042
-		Inclination 24.86124
-		AscendingNode 251.43055
-		ArgOfPericenter 149.17012
+		Inclination 37.34479
+		AscendingNode 56.29294
+		ArgOfPericenter 166.71101
 	}
 	UniformRotation
 	{
-		Period 12.582478
-		Inclination 24.86124
-		AscendingNode 251.43055
+		Period 10.759684
+		Inclination 37.34479
+		AscendingNode 56.29294
 	}
 	InfoURL "https://arxiv.org/abs/1012.3830"
 }
@@ -31224,6 +31498,33 @@
 	InfoURL "https://adsabs.harvard.edu/abs/2009a%26a...505.1311d"
 }
 
+"HD 32564 b:b" "HIP 23575"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 12.49
+	Radius 22782
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 0.03028008
+		SemiMajorAxis 0.09621
+		Eccentricity 0.18
+		Inclination 86.04779
+		AscendingNode 278.51333
+		ArgOfPericenter 293.76201
+	}
+	UniformRotation
+	{
+		Period 222.029576
+		Inclination 86.04779
+		AscendingNode 278.51333
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HD 32963 b:b" "HIP 23884"
 {
 	Class "planet"
@@ -31809,6 +32110,34 @@
 	InfoURL "https://arxiv.org/abs/2505.00898"
 }
 
+"HD 35854 b:b" "HIP 25421"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 32.417
+	Radius 38817
+	Oblateness 0.04
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 5.3
+		SemiMajorAxis 2.81
+		Eccentricity 0.18
+		Inclination 88.30662
+		AscendingNode 83.3758
+		ArgOfPericenter 34.23316
+	}
+	UniformRotation
+	{
+		Period 17.058591
+		Inclination 88.30662
+		AscendingNode 83.3758
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HD 360 b:b" "HIP 671"
 {
 	Class "planet"
@@ -31836,6 +32165,34 @@
 		AscendingNode 191.71662
 	}
 	InfoURL "https://arxiv.org/abs/2112.07169"
+}
+
+"HD 361 b:b" "HIP 669"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 1194.99
+	Radius 70933
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2457010
+		Period 20.26009582
+		SemiMajorAxis 7.35
+		Eccentricity 0.07
+		Inclination 36.8148
+		AscendingNode 329.81335
+		ArgOfPericenter 165.41974
+	}
+	UniformRotation
+	{
+		Period 5.8328
+		Inclination 36.8148
+		AscendingNode 329.81335
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
 }
 
 "HD 36112 c:MWC 758 c:c" "HIP 25793"
@@ -32160,15 +32517,15 @@
 		Period 0.03915127
 		SemiMajorAxis 0.13293
 		Eccentricity 0.241
-		Inclination 61.85745
-		AscendingNode 118.1508
-		ArgOfPericenter 152.82555
+		Inclination 47.09443
+		AscendingNode 142.54686
+		ArgOfPericenter 131.1995
 	}
 	UniformRotation
 	{
 		Period 253.534146
-		Inclination 61.85745
-		AscendingNode 118.1508
+		Inclination 47.09443
+		AscendingNode 142.54686
 	}
 	InfoURL "https://iopscience.iop.org/0004-637x/551/2/1107"
 }
@@ -32188,15 +32545,15 @@
 		Period 5.82505133
 		SemiMajorAxis 3.226
 		Eccentricity 0.357
-		Inclination 61.85745
-		AscendingNode 118.1508
-		ArgOfPericenter 75.43355
+		Inclination 47.09443
+		AscendingNode 142.54686
+		ArgOfPericenter 53.8075
 	}
 	UniformRotation
 	{
 		Period 3.357128
-		Inclination 61.85745
-		AscendingNode 118.1508
+		Inclination 47.09443
+		AscendingNode 142.54686
 	}
 	InfoURL "https://iopscience.iop.org/0004-637x/586/2/1394/fulltext/"
 }
@@ -32283,8 +32640,8 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Mass 3178.165
-	Radius 67814
+	Mass 3368.855
+	Radius 67469
 	Oblateness 0.07
 	EllipticalOrbit
 	{
@@ -32292,15 +32649,15 @@
 		Period 1.88128679
 		SemiMajorAxis 1.66
 		Eccentricity 0.0572
-		Inclination 74.99712
-		AscendingNode 294.8283
-		ArgOfPericenter 300.32373
+		Inclination 98.71492
+		AscendingNode 103.51118
+		ArgOfPericenter 61.33981
 	}
 	UniformRotation
 	{
-		Period 3.425936
-		Inclination 74.99712
-		AscendingNode 294.8283
+		Period 3.319043
+		Inclination 98.71492
+		AscendingNode 103.51118
 	}
 	InfoURL "https://arxiv.org/abs/1004.1779"
 }
@@ -33437,15 +33794,15 @@
 		Period 0.61817933
 		SemiMajorAxis 0.6793
 		Eccentricity 0.067
-		Inclination 46.21995
-		AscendingNode 316.56536
-		ArgOfPericenter 39.07917
+		Inclination 92.5454
+		AscendingNode 95.88522
+		ArgOfPericenter 127.21062
 	}
 	UniformRotation
 	{
 		Period 32.169643
-		Inclination 46.21995
-		AscendingNode 316.56536
+		Inclination 92.5454
+		AscendingNode 95.88522
 	}
 	InfoURL "https://arxiv.org/abs/0902.0597"
 }
@@ -33456,8 +33813,8 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Mass 205.945
-	Radius 63852
+	Mass 238.362
+	Radius 65062
 	Oblateness 0.08
 	EllipticalOrbit
 	{
@@ -33465,16 +33822,16 @@
 		Period 0.9398987
 		SemiMajorAxis 0.89809
 		Eccentricity 0.093
-		Inclination 46.21995
-		AscendingNode 316.56536
-		ArgOfPericenter 315.79917
+		Inclination 88.45871
+		AscendingNode 93.0037
+		ArgOfPericenter 43.90535
 		MeanAnomaly 70.87115
 	}
 	UniformRotation
 	{
-		Period 15.182701
-		Inclination 46.21995
-		AscendingNode 316.56536
+		Period 14.021615
+		Inclination 88.45871
+		AscendingNode 93.0037
 	}
 	InfoURL "https://arxiv.org/abs/0902.0597"
 }
@@ -35271,6 +35628,34 @@
 	InfoURL "https://arxiv.org/abs/2403.04000"
 }
 
+"HD 66040 b:b" "HIP 39039"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 435.409
+	Radius 68860
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 10.27
+		SemiMajorAxis 4.51
+		Eccentricity 0.66
+		Inclination 71.77719
+		AscendingNode 108.48362
+		ArgOfPericenter 17.80243
+	}
+	UniformRotation
+	{
+		Period 10.101904
+		Inclination 71.77719
+		AscendingNode 108.48362
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HD 66428 b:b" "HIP 39417"
 {
 	Class "planet"
@@ -36649,24 +37034,24 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Mass 1405.067
-	Radius 72148
+	Mass 1299.869
+	Radius 70680
 	EllipticalOrbit
 	{
-		Epoch 2454876.344
-		Period 0.30509723
-		SemiMajorAxis 0.4603
-		Eccentricity 0.93155
-		Inclination 64.64447
-		AscendingNode 106.76528
-		ArgOfPericenter 68.51578
-		MeanAnomaly 19.15384
+		Epoch 2458888.07964
+		Period 0.30509857
+		SemiMajorAxis 0.4551
+		Eccentricity 0.93116
+		Inclination 68.42609
+		AscendingNode 101.65753
+		ArgOfPericenter 251.23385
+		MeanAnomaly 359.57217
 	}
 	UniformRotation
 	{
 		Period 93
-		Inclination 64.64447
-		AscendingNode 106.76528
+		Inclination 68.42609
+		AscendingNode 101.65753
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0106256"
 }
@@ -36936,16 +37321,16 @@
 		Period 0.60213279
 		SemiMajorAxis 0.747
 		Eccentricity 0.421
-		Inclination 72.99593
-		AscendingNode 79.37813
-		ArgOfPericenter 353.59666
+		Inclination 64.64175
+		AscendingNode 86.20615
+		ArgOfPericenter 16.43682
 		MeanAnomaly 134.32004
 	}
 	UniformRotation
 	{
 		Period 5.118872
-		Inclination 72.99593
-		AscendingNode 79.37813
+		Inclination 64.64175
+		AscendingNode 86.20615
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0310316"
 }
@@ -36965,16 +37350,16 @@
 		Period 1.2099384
 		SemiMajorAxis 1.189
 		Eccentricity 0.142
-		Inclination 72.99593
-		AscendingNode 79.37813
-		ArgOfPericenter 5.11311
+		Inclination 60.19339
+		AscendingNode 81.28573
+		ArgOfPericenter 42.18256
 		MeanAnomaly 137.65601
 	}
 	UniformRotation
 	{
 		Period 9.482503
-		Inclination 72.99593
-		AscendingNode 79.37813
+		Inclination 60.19339
+		AscendingNode 81.28573
 	}
 	InfoURL "https://www.eso.org/public/news/eso0019/"
 }
@@ -37096,8 +37481,8 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 216.115
-	Radius 64263
+	Mass 251.075
+	Radius 65465
 	Oblateness 0.08
 	EllipticalOrbit
 	{
@@ -37105,15 +37490,15 @@
 		Period 3.59479808
 		SemiMajorAxis 2.45
 		Eccentricity 0.15
-		Inclination 75.77315
-		AscendingNode 230.72966
-		ArgOfPericenter 23.06076
+		Inclination 65.1437
+		AscendingNode 19.77419
+		ArgOfPericenter 102.05725
 	}
 	UniformRotation
 	{
-		Period 14.787492
-		Inclination 75.77315
-		AscendingNode 230.72966
+		Period 13.629197
+		Inclination 65.1437
+		AscendingNode 19.77419
 	}
 	InfoURL "https://adsabs.harvard.edu//abs/2010a%26a...523a..15n"
 }
@@ -37860,8 +38245,8 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Mass 1156.534
-	Radius 70950
+	Mass 1811.554
+	Radius 70223
 	Oblateness 0.08
 	EllipticalOrbit
 	{
@@ -37869,16 +38254,16 @@
 		Period 0.89269815
 		SemiMajorAxis 0.97132
 		Eccentricity 0.365
-		Inclination 66.55546
-		AscendingNode 349.38428
-		ArgOfPericenter 184.19579
+		Inclination 94.94008
+		AscendingNode 106.0903
+		ArgOfPericenter 334.07505
 		MeanAnomaly 184.32163
 	}
 	UniformRotation
 	{
-		Period 5.937541
-		Inclination 66.55546
-		AscendingNode 349.38428
+		Period 4.651404
+		Inclination 94.94008
+		AscendingNode 106.0903
 	}
 	InfoURL "https://iopscience.iop.org/0004-637x/551/2/1107"
 }
@@ -37889,8 +38274,8 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 1156.852
-	Radius 70950
+	Mass 1023.369
+	Radius 70964
 	Oblateness 0.08
 	EllipticalOrbit
 	{
@@ -37898,15 +38283,15 @@
 		Period 26.98699521
 		SemiMajorAxis 9.43
 		Eccentricity 0.18
-		Inclination 66.55546
-		AscendingNode 349.38428
-		ArgOfPericenter 178.35579
+		Inclination 104.67878
+		AscendingNode 130.59301
+		ArgOfPericenter 332.48783
 	}
 	UniformRotation
 	{
-		Period 5.936631
-		Inclination 66.55546
-		AscendingNode 349.38428
+		Period 6.346082
+		Inclination 104.67878
+		AscendingNode 130.59301
 	}
 	InfoURL "https://arxiv.org/abs/1901.08471v1"
 }
@@ -39323,6 +39708,34 @@
 	InfoURL "https://arxiv.org/abs/0906.0567"
 }
 
+"HIP 18918 b:b" "HIP 18918"
+{
+	Class "planet"
+	Texture "exo-class2.*"
+	Color [ 0.98 0.97 1 ]
+	GeomAlbedo 0.75
+	Mass 76.276
+	Radius 52644
+	Oblateness 0.06
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 0.296
+		SemiMajorAxis 0.42
+		Eccentricity 0.08
+		Inclination 71.70293
+		AscendingNode 273.93931
+		ArgOfPericenter 311.50626
+	}
+	UniformRotation
+	{
+		Period 18.816118
+		Inclination 71.70293
+		AscendingNode 273.93931
+	}
+	InfoURL "https://axiv.org/abs/2611.31419"
+}
+
 "HIP 35173 b:b" "HIP 35173"
 {
 	Class "planet"
@@ -40021,35 +40434,6 @@
 	InfoURL "https://arxiv.org/abs/1101.4666v1"
 }
 
-"Barajeel:HIP 79431 b:b" "HIP 79431"
-{
-	Class "planet"
-	Texture "exo-class1.*"
-	Color [ 0.96 0.96 1 ]
-	GeomAlbedo 0.75
-	Mass 623.238
-	Radius 70212
-	Oblateness 0.08
-	EllipticalOrbit
-	{
-		Epoch 2455025.94
-		Period 0.2995373
-		SemiMajorAxis 0.35293
-		Eccentricity 0.27
-		Inclination 99.60595
-		AscendingNode 207.52822
-		ArgOfPericenter 15.14058
-		MeanAnomaly 147.61373
-	}
-	UniformRotation
-	{
-		Period 8.330711
-		Inclination 99.60595
-		AscendingNode 207.52822
-	}
-	InfoURL "https://arxiv.org/abs/1001.1174v1"
-}
-
 "TOI-266.01:HIP 8152 b:b" "HIP 8152"
 {
 	Class "planet"
@@ -40100,6 +40484,33 @@
 		AscendingNode 27.6146
 	}
 	InfoURL "https://arxiv.org/abs/2306.16587"
+}
+
+"HIP 88962 b:b" "HIP 88962"
+{
+	Class "planet"
+	Texture "neptunelike.*"
+	GeomAlbedo 0.45
+	Mass 1535.054
+	Radius 70615
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2466941
+		Period 19.3155373
+		SemiMajorAxis 6.15
+		Eccentricity 0.718
+		Inclination 120.06189
+		AscendingNode 84.50453
+		ArgOfPericenter 244.62365
+	}
+	UniformRotation
+	{
+		Period 5.089932
+		Inclination 120.06189
+		AscendingNode 84.50453
+	}
+	InfoURL "https://arxiv.org/abs/2611.16032v1"
 }
 
 "HIP 91258 b:b" "HIP 91258"
@@ -40175,15 +40586,15 @@
 		Period 272.65
 		SemiMajorAxis 22.2
 		Eccentricity 0.34
-		Inclination 78.35039
-		AscendingNode 220.57884
-		ArgOfPericenter 37.98226
+		Inclination 78.04219
+		AscendingNode 221.08359
+		ArgOfPericenter 37.9091
 	}
 	UniformRotation
 	{
 		Period 3.300193
-		Inclination 78.35039
-		AscendingNode 220.57884
+		Inclination 78.04219
+		AscendingNode 221.08359
 	}
 	InfoURL "https://arxiv.org/abs/1608.06660"
 }
@@ -43385,7 +43796,7 @@
 	EllipticalOrbit
 	{
 		Epoch 2457148.49905
-		Period 0.0465255
+		Period 0.04648326
 		SemiMajorAxis 0.1229
 		Inclination 104.49058
 		AscendingNode 126.03144
@@ -45699,7 +46110,7 @@
 	EllipticalOrbit
 	{
 		Epoch 2457588.4749
-		Period 0.05768334
+		Period 0.05768323
 		SemiMajorAxis 0.1418
 		Inclination 113.36069
 		AscendingNode 182.95211
@@ -46609,17 +47020,17 @@
 	EllipticalOrbit
 	{
 		Epoch 2457141.59855
-		Period 0.0113483
+		Period 0.01134831
 		SemiMajorAxis 0.0531
-		Inclination 104.5897
-		AscendingNode 124.90181
-		ArgOfPericenter 83.95877
+		Inclination 104.55841
+		AscendingNode 124.59827
+		ArgOfPericenter 83.88239
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
-		Inclination 104.5897
-		AscendingNode 124.90181
+		Inclination 104.55841
+		AscendingNode 124.59827
 	}
 	InfoURL "https://arxiv.org/abs/1810.04074"
 }
@@ -54486,7 +54897,7 @@
 	InfoURL "https://arxiv.org/abs/1102.0605v1"
 }
 
-"Kepler-10 c:KOI-72.02:c" "Kepler-10"
+"Kepler-10 c:KOI-72.02:TOI-5988.02:c" "Kepler-10"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -63585,11 +63996,11 @@
 	Texture "rocky.*"
 	GeomAlbedo 0.11
 	Mass 3.92
-	Radius 9684
+	Radius 9302
 	EllipticalOrbit
 	{
 		Epoch 2455005.78966
-		Period 0.02873569
+		Period 0.0287356
 		SemiMajorAxis 0.097
 		Inclination 84.65199
 		AscendingNode 286.88345
@@ -63611,11 +64022,11 @@
 	Texture "venuslike.*"
 	GeomAlbedo 0.11
 	Mass 1.9
-	Radius 10066
+	Radius 9939
 	EllipticalOrbit
 	{
 		Epoch 2454973.29159
-		Period 0.05987609
+		Period 0.05987591
 		SemiMajorAxis 0.159
 		Inclination 83.90939
 		AscendingNode 287.20718
@@ -63637,11 +64048,11 @@
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
 	Mass 4.08
-	Radius 15928
+	Radius 15679
 	EllipticalOrbit
 	{
 		Epoch 2455078.04434
-		Period 0.27456026
+		Period 0.27455953
 		SemiMajorAxis 0.438
 		Inclination 82.53351
 		AscendingNode 287.80968
@@ -64564,21 +64975,21 @@
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
 	Mass 10
-	Radius 15290
+	Radius 14787
 	EllipticalOrbit
 	{
 		Epoch 2455009.82166
-		Period 0.04323576
+		Period 0.04323597
 		SemiMajorAxis 0.13
-		Inclination 85.68271
-		AscendingNode 283.49392
-		ArgOfPericenter 160.59621
+		Inclination 85.69628
+		AscendingNode 283.48913
+		ArgOfPericenter 160.59657
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
-		Inclination 85.68271
-		AscendingNode -76.50608
+		Inclination 85.69628
+		AscendingNode -76.51087
 	}
 	InfoURL "https://arxiv.org/abs/1402.6534"
 }
@@ -64590,21 +65001,22 @@
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
 	Mass 25
-	Radius 16055
+	Radius 15603
 	EllipticalOrbit
 	{
 		Epoch 2455041.78963
-		Period 0.2250518
+		Period 0.22505136
 		SemiMajorAxis 0.392
-		Inclination 84.09677
-		AscendingNode 284.05553
-		ArgOfPericenter 160.54618
+		Inclination 84.09777
+		AscendingNode 284.05517
+		ArgOfPericenter 160.54622
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
-		Inclination 84.09677
-		AscendingNode -75.94447
+		Period 87.488319
+		Inclination 84.09777
+		AscendingNode -75.94483
 	}
 	InfoURL "https://arxiv.org/abs/1402.6534"
 }
@@ -64615,25 +65027,25 @@
 	Texture "exo-class1.*"
 	Color [ 0.96 0.96 1 ]
 	GeomAlbedo 0.75
-	Mass 1973.64
-	Radius 69963
+	Mass 1986
+	Radius 69943
 	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2458637
-		Period 5.13347023
+		Period 5.30047912
 		SemiMajorAxis 3.2
-		Eccentricity 0.09
-		Inclination 84.88968
-		AscendingNode 283.77438
-		ArgOfPericenter 348.68582
-		MeanAnomaly 272.18174
+		Eccentricity 0.07
+		Inclination 84.89696
+		AscendingNode 283.7718
+		ArgOfPericenter 348.68605
+		MeanAnomaly 269.88127
 	}
 	UniformRotation
 	{
-		Period 4.439534
-		Inclination 84.88968
-		AscendingNode 283.77438
+		Period 4.424483
+		Inclination 84.89696
+		AscendingNode 283.7718
 	}
 	InfoURL "https://arxiv.org/abs/2105.03446v1"
 }
@@ -70070,7 +70482,7 @@
 	EllipticalOrbit
 	{
 		Epoch 2454984.533
-		Period 0.06283641
+		Period 0.06283538
 		SemiMajorAxis 0.1699
 		Inclination 83.67252
 		AscendingNode 288.88529
@@ -82089,7 +82501,7 @@
 	InfoURL "https://arxiv.org/abs/1110.0820v1"
 }
 
-"Kepler-18 c:KOI-137.01:c" "Kepler-18"
+"Kepler-18 c:KOI-137.01:TOI-7396.02:c" "Kepler-18"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -89729,8 +90141,8 @@
 	Class "planet"
 	Texture "rocky.*"
 	GeomAlbedo 0.11
-	Mass 6.68
-	Radius 10512
+	Mass 5.66
+	Radius 10194
 	EllipticalOrbit
 	{
 		Epoch 2456798.7188
@@ -89750,7 +90162,7 @@
 	InfoURL "https://arxiv.org/abs/1202.5307v1"
 }
 
-"Kepler-210 b:KOI-676.02:b" "Kepler-210"
+"Kepler-210 b:KOI-676.02:TOI-5994.02:b" "Kepler-210"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -103005,22 +103417,24 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Mass 9.5
-	Radius 20578
+	Mass 8.89
+	Radius 19113
 	EllipticalOrbit
 	{
 		Epoch 2454995.4942951
 		Period 0.1177082
 		SemiMajorAxis 0.228
-		Inclination 80.18641
-		AscendingNode 294.13263
-		ArgOfPericenter 160.26246
-		MeanAnomaly 90
+		Eccentricity 0.1303
+		Inclination 80.18066
+		AscendingNode 294.13473
+		ArgOfPericenter 356.9421
+		MeanAnomaly 267.99567
 	}
 	UniformRotation
 	{
-		Inclination 80.18641
-		AscendingNode -65.86737
+		Period 936.257231
+		Inclination 80.18066
+		AscendingNode -65.86527
 	}
 	InfoURL "https://arxiv.org/abs/1308.0996"
 }
@@ -103031,24 +103445,52 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Mass 11.8
-	Radius 29179
+	Mass 4.29
+	Radius 28542
 	EllipticalOrbit
 	{
-		Epoch 2455104.185828
-		Period 0.24232984
+		Epoch 2460326.5849
+		Period 0.24232307
 		SemiMajorAxis 0.369
-		Inclination 80.36408
-		AscendingNode 294.06797
-		ArgOfPericenter 160.27338
-		MeanAnomaly 90
+		Eccentricity 0.1081
+		Inclination 80.33207
+		AscendingNode 294.07962
+		ArgOfPericenter 29.02143
+		MeanAnomaly 229.93681
 	}
 	UniformRotation
 	{
-		Inclination 80.36408
-		AscendingNode -65.93203
+		Period 1984.868703
+		Inclination 80.33207
+		AscendingNode -65.92038
 	}
 	InfoURL "https://arxiv.org/abs/1308.0996"
+}
+
+"Kepler-396 Ad:d" "Kepler-396 A"
+{
+	Class "planet"
+	Texture "venuslike.*"
+	GeomAlbedo 0.11
+	Mass 4.66
+	Radius 12746
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 0.39428063
+		SemiMajorAxis 0.50738
+		Eccentricity 0.1472
+		Inclination 92.43547
+		AscendingNode 289.77317
+		ArgOfPericenter 331.7547
+	}
+	UniformRotation
+	{
+		Period 35.448323
+		Inclination 92.43547
+		AscendingNode -70.22683
+	}
+	InfoURL "https://arxiv.org/abs/2611.17667v1"
 }
 
 "Kepler-397 b:KOI-2681.02:b" "Kepler-397"
@@ -103612,21 +104054,24 @@
 	Class "planet"
 	Texture "venuslike.*"
 	GeomAlbedo 0.11
-	Radius 8091
+	Mass 1.9
+	Radius 10722
 	EllipticalOrbit
 	{
-		Epoch 2454970.61764
-		Period 0.03238837
-		SemiMajorAxis 0.099
-		Inclination 84.62783
-		AscendingNode 284.67183
-		ArgOfPericenter 157.97187
-		MeanAnomaly 90
+		Epoch 2454970.6518
+		Period 0.03240813
+		SemiMajorAxis 0.0976
+		Eccentricity 0.015
+		Inclination 84.72497
+		AscendingNode 284.63235
+		ArgOfPericenter 213.37554
+		MeanAnomaly 33.63293
 	}
 	UniformRotation
 	{
-		Inclination 84.62783
-		AscendingNode -75.32817
+		Period 283.706671
+		Inclination 84.72497
+		AscendingNode -75.36765
 	}
 	InfoURL "https://arxiv.org/abs/1402.6534"
 }
@@ -103636,21 +104081,24 @@
 	Class "planet"
 	Texture "venuslike.*"
 	GeomAlbedo 0.11
-	Radius 10958
+	Mass 2.34
+	Radius 10767
 	EllipticalOrbit
 	{
-		Epoch 2454970.1376
-		Period 0.04038649
-		SemiMajorAxis 0.115
-		Inclination 84.95786
-		AscendingNode 284.53778
-		ArgOfPericenter 157.98403
-		MeanAnomaly 90
+		Epoch 2454970.1912
+		Period 0.04036389
+		SemiMajorAxis 0.113
+		Eccentricity 0.012
+		Inclination 84.82168
+		AscendingNode 284.59307
+		ArgOfPericenter 70.97912
+		MeanAnomaly 176.92738
 	}
 	UniformRotation
 	{
-		Inclination 84.95786
-		AscendingNode -75.46222
+		Period 353.524392
+		Inclination 84.82168
+		AscendingNode -75.40693
 	}
 	InfoURL "https://arxiv.org/abs/1402.6534"
 }
@@ -129604,6 +130052,35 @@
 	InfoURL "https://academic.oup.com/mnras/article/484/1/451/5290359"
 }
 
+"KOI-3510 b:KIC 9028474 b:b" "KOI-3510"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 3330.717
+	Radius 67537
+	Oblateness 0.07
+	EllipticalOrbit
+	{
+		Epoch 2456266.3714
+		Period 6.74825462
+		SemiMajorAxis 4.6873
+		Eccentricity 0.1813
+		Inclination 84.13443
+		AscendingNode 290.47118
+		ArgOfPericenter 177.15319
+		MeanAnomaly 260.62
+	}
+	UniformRotation
+	{
+		Period 3.339663
+		Inclination 84.13443
+		AscendingNode 290.47118
+	}
+	InfoURL "https://arxiv.org/abs/2611.41553"
+}
+
 "KOI-5 Ab:KOI-5.01:TOI-1241.01:b" "KOI-5 A"
 {
 	Class "planet"
@@ -131140,6 +131617,30 @@
 	InfoURL "https://arxiv.org/abs/2311.00688"
 }
 
+"LP 821-31 b:TOI-233.01:b" "LP 821-31"
+{
+	Class "planet"
+	Texture "venuslike.*"
+	GeomAlbedo 0.11
+	Radius 12869
+	EllipticalOrbit
+	{
+		Epoch 2458365.263091
+		Period 0.0319508
+		SemiMajorAxis 0.07624
+		Inclination 67.55428
+		AscendingNode 342.33254
+		ArgOfPericenter 78.02192
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 67.55428
+		AscendingNode 342.33254
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "SPECULOOS-2 b:LP 890-9 b:TOI-4306.01:b" "SPECULOOS-2"
 {
 	Class "planet"
@@ -131412,22 +131913,24 @@
 	Class "planet"
 	Texture "rocky.*"
 	GeomAlbedo 0.11
-	Mass 1.36
-	Radius 7008
+	Mass 1.2
+	Radius 6868
 	EllipticalOrbit
 	{
-		Epoch 2458899.91066
-		Period 0.00855277
-		SemiMajorAxis 0.02658
-		Inclination 67.25163
-		AscendingNode 205.50209
-		ArgOfPericenter 304.05699
-		MeanAnomaly 90
+		Epoch 2461258.452072
+		Period 0.00855275
+		SemiMajorAxis 0.02665
+		Eccentricity 0.0028
+		Inclination 67.29797
+		AscendingNode 205.4278
+		ArgOfPericenter 14.08569
+		MeanAnomaly 19.89048
 	}
 	UniformRotation
 	{
-		Inclination 67.25163
-		AscendingNode 205.50209
+		Period 74.969908
+		Inclination 67.29797
+		AscendingNode 205.4278
 	}
 	LunarLambert 1.0
 	InfoURL "https://arxiv.org/abs/2107.14737"
@@ -131437,23 +131940,24 @@
 {
 	Class "planet"
 	Texture "rocky.*"
-	GeomAlbedo 0.11
-	Mass 2.74
-	Radius 8537
+	Mass 2.38
+	Radius 8257
 	EllipticalOrbit
 	{
-		Epoch 2458412.70899
-		Period 0.0146715
-		SemiMajorAxis 0.03808
-		Inclination 68.47849
-		AscendingNode 203.56949
-		ArgOfPericenter 304.78527
-		MeanAnomaly 90
+		Epoch 2461285.007917
+		Period 0.01467151
+		SemiMajorAxis 0.03819
+		Eccentricity 0.0026
+		Inclination 68.5558
+		AscendingNode 203.44998
+		ArgOfPericenter 279.82904
+		MeanAnomaly 114.72975
 	}
 	UniformRotation
 	{
-		Inclination 68.47849
-		AscendingNode 203.56949
+		Period 128.605217
+		Inclination 68.5558
+		AscendingNode 203.44998
 	}
 	LunarLambert 1.0
 	InfoURL "https://arxiv.org/abs/1906.10147v1"
@@ -131471,15 +131975,15 @@
 		Epoch 2458441.07
 		Period 0.06652977
 		SemiMajorAxis 0.09
-		Inclination 67.86221
-		AscendingNode 204.53158
-		ArgOfPericenter 304.42751
+		Inclination 67.92391
+		AscendingNode 204.43449
+		ArgOfPericenter 304.46405
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
-		Inclination 67.86221
-		AscendingNode 204.53158
+		Inclination 67.92391
+		AscendingNode 204.43449
 	}
 	InfoURL "https://arxiv.org/abs/2210.09713"
 }
@@ -132850,6 +133354,31 @@
 	InfoURL "https://arxiv.org/abs/1405.2127"
 }
 
+"MU Aqr Bb:TOI-7062.01:b" "TYC 5757-1201-1"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 20302
+	EllipticalOrbit
+	{
+		Epoch 2460528.435521
+		Period 0.02878519
+		SemiMajorAxis 0.08756
+		Inclination 74.17131
+		AscendingNode 310.83838
+		ArgOfPericenter 98.47021
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 74.17131
+		AscendingNode 310.83838
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "MU2 Oct Ab:HD 196067 Ab:b" "HIP 102125"
 {
 	Class "planet"
@@ -132878,6 +133407,34 @@
 	InfoURL "https://arxiv.org/abs/1211.6444v1"
 }
 
+"MU2 Oct Bb:b" "HIP 102128"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 702.374
+	Radius 70512
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2456295
+		Period 22.88843258
+		SemiMajorAxis 8.47
+		Eccentricity 0.2
+		Inclination 38.73068
+		AscendingNode 179.41197
+		ArgOfPericenter 233.33975
+	}
+	UniformRotation
+	{
+		Period 7.78807
+		Inclination 38.73068
+		AscendingNode 179.41197
+	}
+	InfoURL "https://arxiv.org/abs/2611.35711v1"
+}
+
 "MU2 Sco Ab:b" "MU2 Sco A"
 {
 	Class "planet"
@@ -132891,19 +133448,19 @@
 	EllipticalOrbit
 	{
 		Epoch 2459369.5
-		Period 1249.97550239
-		SemiMajorAxis 242.4
-		Eccentricity 0.56
-		Inclination 52.28707
-		AscendingNode 277.55673
-		ArgOfPericenter 64.72156
-		MeanAnomaly 81.57806
+		Period 1388.55344509
+		SemiMajorAxis 260
+		Eccentricity 0.52
+		Inclination 127.3081
+		AscendingNode 120.5223
+		ArgOfPericenter 129.87949
+		MeanAnomaly 153.39612
 	}
 	UniformRotation
 	{
 		Period 2.809507
-		Inclination 52.28707
-		AscendingNode 277.55673
+		Inclination 127.3081
+		AscendingNode 120.5223
 	}
 	InfoURL "https://arxiv.org/abs/2205.02279"
 }
@@ -138295,15 +138852,15 @@
 		Period 2.7156742
 		SemiMajorAxis 2.02
 		Eccentricity 0.37
-		Inclination 44.44988
-		AscendingNode 92.32141
-		ArgOfPericenter 218.95067
+		Inclination 58.99885
+		AscendingNode 292.13859
+		ArgOfPericenter 255.4321
 	}
 	UniformRotation
 	{
 		Period 12.69614
-		Inclination 44.44988
-		AscendingNode 92.32141
+		Inclination 58.99885
+		AscendingNode 292.13859
 	}
 	InfoURL "https://arxiv.org/abs/0803.1294"
 }
@@ -139229,15 +139786,15 @@
 		Period 3.63586585
 		SemiMajorAxis 2.541
 		Eccentricity 0.481
-		Inclination 85.71774
-		AscendingNode 189.40164
-		ArgOfPericenter 341.05863
+		Inclination 121.58217
+		AscendingNode 253.92006
+		ArgOfPericenter 41.97546
 	}
 	UniformRotation
 	{
 		Period 10.270267
-		Inclination 85.71774
-		AscendingNode 189.40164
+		Inclination 121.58217
+		AscendingNode 253.92006
 	}
 	InfoURL "https://arxiv.org/abs/astro-ph/0209302"
 }
@@ -140739,6 +141296,82 @@
 	InfoURL "https://arxiv.org/abs/2502.00576"
 }
 
+"TOI-1027 Ab:TOI-1027.01:b" "TOI-1027 A"
+{
+	Class "planet"
+	Texture "exo-class4.*"
+	NightTexture "exo-class4night.*"
+	Color [ 0 0.36 1 ]
+	GeomAlbedo 0.05
+	Radius 18348
+	EllipticalOrbit
+	{
+		Epoch 2460037.86905
+		Period 0.00898961
+		SemiMajorAxis 0.03783
+		Inclination 112.81705
+		AscendingNode 166.02014
+		ArgOfPericenter 54.83244
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 112.81705
+		AscendingNode 166.02014
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
+"TOI-1027 Ad:TOI-1027.03:d" "TOI-1027 A"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 16055
+	EllipticalOrbit
+	{
+		Epoch 2460032.57304
+		Period 0.01372027
+		SemiMajorAxis 0.05015
+		Inclination 112.81705
+		AscendingNode 166.02014
+		ArgOfPericenter 54.83244
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 112.81705
+		AscendingNode 166.02014
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
+"TOI-1027 Ac:TOI-1027.02:c" "TOI-1027 A"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 17648
+	EllipticalOrbit
+	{
+		Epoch 2460032.53325
+		Period 0.03019507
+		SemiMajorAxis 0.08486
+		Inclination 112.81705
+		AscendingNode 166.02014
+		ArgOfPericenter 54.83244
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 112.81705
+		AscendingNode 166.02014
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "TOI-1036 Ab:TOI-1036.01:b" "TOI-1036 A"
 {
 	Class "planet"
@@ -142158,24 +142791,24 @@
 	NightTexture "exo-class4night.*"
 	Color [ 0 0.36 1 ]
 	GeomAlbedo 0.05
-	Mass 10
-	Radius 17138
+	Mass 8.16
+	Radius 17259
 	EllipticalOrbit
 	{
-		Epoch 2458327.4507
-		Period 0.01273575
-		SemiMajorAxis 0.046
-		Eccentricity 0.2
-		Inclination 66.05069
-		AscendingNode 24.78293
-		ArgOfPericenter 340.7393
-		MeanAnomaly 102.18624
+		Epoch 2458355.3564
+		Period 0.01273556
+		SemiMajorAxis 0.0515
+		Eccentricity 0.1475
+		Inclination 66.17958
+		AscendingNode 24.81738
+		ArgOfPericenter 0.24536
+		MeanAnomaly 86.66833
 	}
 	UniformRotation
 	{
-		Period 89.895365
-		Inclination 66.05069
-		AscendingNode 24.78293
+		Period 98.715123
+		Inclination 66.17958
+		AscendingNode 24.81738
 	}
 	InfoURL "https://arxiv.org/abs/1901.09092v1"
 }
@@ -142186,24 +142819,24 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Mass 6.8
-	Radius 16692
+	Mass 7.45
+	Radius 17565
 	EllipticalOrbit
 	{
-		Epoch 2458325.291
-		Period 0.02506497
-		SemiMajorAxis 0.082
-		Eccentricity 0.07
-		Inclination 67.06827
-		AscendingNode 25.05301
-		ArgOfPericenter 291.63187
-		MeanAnomaly 170.82276
+		Epoch 2458361.9083
+		Period 0.02504591
+		SemiMajorAxis 0.0808
+		Eccentricity 0.0154
+		Inclination 66.95992
+		AscendingNode 25.02445
+		ArgOfPericenter 304.64302
+		MeanAnomaly 158.3607
 	}
 	UniformRotation
 	{
-		Period 213.441869
-		Inclination 67.06827
-		AscendingNode 25.05301
+		Period 219.240505
+		Inclination 66.95992
+		AscendingNode 25.02445
 	}
 	InfoURL "https://arxiv.org/abs/1901.09092v1"
 }
@@ -142214,26 +142847,54 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Mass 13.9
-	Radius 18667
+	Mass 12.08
+	Radius 18348
 	EllipticalOrbit
 	{
-		Epoch 2458342.854
-		Period 0.05470464
-		SemiMajorAxis 0.166
-		Eccentricity 0.12
-		Inclination 67.95744
-		AscendingNode 25.28559
-		ArgOfPericenter 39.5429
-		MeanAnomaly 52.13464
+		Epoch 2458342.8482
+		Period 0.05470603
+		SemiMajorAxis 0.136
+		Eccentricity 0.027
+		Inclination 67.87569
+		AscendingNode 25.26434
+		ArgOfPericenter 331.55089
+		MeanAnomaly 129.66935
 	}
 	UniformRotation
 	{
-		Period 441.346368
-		Inclination 67.95744
-		AscendingNode 25.28559
+		Period 477.464567
+		Inclination 67.87569
+		AscendingNode 25.26434
 	}
 	InfoURL "https://arxiv.org/abs/1901.09092v1"
+}
+
+"TOI-125 e:e" "TYC 8856-192-1"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 5
+	Radius 19304
+	EllipticalOrbit
+	{
+		Epoch 2458373.4915
+		Period 0.13432003
+		SemiMajorAxis 0.2476
+		Eccentricity 0.0142
+		Inclination 67.97032
+		AscendingNode 25.28894
+		ArgOfPericenter 93.54165
+		MeanAnomaly 9.72038
+	}
+	UniformRotation
+	{
+		Period 1176.026538
+		Inclination 67.97032
+		AscendingNode 25.28894
+	}
+	InfoURL "https://arxiv.org/abs/2612.02068v1"
 }
 
 "TOI-1255 b:TOI-1255.01:HIP 97166 b:b" "HIP 97166"
@@ -142772,11 +143433,11 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Radius 16514
+	Radius 16501
 	EllipticalOrbit
 	{
 		Epoch 2459789.54477017
-		Period 0.01669101
+		Period 0.01669105
 		SemiMajorAxis 0.05987
 		Inclination 87.67121
 		AscendingNode 275.38229
@@ -143949,22 +144610,22 @@
 	NightTexture "exo-class5night.*"
 	Color [ 0.49 0.89 1 ]
 	GeomAlbedo 0.5
+	Mass 689.662
 	Radius 131083
-	Oblateness 0.02
 	EllipticalOrbit
 	{
-		Epoch 2459616.588037
+		Epoch 2460183.566347
 		Period 0.00520907
 		SemiMajorAxis 0.0389
-		Inclination 128.51596
-		AscendingNode 97.9406
-		ArgOfPericenter 164.49594
+		Inclination 129.66795
+		AscendingNode 103.48404
+		ArgOfPericenter 167.05741
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
-		Inclination 128.51596
-		AscendingNode 97.9406
+		Inclination 129.66795
+		AscendingNode 103.48404
 	}
 	InfoURL "https://arxiv.org/abs/2108.11403v1"
 }
@@ -144527,6 +145188,62 @@
 	InfoURL "https://arxiv.org/abs/2203.02694v1"
 }
 
+"TOI-1699 Ab:TOI-1699.01:b" "TOI-1699 A"
+{
+	Class "planet"
+	Texture "exo-class4.*"
+	NightTexture "exo-class4night.*"
+	Color [ 0 0.36 1 ]
+	GeomAlbedo 0.05
+	Mass 13.9
+	Radius 19725
+	EllipticalOrbit
+	{
+		Epoch 2459606.9075
+		Period 0.01244915
+		SemiMajorAxis 0.0536
+		Inclination 104.63086
+		AscendingNode 120.03187
+		ArgOfPericenter 116.00189
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 104.63086
+		AscendingNode 120.03187
+	}
+	InfoURL "https://arxiv.org/abs/2611.18481"
+}
+
+"TOI-1699 Ac:c" "TOI-1699 A"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 1760.703
+	Radius 70301
+	Oblateness 0.08
+	EllipticalOrbit
+	{
+		Epoch 2459867.8
+		Period 0.29774127
+		SemiMajorAxis 0.4445
+		Eccentricity 0.0737
+		Inclination 103.94544
+		AscendingNode 121.47051
+		ArgOfPericenter 243.45697
+		MeanAnomaly 327.77653
+	}
+	UniformRotation
+	{
+		Period 4.725518
+		Inclination 103.94544
+		AscendingNode 121.47051
+	}
+	InfoURL "https://arxiv.org/abs/2611.18481"
+}
+
 "TOI-1710 Ab:TOI-1710.01:b" "TOI-1710 A"
 {
 	Class "planet"
@@ -145053,7 +145770,7 @@
 	InfoURL "https://arxiv.org/abs/2405.14786"
 }
 
-"TOI-178 b:b" "TYC 6991-475-1"
+"TOI-178 Ab:b" "TOI-178 A"
 {
 	Class "planet"
 	Texture "rocky.*"
@@ -145079,7 +145796,7 @@
 	InfoURL "https://arxiv.org/abs/2101.09260v1"
 }
 
-"TOI-178 c:TOI-178.04:c" "TYC 6991-475-1"
+"TOI-178 Ac:TOI-178.04:c" "TOI-178 A"
 {
 	Class "planet"
 	Texture "venuslike.*"
@@ -145106,7 +145823,7 @@
 	InfoURL "https://arxiv.org/abs/2101.09260v1"
 }
 
-"TOI-178 d:TOI-178.01:d" "TYC 6991-475-1"
+"TOI-178 Ad:TOI-178.01:d" "TOI-178 A"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -145134,7 +145851,7 @@
 	InfoURL "https://arxiv.org/abs/2101.09260v1"
 }
 
-"TOI-178 e:TOI-178.03:e" "TYC 6991-475-1"
+"TOI-178 Ae:TOI-178.03:e" "TOI-178 A"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -145162,7 +145879,7 @@
 	InfoURL "https://arxiv.org/abs/2101.09260v1"
 }
 
-"TOI-178 f:TOI-178.05:f" "TYC 6991-475-1"
+"TOI-178 Af:TOI-178.05:f" "TOI-178 A"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -145190,7 +145907,7 @@
 	InfoURL "https://arxiv.org/abs/2101.09260v1"
 }
 
-"TOI-178 g:TOI-178.02:g" "TYC 6991-475-1"
+"TOI-178 Ag:TOI-178.02:g" "TOI-178 A"
 {
 	Class "planet"
 	Texture "exo-class3.*"
@@ -145434,11 +146151,11 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Radius 18101
+	Radius 18094
 	EllipticalOrbit
 	{
 		Epoch 2458909.543414
-		Period 0.04148174
+		Period 0.04148175
 		SemiMajorAxis 0.07235
 		Inclination 112.7158
 		AscendingNode 164.92514
@@ -145842,23 +146559,24 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
+	Mass 195.457
 	Radius 60823
 	EllipticalOrbit
 	{
-		Epoch 2458662.6558
-		Period 0.17380827
-		SemiMajorAxis 0.337
-		Eccentricity 0.57
-		Inclination 90.14591
-		AscendingNode 240.29015
-		ArgOfPericenter 264.40872
-		MeanAnomaly 2.28145
+		Epoch 2458662.64761
+		Period 0.17381068
+		SemiMajorAxis 0.3387
+		Eccentricity 0.524
+		Inclination 89.86094
+		AscendingNode 240.26755
+		ArgOfPericenter 229.50873
+		MeanAnomaly 12.87467
 	}
 	UniformRotation
 	{
-		Period 421.24043
-		Inclination 90.14591
-		AscendingNode 240.29015
+		Period 499.571515
+		Inclination 89.86094
+		AscendingNode 240.26755
 	}
 	InfoURL "https://arxiv.org/abs/2305.16495"
 }
@@ -146658,6 +147376,54 @@
 	InfoURL "https://iopscience.iop.org/article/10.3847/1538-3881/ac06cd"
 }
 
+"TOI-2079 b:TOI-2079.01:b" "TOI-2079"
+{
+	Class "planet"
+	Texture "venuslike.*"
+	GeomAlbedo 0.11
+	Radius 8410
+	EllipticalOrbit
+	{
+		Epoch 2459867.0215
+		Period 0.00408576
+		SemiMajorAxis 0.02025
+		Inclination 115.56057
+		AscendingNode 184.38969
+		ArgOfPericenter 149.47219
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 115.56057
+		AscendingNode -175.61031
+	}
+	InfoURL "https://arxiv.org/abs/2611.27522"
+}
+
+"TOI-2079 c:TOI-2079.02:c" "TOI-2079"
+{
+	Class "planet"
+	Texture "venuslike.*"
+	GeomAlbedo 0.11
+	Radius 10646
+	EllipticalOrbit
+	{
+		Epoch 2459866.5991
+		Period 0.02550979
+		SemiMajorAxis 0.068
+		Inclination 114.44953
+		AscendingNode 185.10823
+		ArgOfPericenter 149.77593
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 114.44953
+		AscendingNode -174.89177
+	}
+	InfoURL "https://arxiv.org/abs/2611.27522"
+}
+
 "TOI-2081 b:TOI-2081.01:b" "TOI-2081"
 {
 	Class "planet"
@@ -147102,25 +147868,27 @@
 "TOI-2120 b:TOI-2120.01:b" "TOI-2120"
 {
 	Class "planet"
-	Texture "venuslike.*"
-	GeomAlbedo 0.11
-	Radius 13519
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 5.81
+	Radius 14692
 	EllipticalOrbit
 	{
 		Epoch 2458795.82368
 		Period 0.01587903
 		SemiMajorAxis 0.0377
 		Eccentricity 0.32
-		Inclination 69.48413
-		AscendingNode 24.72321
-		ArgOfPericenter 145.93333
+		Inclination 69.46619
+		AscendingNode 24.73617
+		ArgOfPericenter 145.92879
 		MeanAnomaly 53.96651
 	}
 	UniformRotation
 	{
 		Period 84.934103
-		Inclination 69.48413
-		AscendingNode 24.72321
+		Inclination 69.46619
+		AscendingNode 24.73617
 	}
 	InfoURL "https://arxiv.org/abs/2405.12637v1"
 }
@@ -149064,11 +149832,11 @@
 	Texture "exo-class3.*"
 	Color [ 0.53 0.62 1 ]
 	GeomAlbedo 0.1
-	Radius 18881
+	Radius 19113
 	EllipticalOrbit
 	{
 		Epoch 2459494.61741973
-		Period 0.01216
+		Period 0.01215997
 		SemiMajorAxis 0.04169
 		Inclination 84.02796
 		AscendingNode 76.03747
@@ -149472,6 +150240,62 @@
 	InfoURL "https://arxiv.org/abs/2401.09657"
 }
 
+"TOI-2535 b:TOI-2535.01:b" "TOI-2535"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 314.638
+	Radius 59005
+	EllipticalOrbit
+	{
+		Epoch 2458576.8351
+		Period 0.02254841
+		SemiMajorAxis 0.07605
+		Eccentricity 0.19
+		Inclination 106.43518
+		AscendingNode 182.54736
+		ArgOfPericenter 121.51729
+		MeanAnomaly 23.85774
+	}
+	UniformRotation
+	{
+		Period 162.274716
+		Inclination 106.43518
+		AscendingNode 182.54736
+	}
+	InfoURL "https://arxiv.org/abs/2611.13343"
+}
+
+"TOI-2535 c:c" "TOI-2535"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Mass 172.905
+	Radius 62256
+	EllipticalOrbit
+	{
+		Epoch 2458576.6685
+		Period 0.0458997
+		SemiMajorAxis 0.12213
+		Eccentricity 0.1461
+		Inclination 104.09457
+		AscendingNode 177.15158
+		ArgOfPericenter 289.3854
+		MeanAnomaly 135.674
+	}
+	UniformRotation
+	{
+		Period 356.558397
+		Inclination 104.09457
+		AscendingNode 177.15158
+	}
+	InfoURL "https://arxiv.org/abs/2611.13343"
+}
+
 "TOI-2537 b:TOI-2537.01:b" "TOI-2537"
 {
 	Class "planet"
@@ -149799,6 +150623,35 @@
 		AscendingNode 55.32323
 	}
 	InfoURL "https://arxiv.org/abs/2603.22597"
+}
+
+"TOI-2665 b:TOI-2665.01:b" "TYC 7146-01976-1"
+{
+	Class "planet"
+	Texture "exo-class5.*"
+	NightTexture "exo-class5night.*"
+	Color [ 0.49 0.89 1 ]
+	GeomAlbedo 0.5
+	Mass 56.889
+	Radius 44597
+	EllipticalOrbit
+	{
+		Epoch 2458518.6446
+		Period 0.00779097
+		SemiMajorAxis 0.0412
+		Eccentricity 0.03
+		Inclination 102.49598
+		AscendingNode 128.83118
+		ArgOfPericenter 88.38556
+		MeanAnomaly 36.87393
+	}
+	UniformRotation
+	{
+		Period 67.928763
+		Inclination 102.49598
+		AscendingNode 128.83118
+	}
+	InfoURL "https://arxiv.org/abs/2611.19724v1"
 }
 
 "TOI-2669 b:TOI-2669.01:b" "TYC 5456-00076-1"
@@ -154678,6 +155531,31 @@
 	InfoURL "https://arxiv.org/abs/2312.03971"
 }
 
+"TOI-4642 Ab:TOI-4642.01:b" "TOI-4642 A"
+{
+	Class "planet"
+	Texture "rocky.*"
+	GeomAlbedo 0.11
+	Radius 7454
+	EllipticalOrbit
+	{
+		Epoch 2459449.129554
+		Period 0.0098624
+		SemiMajorAxis 0.03079
+		Inclination 70.03366
+		AscendingNode 33.07346
+		ArgOfPericenter 84.26314
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 70.03366
+		AscendingNode 33.07346
+	}
+	LunarLambert 1.0
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "TOI-4662 b:TOI-4662.01:b" "TOI-4662"
 {
 	Class "planet"
@@ -154835,6 +155713,31 @@
 		AscendingNode 86.72172
 	}
 	InfoURL "https://arxiv.org/abs/2603.22597"
+}
+
+"TOI-475 b:TOI-475.01:b" "TOI-475"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 17005
+	EllipticalOrbit
+	{
+		Epoch 2458475.526163
+		Period 0.02263259
+		SemiMajorAxis 0.06896
+		Inclination 88.70702
+		AscendingNode 87.01585
+		ArgOfPericenter 34.0613
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 88.70702
+		AscendingNode 87.01585
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-4773 b:TOI-4773.01:b" "TYC 5992-02066-1"
@@ -155053,6 +155956,31 @@
 		AscendingNode -157.22779
 	}
 	InfoURL "https://arxiv.org/abs/2409.07520"
+}
+
+"TOI-493 b:TOI-493.01:b" "TOI-493"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 28670
+	EllipticalOrbit
+	{
+		Epoch 2458493.31843
+		Period 0.01627499
+		SemiMajorAxis 0.05662
+		Inclination 101.34098
+		AscendingNode 117.55529
+		ArgOfPericenter 82.23365
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 101.34098
+		AscendingNode 117.55529
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-4930 b:TOI-4930.01:b" "TOI-4930"
@@ -155331,6 +156259,31 @@
 	InfoURL "https://arxiv.org/abs/2412.08527v1"
 }
 
+"TOI-5112 b:TOI-5112.01:b" "TOI-5112"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 13889
+	EllipticalOrbit
+	{
+		Epoch 2459546.786674
+		Period 0.04252652
+		SemiMajorAxis 0.10219
+		Inclination 97.93411
+		AscendingNode 108.751
+		ArgOfPericenter 85.46156
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 97.93411
+		AscendingNode 108.751
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "TOI-512 b:TOI-512.01:b" "TYC 7613-1495-1"
 {
 	Class "planet"
@@ -155600,6 +156553,31 @@
 		AscendingNode 152.26845
 	}
 	InfoURL "https://arxiv.org/abs/2608.21560"
+}
+
+"TOI-5172 b:TOI-5172.01:b" "TYC 4950-00072-1"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 20323
+	EllipticalOrbit
+	{
+		Epoch 2459552.170815
+		Period 0.01294163
+		SemiMajorAxis 0.04941
+		Inclination 112.8532
+		AscendingNode 193.51102
+		ArgOfPericenter 94.83354
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 112.8532
+		AscendingNode -166.48898
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-5174 b:TOI-5174.01:b" "TYC 4930-01080-1"
@@ -156224,6 +157202,31 @@
 	InfoURL "https://arxiv.org/abs/2507.01855"
 }
 
+"TOI-533 b:TOI-533.01:b" "TOI-533"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 22999
+	EllipticalOrbit
+	{
+		Epoch 2458469.702437
+		Period 0.05358408
+		SemiMajorAxis 0.13428
+		Inclination 86.06072
+		AscendingNode 80.86092
+		ArgOfPericenter 4.22962
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 86.06072
+		AscendingNode 80.86092
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "TOI-5335 Ab:TOI-5335.01:b" "TOI-5335 A"
 {
 	Class "planet"
@@ -156798,6 +157801,31 @@
 		AscendingNode 67.91436
 	}
 	InfoURL "https://arxiv.org/abs/2608.21560"
+}
+
+"TOI-5554 b:TOI-5554.01:b" "TYC 1907-01085-1"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 17074
+	EllipticalOrbit
+	{
+		Epoch 2459515.17161
+		Period 0.07308501
+		SemiMajorAxis 0.14826
+		Inclination 95.81027
+		AscendingNode 103.57427
+		ArgOfPericenter 95.96907
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 95.81027
+		AscendingNode 103.57427
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-5573 b:TOI-5573.01:b" "TOI-5573"
@@ -157628,6 +158656,31 @@
 	InfoURL "https://arxiv.org/abs/2405.06350"
 }
 
+"TOI-5722 b:TOI-5722.01:b" "TOI-5722"
+{
+	Class "planet"
+	Texture "exo-class3.*"
+	Color [ 0.53 0.62 1 ]
+	GeomAlbedo 0.1
+	Radius 40711
+	EllipticalOrbit
+	{
+		Epoch 2459432.697604
+		Period 0.16788255
+		SemiMajorAxis 0.28253
+		Inclination 103.69281
+		AscendingNode 235.80834
+		ArgOfPericenter 173.85719
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 103.69281
+		AscendingNode 235.80834
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
+}
+
 "TOI-5728 b:TOI-5728.01:b" "TOI-5728"
 {
 	Class "planet"
@@ -157699,6 +158752,31 @@
 		AscendingNode 109.52928
 	}
 	InfoURL "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag183/8442244"
+}
+
+"TOI-5735 b:TOI-5735.01:b" "TOI-5735"
+{
+	Class "planet"
+	Texture "rocky.*"
+	GeomAlbedo 0.11
+	Radius 5471
+	EllipticalOrbit
+	{
+		Epoch 2458683.544789
+		Period 0.00580646
+		SemiMajorAxis 0.0195
+		Inclination 109.51623
+		AscendingNode 144.8371
+		ArgOfPericenter 154.14631
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 109.51623
+		AscendingNode 144.8371
+	}
+	LunarLambert 1.0
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-5736 b:TOI-5736.01:b" "TOI-5736"
@@ -159348,13 +160426,14 @@
 	Radius 72288
 	EllipticalOrbit
 	{
-		Epoch 2460310.5
+		Epoch 2459901.0144
 		Period 0.02596916
 		SemiMajorAxis 0.0761
 		Eccentricity 0.02
 		Inclination 74.57083
 		AscendingNode 48.29793
 		ArgOfPericenter 230.32167
+		MeanAnomaly 333.58644
 	}
 	UniformRotation
 	{
@@ -160226,6 +161305,32 @@
 		AscendingNode 108.24499
 	}
 	InfoURL "https://arxiv.org/abs/2603.22597"
+}
+
+"TOI-6715 b:TOI-6715.01:b" "TOI-6715"
+{
+	Class "planet"
+	Texture "exo-class4.*"
+	NightTexture "exo-class4night.*"
+	Color [ 0 0.36 1 ]
+	GeomAlbedo 0.05
+	Radius 24847
+	EllipticalOrbit
+	{
+		Epoch 2460014.968644
+		Period 0.0078354
+		SemiMajorAxis 0.036
+		Inclination 111.82352
+		AscendingNode 157.46446
+		ArgOfPericenter 16.43275
+		MeanAnomaly 90
+	}
+	UniformRotation
+	{
+		Inclination 111.82352
+		AscendingNode 157.46446
+	}
+	InfoURL "https://arxiv.org/abs/2611.20785"
 }
 
 "TOI-6716 b:TOI-6716.01:b" "TOI-6716"
@@ -163030,7 +164135,7 @@
 		Inclination 69.33664
 		AscendingNode 345.18104
 		ArgOfPericenter 271.78767
-		MeanAnomaly 203.12
+		MeanAnomaly 269.09166
 	}
 	UniformRotation
 	{
@@ -163058,7 +164163,7 @@
 		Inclination 69.33549
 		AscendingNode 345.27251
 		ArgOfPericenter 268.75539
-		MeanAnomaly 69.86
+		MeanAnomaly 272.13742
 	}
 	UniformRotation
 	{
@@ -163086,7 +164191,7 @@
 		Inclination 69.33396
 		AscendingNode 345.4005
 		ArgOfPericenter 81.98022
-		MeanAnomaly 173.92
+		MeanAnomaly 97.78109
 	}
 	UniformRotation
 	{
@@ -163114,7 +164219,7 @@
 		Inclination 69.33616
 		AscendingNode 345.21861
 		ArgOfPericenter 199.14441
-		MeanAnomaly 347.95
+		MeanAnomaly 341.81351
 	}
 	UniformRotation
 	{
@@ -163142,7 +164247,7 @@
 		Inclination 69.33721
 		AscendingNode 345.13751
 		ArgOfPericenter 99.61302
-		MeanAnomaly 113.61
+		MeanAnomaly 80.05101
 	}
 	UniformRotation
 	{
@@ -163170,7 +164275,7 @@
 		Inclination 69.33621
 		AscendingNode 345.21495
 		ArgOfPericenter 286.7757
-		MeanAnomaly 265.08
+		MeanAnomaly 254.09916
 	}
 	UniformRotation
 	{
@@ -163198,7 +164303,7 @@
 		Inclination 69.33588
 		AscendingNode 345.24121
 		ArgOfPericenter 69.68643
-		MeanAnomaly 269.72
+		MeanAnomaly 110.47282
 	}
 	UniformRotation
 	{
@@ -163696,25 +164801,25 @@
 	Class "planet"
 	Texture "neptunelike.*"
 	GeomAlbedo 0.45
-	Mass 66.741
-	Radius 50741
-	Oblateness 0.06
+	Mass 128.398
+	Radius 59169
+	Oblateness 0.08
 	EllipticalOrbit
 	{
 		Epoch 2451411.05
 		Period 2.11186858
 		SemiMajorAxis 0.88
 		Eccentricity 0.46
-		Inclination 110.12659
-		AscendingNode 211.43613
-		ArgOfPericenter 230.71272
+		Inclination 89.70588
+		AscendingNode 91.11533
+		ArgOfPericenter 52.75241
 		MeanAnomaly 268.04
 	}
 	UniformRotation
 	{
-		Period 18.252178
-		Inclination 110.12659
-		AscendingNode 211.43613
+		Period 19.281021
+		Inclination 89.70588
+		AscendingNode 91.11533
 	}
 	InfoURL "https://arxiv.org/abs/2203.16504"
 }
@@ -164874,17 +165979,17 @@
 		Epoch 2457368.4973
 		Period 0.00298814
 		SemiMajorAxis 0.02399
-		Inclination 35.9398
-		AscendingNode 78.46087
-		ArgOfPericenter 108.56136
+		Inclination 94.89335
+		AscendingNode 91.8999
+		ArgOfPericenter 96.00531
 		MeanAnomaly 90
 	}
 	UniformRotation
 	{
 		Epoch 2457368.4973
-		Inclination 35.9398
-		AscendingNode 78.46087
-		MeridianAngle 198.56136
+		Inclination 94.89335
+		AscendingNode 91.8999
+		MeridianAngle 186.00531
 	}
 	InfoURL "https://arxiv.org/abs/0812.3240"
 }
@@ -167807,7 +168912,7 @@
 	NightTexture "exo-class5night.*"
 	Color [ 0.49 0.89 1 ]
 	GeomAlbedo 0.017
-	Mass 369.938
+	Mass 381.062
 	Radius 91723
 	Oblateness 0.01
 	EllipticalOrbit
@@ -167826,6 +168931,35 @@
 		AscendingNode 351.80213
 	}
 	InfoURL "https://arxiv.org/abs/0801.1509"
+}
+
+"WASP-4 c:c" "TYC 8017-108-1"
+{
+	Class "planet"
+	Texture "exo-class1.*"
+	Color [ 0.96 0.96 1 ]
+	GeomAlbedo 0.75
+	Mass 2955.693
+	Radius 68218
+	Oblateness 0.07
+	EllipticalOrbit
+	{
+		Epoch 2458260
+		Period 29.02121834
+		SemiMajorAxis 9.24795
+		Eccentricity 0.04
+		Inclination 69.23557
+		AscendingNode 351.80213
+		ArgOfPericenter 98.50664
+		MeanAnomaly 123.02202
+	}
+	UniformRotation
+	{
+		Period 3.563892
+		Inclination 69.23557
+		AscendingNode 351.80213
+	}
+	InfoURL "https://arxiv.org/abs/2611.16782"
 }
 
 "WASP-41 b:TOI-780.01:b" "TYC 7247-587-1"
@@ -169961,7 +171095,7 @@
 	EllipticalOrbit
 	{
 		Epoch 2460781.5
-		Period 45.51474831
+		Period 44.76060557
 		SemiMajorAxis 14
 		Inclination 74.10957
 		AscendingNode 334.64612
@@ -169989,7 +171123,7 @@
 	EllipticalOrbit
 	{
 		Epoch 2460781.5
-		Period 377.51019717
+		Period 371.23442819
 		SemiMajorAxis 57.3
 		Inclination 74.10957
 		AscendingNode 334.64612

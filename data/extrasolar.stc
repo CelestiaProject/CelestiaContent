@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2019-2026 Thomas W. Tarrants
 # SPDX-License-Identifier: CC-BY-4.0
-# This .stc file was created by Thomas Tarrants on 23/Oct/2026,
+# This .stc file was created by Thomas Tarrants on 28/Nov/2026,
 # You can contact me for any reason at twtarrants@gmail.com.
 # 
 # This source information for this file has been gathered from numerous sources ranging from SIMBAD
@@ -495,12 +495,13 @@ Barycenter 50316 "24 LMi:HR 4027:TIC 1042868"
 	AppMag 4.99
 	SpectralType "A2V"
 	Temperature 8000
-	SemiAxes [ 1 0.973 1 ]
+	Radius 1182690
+	SemiAxes [ 1 0.647 1 ]
 	UniformRotation
 	{
-		Period 29.494752
-		Inclination 43.94837
-		AscendingNode 78.56391
+		Period 25.452324
+		Inclination 145.66401
+		AscendingNode 213.45615
 	}
 }
 
@@ -699,8 +700,8 @@ Barycenter "2M 1510 AB:2MASS J15104786-2818174"
 	UniformRotation
 	{
 		Period 35.76
-		Inclination 27.28686
-		AscendingNode 38.28513
+		Inclination 38.44289
+		AscendingNode 57.06732
 	}
 }
 
@@ -1136,8 +1137,8 @@ Barycenter "41 Her"
 
 Barycenter 21547 "c Eri:51 Eri:HR 1474"
 {
-	RA 69.402594218706
-	Dec -2.480169514298
+	RA 69.402593431051
+	Dec -2.480166961428
 	Distance 97.5347179
 }
 
@@ -1208,8 +1209,8 @@ Barycenter "c Eri B:51 Eri B:GJ 3305:HR 1474 B:HD 29391 B:SBC9 269"
 	UniformRotation
 	{
 		Period 21.6
-		Inclination 21.87352
-		AscendingNode 28.49094
+		Inclination 39.53569
+		AscendingNode 38.74922
 	}
 }
 
@@ -1367,7 +1368,7 @@ Barycenter "RHO1 Cnc:55 Cnc:Gliese 324"
 	AppMag 4.74
 	SpectralType "G5V"
 	Temperature 5538
-	Radius 686447
+	Radius 671350
 	UniformRotation
 	{
 		Period 770.4
@@ -1922,10 +1923,11 @@ Barycenter "AB Dor B:HD 36705 B"
 	Distance 163.5277496
 	AppMag 9.205
 	SpectralType "K2V"
-	Temperature 4875
+	Temperature 5045
+	Radius 709614
 	UniformRotation
 	{
-		Period 93.6
+		Period 92.4
 		Inclination 56.62997
 		AscendingNode 277.33259
 	}
@@ -2004,8 +2006,8 @@ Barycenter "AD 3116:EPIC 211946007:NGC 2632 HSHJ 430"
 	UniformRotation
 	{
 		Period 24.168
-		Inclination 107.15379
-		AscendingNode 335.6383
+		Inclination 13.53465
+		AscendingNode 71.34455
 	}
 }
 
@@ -2497,8 +2499,8 @@ Barycenter 114458 "BD-00 4475"
 	UniformRotation
 	{
 		Period 600
-		Inclination 90.94931
-		AscendingNode 86.36451
+		Inclination 94.45931
+		AscendingNode -119.53796
 	}
 }
 
@@ -3967,6 +3969,23 @@ Barycenter "CWW 89 A:EPIC 219388192 A:TIC 130633912 A:TOI-7497 A"
 	Radius 361764
 }
 
+17378 "Rana:DEL Eri:23 Eri:Gliese 150:HR 1136"
+{
+	RA 55.812087
+	Dec -9.763391222222
+	Distance 29.6437092
+	AppMag 3.54
+	SpectralType "K0IV"
+	Temperature 5022
+	Radius 1634895
+	UniformRotation
+	{
+		Period 1189.632
+		Inclination 63.33287
+		AscendingNode 26.02864
+	}
+}
+
 Barycenter "2MASS J01033563-5515561:Delorme 1"
 {
 	RA 15.898475166238
@@ -4643,7 +4662,7 @@ Barycenter 19921 "EPS Ret:GJ 9153:Gliese 167.3:HR 1355"
 {
 	RA 209.5063639
 	Dec 31.69549231
-	Distance 240.7980159
+	Distance 239.3788644
 	AppMag 12.405
 	SpectralType "K8"
 	Temperature 4034
@@ -4651,8 +4670,8 @@ Barycenter 19921 "EPS Ret:GJ 9153:Gliese 167.3:HR 1355"
 	UniformRotation
 	{
 		Period 319.2
-		Inclination 55.27778
-		AscendingNode 49.54426
+		Inclination 64.4951
+		AscendingNode 37.33012
 	}
 }
 
@@ -5171,12 +5190,12 @@ Barycenter "GJ 1265:EPIC 205913009:LHS 3776:LP 819-52"
 	AppMag 12.018
 	SpectralType "M3.5"
 	Temperature 3370
-	Radius 264366
+	Radius 261583
 	UniformRotation
 	{
 		Period 600
-		Inclination 23.3763
-		AscendingNode 34.83443
+		Inclination 60.8749
+		AscendingNode 148.60216
 	}
 }
 
@@ -5417,8 +5436,8 @@ Barycenter 1292 "GJ 3021"
 	UniformRotation
 	{
 		Period 1380
-		Inclination 24.1513
-		AscendingNode 89.96071
+		Inclination 150.78077
+		AscendingNode 306.77397
 	}
 }
 
@@ -5525,8 +5544,8 @@ Replace "GJ 3222 B:HD 21175 B"
 	UniformRotation
 	{
 		Period 806.4
-		Inclination 70.46385
-		AscendingNode -33.14329
+		Inclination 102.77156
+		AscendingNode 312.00144
 	}
 }
 
@@ -6187,8 +6206,8 @@ Barycenter "Gliese 458"
 	UniformRotation
 	{
 		Period 789.6
-		Inclination 121.45553
-		AscendingNode 39.77969
+		Inclination 118.5233
+		AscendingNode 37.41674
 	}
 }
 
@@ -6287,8 +6306,8 @@ Barycenter "Gliese 458"
 	UniformRotation
 	{
 		Period 864
-		Inclination 124.02774
-		AscendingNode 71.38593
+		Inclination 110.66447
+		AscendingNode 86.52311
 	}
 }
 
@@ -6400,13 +6419,13 @@ Barycenter "Gliese 617:HD 147379"
 	Distance 33.8637953
 	AppMag 9.7
 	SpectralType "M1"
-	Temperature 3129
-	Radius 374774
+	Temperature 3674
+	Radius 359677
 	UniformRotation
 	{
 		Period 571.2
-		Inclination 51.37827
-		AscendingNode 36.57367
+		Inclination 133.36543
+		AscendingNode 133.32219
 	}
 }
 
@@ -6427,8 +6446,8 @@ Barycenter "Gliese 617:HD 147379"
 
 Barycenter 85647 "Gliese 676"
 {
-	RA 262.550354588136
-	Dec -51.637728061349
+	RA 262.550704964563
+	Dec -51.63779906391
 	Distance 52.297939
 }
 
@@ -6439,11 +6458,13 @@ Barycenter 85647 "Gliese 676"
 	Distance 52.297939
 	AppMag 9.585
 	SpectralType "M0V"
+	Temperature 3851
+	Radius 451509
 	UniformRotation
 	{
 		Period 988.8
-		Inclination 63.67836
-		AscendingNode 207.08705
+		Inclination 63.01791
+		AscendingNode 329.15104
 	}
 }
 
@@ -6758,13 +6779,13 @@ Barycenter 98767 "Gliese 777:GJ 9683:HR 7670:BD+29 3872"
 	Distance 28.710924
 	AppMag 10.366
 	SpectralType "M3.5"
-	Temperature 3467
-	Radius 313065
+	Temperature 3407
+	Radius 322805
 	UniformRotation
 	{
 		Period 970.8
-		Inclination 109.78552
-		AscendingNode 143.71715
+		Inclination 142.01976
+		AscendingNode 141.9323
 	}
 }
 
@@ -6975,25 +6996,10 @@ Barycenter "Gliese 900 BC"
 	}
 }
 
-60093 "GJ 9404:Wolf 408"
-{
-	RA 184.850379166667
-	Dec 28.382371416667
-	Distance 77.8385781
-	AppMag 10.23 # From 2MASS JHK
-	SpectralType "M0.5V"
-	UniformRotation
-	{
-		Period 556.8
-		Inclination 55.4142
-		AscendingNode -23.8925
-	}
-}
-
 Barycenter "GJ 9452"
 {
-	RA 203.172611192678
-	Dec 75.005801013008
+	RA 203.172609011882
+	Dec 75.005802397558
 	Distance 115.4563464
 }
 
@@ -10793,9 +10799,9 @@ Barycenter 56508 "HR 4459"
 
 56572 "Sagarmatha:EPIC 201172543"
 {
-	RA 173.966666666667
-	Dec -4.755833333333
-	Distance 161.7869881
+	RA 173.96468
+	Dec -4.755695722222
+	Distance 161.7918034
 	AppMag 8.42
 	SpectralType "G8V"
 	Temperature 5582
@@ -10803,8 +10809,8 @@ Barycenter 56508 "HR 4459"
 	UniformRotation
 	{
 		Period 936
-		Inclination 66.00331
-		AscendingNode 0.77157
+		Inclination 66.00326
+		AscendingNode 0.77012
 	}
 }
 
@@ -11244,8 +11250,8 @@ Barycenter 59278
 	UniformRotation
 	{
 		Period 570.686013
-		Inclination 63.43633
-		AscendingNode 18.49642
+		Inclination 110.3599
+		AscendingNode 172.63526
 	}
 }
 
@@ -12186,9 +12192,9 @@ Barycenter "HR 4934 B:HD 113337 B"
 	Radius 1043550
 	UniformRotation
 	{
-		Period 289.101324
-		Inclination 105.79596
-		AscendingNode 110.74556
+		Period 120
+		Inclination 139.42171
+		AscendingNode 18.86611
 	}
 }
 
@@ -12248,9 +12254,9 @@ Barycenter 8541
 
 63833 "GJ 9425:Gliese 496.1"
 {
-	RA 196.2375
-	Dec -52.443055555556
-	Distance 53.1286248
+	RA 196.239485416667
+	Dec -52.442923861111
+	Distance 53.1890138
 	AppMag 9.02
 	SpectralType "K9V"
 	Temperature 4685
@@ -12258,8 +12264,8 @@ Barycenter 8541
 	UniformRotation
 	{
 		Period 600
-		Inclination 43.7754
-		AscendingNode 59.5101
+		Inclination 112.80818
+		AscendingNode -162.00687
 	}
 }
 
@@ -12438,6 +12444,21 @@ Barycenter "HD 114762 A:SBC9 2406"
 		Period 1089.868743
 		Inclination 115.29185
 		AscendingNode 113.40994
+	}
+}
+
+64550
+{
+	RA 198.467607083333
+	Dec -45.185801361111
+	Distance 81.5677768
+	AppMag 6.94
+	SpectralType "G1.5V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 51.10021
+		AscendingNode 55.03046
 	}
 }
 
@@ -12716,6 +12737,21 @@ Barycenter 65117
 	}
 }
 
+66487
+{
+	RA 204.454524166667
+	Dec -35.448891333333
+	Distance 156.135484
+	AppMag 9.33
+	SpectralType "K2V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 60.62222
+		AscendingNode 50.75885
+	}
+}
+
 Barycenter 66435 "HR 5139"
 {
 	RA 204.293924199318
@@ -12769,8 +12805,8 @@ Barycenter 66435 "HR 5139"
 
 Barycenter 9094 "Gliese 81.1:GJ 9063"
 {
-	RA 29.292342534681
-	Dec -10.244660545518
+	RA 29.292603852904
+	Dec -10.244913246689
 	Distance 109.4887699
 }
 
@@ -12786,8 +12822,8 @@ Barycenter 9094 "Gliese 81.1:GJ 9063"
 	UniformRotation
 	{
 		Period 963.510468
-		Inclination 101.45516
-		AscendingNode -128.98687
+		Inclination 60.47556
+		AscendingNode -10.58994
 	}
 }
 
@@ -13463,8 +13499,25 @@ Barycenter 70950 "Gliese 554:SBC9 3629"
 	UniformRotation
 	{
 		Period 793.916713
-		Inclination 70.54076
-		AscendingNode 52.08135
+		Inclination 104.52866
+		AscendingNode -60.73307
+	}
+}
+
+71639 "HR 5457:TIC 128703021"
+{
+	RA 219.795192916667
+	Dec -46.584476361111
+	Distance 110.8989727
+	AppMag 6.07
+	SpectralType "F8V"
+	Temperature 6281
+	Radius 1110539
+	UniformRotation
+	{
+		Period 600
+		Inclination 107.5373
+		AscendingNode -138.21129
 	}
 }
 
@@ -15437,9 +15490,9 @@ Barycenter 81375
 
 81681 "Gliese 634.1:GJ 9573"
 {
-	RA 250.283333333333
-	Dec -2.857222222222
-	Distance 99.3593768
+	RA 250.2842275
+	Dec -2.857278222222
+	Distance 99.072053
 	AppMag 7.22
 	SpectralType "G0V"
 	Temperature 5680
@@ -15447,8 +15500,8 @@ Barycenter 81375
 	UniformRotation
 	{
 		Period 600
-		Inclination 76.43701
-		AscendingNode 53.21991
+		Inclination 76.43729
+		AscendingNode 53.22071
 	}
 }
 
@@ -15515,8 +15568,8 @@ Barycenter 82233
 	UniformRotation
 	{
 		Period 775.755219
-		Inclination 74.6514
-		AscendingNode 97.0171
+		Inclination 96.93749
+		AscendingNode -104.3994
 	}
 }
 
@@ -15694,18 +15747,18 @@ Barycenter 83020 "V1090 Her:Gliese 649.1 AB"
 
 83547 "Rapeto"
 {
-	RA 256.129166666667
-	Dec -43.309722222222
-	Distance 158.2590599
-	AppMag 7.39
+	RA 256.128627916667
+	Dec -43.309768361111
+	Distance 157.8836754
+	AppMag 7.38
 	SpectralType "F8V"
 	Temperature 6076
 	Radius 932238
 	UniformRotation
 	{
 		Period 336
-		Inclination 77.83513
-		AscendingNode 96.73469
+		Inclination 97.2016
+		AscendingNode -98.04536
 	}
 }
 
@@ -16660,7 +16713,7 @@ Barycenter 1666
 	AppMag 5.97
 	SpectralType "K1III"
 	Temperature 5020
-	Radius 3221091
+	Radius 3095865
 	UniformRotation
 	{
 		Period 600
@@ -17796,9 +17849,9 @@ Barycenter 13642 "GJ 9105"
 
 95262 "Sika"
 {
-	RA 290.720833333333
-	Dec -32.919166666667
-	Distance 196.6976025
+	RA 290.720770833333
+	Dec -32.919052527778
+	Distance 195.577094
 	AppMag 7.86
 	SpectralType "G1V"
 	Temperature 5781
@@ -17806,8 +17859,8 @@ Barycenter 13642 "GJ 9105"
 	UniformRotation
 	{
 		Period 600
-		Inclination 79.12145
-		AscendingNode -161.39652
+		Inclination 95.94469
+		AscendingNode 119.74069
 	}
 }
 
@@ -18816,6 +18869,22 @@ Barycenter 104436
 	InfoURL "https://arxiv.org/abs/2208.12720"
 }
 
+103854
+{
+	RA 315.662559791667
+	Dec -61.880554027778
+	Distance 291.9615588
+	AppMag 8.81
+	SpectralType "G2V"
+	Temperature 5763
+	UniformRotation
+	{
+		Period 600
+		Inclination 75.47385
+		AscendingNode 162.87729
+	}
+}
+
 14530
 {
 	RA 46.90798875
@@ -18844,6 +18913,23 @@ Barycenter 104436
 		Period 600
 		Inclination 69.61713
 		AscendingNode 163.98424
+	}
+}
+
+104045
+{
+	RA 316.18394875
+	Dec -4.828896166667
+	Distance 175.4357419
+	AppMag 8.34
+	SpectralType "G5V"
+	Temperature 5826
+	Radius 730485
+	UniformRotation
+	{
+		Period 590.4
+		Inclination 73.11688
+		AscendingNode -45.25984
 	}
 }
 
@@ -19059,6 +19145,22 @@ Barycenter "HD 202772"
 		Period 392.021395
 		Inclination 74.77895
 		AscendingNode 37.14225
+	}
+}
+
+105606
+{
+	RA 320.844022083333
+	Dec -41.552513472222
+	Distance 114.5146679
+	AppMag 7.6
+	SpectralType "G8IV"
+	Temperature 5493
+	UniformRotation
+	{
+		Period 600
+		Inclination 22.92694
+		AscendingNode 184.92238
 	}
 }
 
@@ -19467,17 +19569,17 @@ Barycenter 108162
 
 15527
 {
-	RA 50.0125
-	Dec -28.853888888889
-	Distance 116.9270704
+	RA 50.0149075
+	Dec -28.854072333333
+	Distance 117.002474
 	AppMag 7.38
 	SpectralType "G1.5V"
 	Temperature 5789
 	UniformRotation
 	{
 		Period 566.638595
-		Inclination 71.12083
-		AscendingNode -96.95999
+		Inclination 74.45744
+		AscendingNode 51.71863
 	}
 }
 
@@ -20130,8 +20232,8 @@ Barycenter 111553 "TOI-141:TIC 403224672"
 
 Barycenter 112414 "HR 8658"
 {
-	RA 341.530178629972
-	Dec -48.977149178522
+	RA 341.530512912318
+	Dec -48.977304089523
 	Distance 129.3264352
 }
 
@@ -20835,8 +20937,8 @@ Barycenter "GJ 4340 A:HR 8935 A:HD 221420 A"
 
 Barycenter 116906
 {
-	RA 355.460308950897
-	Dec -5.983218781561
+	RA 355.460312873724
+	Dec -5.983221046406
 	Distance 137.6691429
 }
 
@@ -20852,8 +20954,8 @@ Barycenter 116906
 	UniformRotation
 	{
 		Period 609.763928
-		Inclination 113.05173
-		AscendingNode 179.0618
+		Inclination 68.1682
+		AscendingNode 9.04766
 	}
 }
 
@@ -20881,6 +20983,21 @@ Barycenter 116906
 		Period 663.198437
 		Inclination 66.48665
 		AscendingNode -2.78797
+	}
+}
+
+118009
+{
+	RA 359.0428025
+	Dec -72.002178722222
+	Distance 161.8656744
+	AppMag 9.94
+	SpectralType "G5V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 67.51335
+		AscendingNode -0.70143
 	}
 }
 
@@ -21020,9 +21137,9 @@ Barycenter 116906
 
 96078 "Uruk:BD+16 3883"
 {
-	RA 293.016666666667
-	Dec 16.474166666667
-	Distance 356.2211627
+	RA 293.017337083333
+	Dec 16.47428975
+	Distance 353.7906871
 	AppMag 8.97
 	SpectralType "F8V"
 	Temperature 6208
@@ -21030,8 +21147,8 @@ Barycenter 116906
 	UniformRotation
 	{
 		Period 409.801127
-		Inclination 75.48984
-		AscendingNode 81.55822
+		Inclination 75.49005
+		AscendingNode 81.55889
 	}
 }
 
@@ -21425,16 +21542,16 @@ Barycenter "HD 23596 A"
 
 Barycenter 18387
 {
-	RA 58.951891679043
-	Dec -65.186445688963
-	Distance 181.6823176
+	RA 58.953881652881
+	Dec -65.1864691691
+	Distance 181.9255336
 }
 
 "HD 25171 A"
 {
-	RA 58.954166666667
-	Dec -65.186666666667
-	Distance 181.6823176
+	RA 58.956000416667
+	Dec -65.186674972222
+	Distance 181.9255336
 	AppMag 7.79
 	SpectralType "F8V"
 	Temperature 6160
@@ -21442,16 +21559,16 @@ Barycenter 18387
 	UniformRotation
 	{
 		Period 854.4
-		Inclination 24.86124
-		AscendingNode -108.56945
+		Inclination 37.34479
+		AscendingNode 56.29294
 	}
 }
 
 "HD 25171 B"
 {
-	RA 58.936184572165
-	Dec -65.184920001364
-	Distance 181.6823176
+	RA 58.938042362397
+	Dec -65.184930642033
+	Distance 181.9255336
 	AbsMag 12.8
 	SpectralType "M4"
 	Temperature 3156
@@ -22644,6 +22761,21 @@ Barycenter 22491
 	}
 }
 
+23575
+{
+	RA 76.02602625
+	Dec -0.649056555556
+	Distance 158.0880005
+	AppMag 8.6
+	SpectralType "G6V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 86.04779
+		AscendingNode -81.48667
+	}
+}
+
 23884
 {
 	RA 76.982349333333
@@ -23025,6 +23157,22 @@ Barycenter 1003431574 "HD 349013:TOI-4463"
 	}
 }
 
+25421 "GJ 1079"
+{
+	RA 81.561409083333
+	Dec -32.504765166667
+	Distance 58.2569324
+	AppMag 7.711
+	SpectralType "K3V"
+	Temperature 4808
+	UniformRotation
+	{
+		Period 600
+		Inclination 88.30662
+		AscendingNode 83.3758
+	}
+}
+
 671 "HR 16"
 {
 	RA 2.073052916667
@@ -23039,6 +23187,22 @@ Barycenter 1003431574 "HD 349013:TOI-4463"
 		Period 600
 		Inclination 111.63557
 		AscendingNode -168.28338
+	}
+}
+
+669
+{
+	RA 2.068173333333
+	Dec -14.824491194444
+	Distance 89.073045
+	AppMag 7.03
+	SpectralType "G1V"
+	Temperature 5770
+	UniformRotation
+	{
+		Period 600
+		Inclination 36.8148
+		AscendingNode 329.81335
 	}
 }
 
@@ -23229,8 +23393,8 @@ Barycenter 27253 "HR 1988"
 	UniformRotation
 	{
 		Period 759.6
-		Inclination 61.85745
-		AscendingNode 118.1508
+		Inclination 50.83662
+		AscendingNode 145.6169
 	}
 }
 
@@ -23263,8 +23427,8 @@ Barycenter 27253 "HR 1988"
 
 27384 "BD-08 1218"
 {
-	RA 86.995833333333
-	Dec -8.327777777778
+	RA 86.996564583333
+	Dec -8.327700194444
 	Distance 299.0063225
 	AppMag 8.27
 	SpectralType "K0IV"
@@ -23273,8 +23437,8 @@ Barycenter 27253 "HR 1988"
 	UniformRotation
 	{
 		Period 1104
-		Inclination 74.99712
-		AscendingNode -65.1717
+		Inclination 98.71492
+		AscendingNode 103.51118
 	}
 }
 
@@ -24112,8 +24276,8 @@ Barycenter 1011220133 "HD 44717:TIC 293853437:TOI-629"
 	UniformRotation
 	{
 		Period 600
-		Inclination 46.21995
-		AscendingNode -43.43464
+		Inclination 90.50221
+		AscendingNode 94.44401
 	}
 }
 
@@ -24633,7 +24797,7 @@ Barycenter 4311
 		AscendingNode 222.46053
 		ArgOfPericenter 108.87789
 	}
-	InfoURL "https://cdsads.u-strasbg.fr/cgi-bin/nph-bib_query?2010a%26a...512a..47s&db_key=ast&nosetcookie=1"
+	InfoURL "https://arxiv.org/abs/0912.3216"
 }
 
 34801
@@ -25294,6 +25458,21 @@ Barycenter "HD 65216 B"
 		Period 600
 		Inclination 124.62263
 		AscendingNode 329.88633
+	}
+}
+
+39039
+{
+	RA 119.808345
+	Dec -52.151541277778
+	Distance 176.7668751
+	AppMag 9.2
+	SpectralType "K0V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 71.77719
+		AscendingNode 108.48362
 	}
 }
 
@@ -26162,13 +26341,13 @@ Barycenter 45406 "BD+23 2063"
 	Distance 215.3712693
 	AppMag 9
 	SpectralType "G5"
-	Temperature 5645
-	Radius 730485
+	Temperature 5541
+	Radius 729789
 	UniformRotation
 	{
-		Period 890.941187
-		Inclination 108.35352
-		AscendingNode 137.56564
+		Period 890.092672
+		Inclination 111.73291
+		AscendingNode 132.26137
 	}
 }
 
@@ -26342,13 +26521,13 @@ Barycenter "HD 82139"
 	Distance 90.0590617
 	AppMag 6.53
 	SpectralType "G0"
-	Temperature 5874
+	Temperature 6011
 	Radius 716571
 	UniformRotation
 	{
 		Period 432
-		Inclination 77.11936
-		AscendingNode 87.19172
+		Inclination 62.43705
+		AscendingNode 82.46469
 	}
 }
 
@@ -26423,8 +26602,8 @@ Barycenter "HD 8326"
 
 Barycenter 6511
 {
-	RA 20.9042620679
-	Dec -41.270193453244
+	RA 20.904224698097
+	Dec -41.270210012246
 	Distance 181.1113005
 }
 
@@ -26440,8 +26619,8 @@ Barycenter 6511
 	UniformRotation
 	{
 		Period 600
-		Inclination 75.77315
-		AscendingNode -129.27034
+		Inclination 65.1437
+		AscendingNode 19.77419
 	}
 }
 
@@ -27052,8 +27231,8 @@ Barycenter "GJ 9326 AC:HR 4067 AC:HD 89744 AC"
 	UniformRotation
 	{
 		Period 744
-		Inclination 66.55546
-		AscendingNode -10.61572
+		Inclination 100.03339
+		AscendingNode 118.15839
 	}
 }
 
@@ -28060,6 +28239,21 @@ Barycenter 116454 "K2-2:EPIC 60021410:TIC 422618449:TOI-6836"
 	}
 }
 
+18918
+{
+	RA 60.8253875
+	Dec -22.815445222222
+	Distance 126.4616964
+	AppMag 10.326
+	SpectralType "K5V"
+	UniformRotation
+	{
+		Period 600
+		Inclination 71.70293
+		AscendingNode -86.06069
+	}
+}
+
 35173 "BD-03 1821"
 {
 	RA 109.044479583333
@@ -28384,22 +28578,6 @@ Barycenter "TOI-129 AB"
 	}
 }
 
-79431 "Sharjah"
-{
-	RA 243.174084166667
-	Dec -18.875503111111
-	Distance 47.4179193
-	AppMag 11.372
-	SpectralType "M3V"
-	Temperature 3191
-	UniformRotation
-	{
-		Period 600
-		Inclination 99.60595
-		AscendingNode -152.47178
-	}
-}
-
 8152 "TOI-266:TIC 164767175"
 {
 	RA 26.20964875
@@ -28414,6 +28592,23 @@ Barycenter "TOI-129 AB"
 		Period 600
 		Inclination 68.48818
 		AscendingNode 27.04985
+	}
+}
+
+88962 "GJ 4042"
+{
+	RA 272.388592083333
+	Dec -12.038884805556
+	Distance 88.9426067
+	AppMag 10.47
+	SpectralType "K7V"
+	Temperature 3993
+	Radius 475163
+	UniformRotation
+	{
+		Period 408
+		Inclination 120.06189
+		AscendingNode 84.50453
 	}
 }
 
@@ -28462,9 +28657,9 @@ Barycenter "TOI-129 AB"
 	Radius 928064
 	UniformRotation
 	{
-		Period 600
-		Inclination 80.00014
-		AscendingNode 220.60756
+		Period 48
+		Inclination 78.44214
+		AscendingNode 221.09006
 	}
 }
 
@@ -30082,7 +30277,7 @@ Barycenter 1004481238 "K2-175:EPIC 210643811"
 	Dec 10.982941
 	Distance 507.209655
 	AppMag 11.997
-	SpectralType "K1"
+	SpectralType "G9V"
 	Temperature 5159
 	Radius 551690
 	UniformRotation
@@ -30121,7 +30316,7 @@ Barycenter 1004481238 "K2-175:EPIC 210643811"
 	Radius 531515
 	UniformRotation
 	{
-		Period 600
+		Period 614.349886
 		Inclination 104.49058
 		AscendingNode 126.03144
 	}
@@ -31258,7 +31453,7 @@ Barycenter "K2-228"
 	Dec -3.831894792307
 	Distance 698.5716048
 	AppMag 11.78
-	SpectralType "G4"
+	SpectralType "G3V"
 	Temperature 5677
 	Radius 640044
 	UniformRotation
@@ -31796,14 +31991,14 @@ Barycenter 1007391283 "K2-267:EPIC 246851721"
 	Dec 13.014675
 	Distance 1186.7126203
 	AppMag 11.78
-	SpectralType "F9"
-	Temperature 6035
-	Radius 911367
+	SpectralType "F7V"
+	Temperature 6209
+	Radius 1008765
 	UniformRotation
 	{
-		Period 600
-		Inclination 104.5897
-		AscendingNode 124.90181
+		Period 284.16
+		Inclination 104.55841
+		AscendingNode 124.59827
 	}
 }
 
@@ -35357,7 +35552,7 @@ Barycenter "K2-54:EPIC 205916793"
 	Radius 1161819
 	UniformRotation
 	{
-		Period 548.042348
+		Period 653.76
 		Inclination 69.63216
 		AscendingNode -34.31947
 	}
@@ -35967,7 +36162,7 @@ Barycenter 116805 "KAP And:19 And:HR 8976"
 	SpectralType "B9IVn"
 	Temperature 11327
 	Radius 1467231
-	SemiAxes [ 1 0.941 1 ]
+	SemiAxes [ 1 0.784 1 ]
 	EllipticalOrbit
 	{
 		Epoch 2460206.5
@@ -42549,12 +42744,12 @@ Barycenter "Kepler-1251:KOI-2482:KIC 11403389"
 	Dec 44.208511
 	Distance 3695.3194295
 	AppMag 10.51
-	SpectralType "F7"
+	SpectralType "F7IV"
 	Temperature 6271
 	Radius 944761
 	UniformRotation
 	{
-		Period 600
+		Period 173.04
 		Inclination 83.69817
 		AscendingNode -72.70056
 	}
@@ -43164,7 +43359,7 @@ Barycenter "Kepler-1288:KOI-2608:KIC 6269070"
 	AppMag 11.81
 	SpectralType "G4V"
 	Temperature 5814
-	Radius 1140948
+	Radius 1149992
 	UniformRotation
 	{
 		Period 714.72
@@ -46713,12 +46908,12 @@ Barycenter "Kepler-1445:KOI-3245:KIC 8073705"
 	Dec 44.529105555556
 	Distance 3502.5609954
 	AppMag 11.806 # From 2MASS JHK
-	SpectralType "G1V"
+	SpectralType "F4V"
 	Temperature 6030
 	Radius 1300959
 	UniformRotation
 	{
-		Period 600
+		Period 324.72
 		Inclination 83.01239
 		AscendingNode -70.82723
 	}
@@ -58833,8 +59028,8 @@ Barycenter "Kepler-2002:KOI-2513:KIC 9653622"
 
 Barycenter 94112 "Kepler-21:KOI-975:KIC 3632418"
 {
-	RA 287.361850484138
-	Dec 38.71398407211
+	RA 287.361850484201
+	Dec 38.713984072057
 	Distance 355.0616669
 }
 
@@ -62798,8 +62993,8 @@ Barycenter "Kepler-393:KOI-2595:KIC 8883329"
 
 Barycenter 1000023565 "Kepler-396:KOI-2672:KIC 11253827:TIC 27769688:TOI-4579"
 {
-	RA 296.132774734789
-	Dec 48.977395005722
+	RA 296.132774734553
+	Dec 48.977395005898
 	Distance 734.4865481
 }
 
@@ -62815,8 +63010,8 @@ Barycenter 1000023565 "Kepler-396:KOI-2672:KIC 11253827:TIC 27769688:TOI-4579"
 	UniformRotation
 	{
 		Period 600
-		Inclination 80.27524
-		AscendingNode -65.89971
+		Inclination 84.30564
+		AscendingNode -67.35035
 	}
 }
 
@@ -63002,18 +63197,18 @@ Barycenter "Kepler-400:KOI-2711:KIC 5272233"
 
 "Kepler-404:KOI-2768:KIC 9008737"
 {
-	RA 286.398621
-	Dec 45.343529
-	Distance 2713.2193375
-	AppMag 15.287 # From 2MASS JHK
+	RA 286.398612916667
+	Dec 45.343539694444
+	Distance 2747.2717028
+	AppMag 15.441
 	SpectralType "G9"
-	Temperature 5322
-	Radius 535689
+	Temperature 5326
+	Radius 565604
 	UniformRotation
 	{
 		Period 600
-		Inclination 84.79284
-		AscendingNode -75.39521
+		Inclination 84.77332
+		AscendingNode -75.38729
 	}
 }
 
@@ -69049,12 +69244,12 @@ Barycenter "Kepler-64 B:KOI-6464 B:KIC 4862625 B:PH1 B"
 	Dec 41.151135833333
 	Distance 999.3139793
 	AppMag 10.92
-	SpectralType "F6V"
+	SpectralType "F6IV"
 	Temperature 6172
 	Radius 1001808
 	UniformRotation
 	{
-		Period 600
+		Period 192.72
 		Inclination 90.74154
 		AscendingNode -76.76417
 	}
@@ -79488,6 +79683,65 @@ Barycenter 1013403146 "KOI-2938:KIC 7821010"
 	}
 }
 
+Barycenter "KOI-3510:KIC 9028474:TIC 270856764"
+{
+	RA 294.159541666667
+	Dec 45.375916666667
+	Distance 2050.2646251
+}
+
+"KOI-3510 A:KIC 9028474 A:TIC 270856764 A"
+{
+	OrbitBarycenter "KOI-3510"
+	AbsMag 3.79
+	SpectralType "F9V"
+	Temperature 6030
+	Radius 1070682
+	EllipticalOrbit
+	{
+		Epoch 2456266.36596
+		Period 0.342059
+		SemiMajorAxis 0.296438
+		Eccentricity 0.82032
+		Inclination 81.86902
+		AscendingNode 291.43219
+		ArgOfPericenter 317.40607
+		MeanAnomaly 13.11357
+	}
+	UniformRotation
+	{
+		Period 519.081427
+		Inclination 81.86902
+		AscendingNode 291.43219
+	}
+}
+
+"KOI-3510 B:KIC 9028474 B:TIC 270856764 B"
+{
+	OrbitBarycenter "KOI-3510"
+	AbsMag 4.712
+	SpectralType "G1V"
+	Temperature 5890
+	Radius 740920
+	EllipticalOrbit
+	{
+		Epoch 2456266.36596
+		Period 0.342059
+		SemiMajorAxis 0.344562
+		Eccentricity 0.82032
+		Inclination 81.86902
+		AscendingNode 291.43219
+		ArgOfPericenter 137.40607
+		MeanAnomaly 13.11357
+	}
+	UniformRotation
+	{
+		Period 538.812593
+		Inclination 81.86902
+		AscendingNode 291.43219
+	}
+}
+
 Barycenter "KOI-415:KIC 6289650:TIC 138099073"
 {
 	RA 293.30604
@@ -80599,6 +80853,23 @@ Barycenter "K2-136:LP 358-348:EPIC 247589423:TIC 18310799:TOI-5087"
 	}
 }
 
+"LP 821-31:TOI-233:TIC 415969908"
+{
+	RA 343.709958333333
+	Dec -18.911858333333
+	Distance 110.2601355
+	AppMag 13.342
+	SpectralType "M2.5V"
+	Temperature 3644
+	Radius 301934
+	UniformRotation
+	{
+		Period 600
+		Inclination 67.55428
+		AscendingNode -17.66746
+	}
+}
+
 "SPECULOOS-2:TIC 44898913:LP 890-9:TOI-4306"
 {
 	RA 64.129840833333
@@ -81500,6 +81771,87 @@ Barycenter "LTT 3780"
 	}
 }
 
+Barycenter "6 Aqr:MU Aqr:HR 7990:SBC9 1264"
+{
+	RA 313.188358852727
+	Dec -8.995065130981
+	Distance 155.9719655
+}
+
+Barycenter "6 Aqr A:MU Aqr A:HR 7990 A"
+{
+	RA 313.1634698625
+	Dec -8.983319425278
+	Distance 155.9719655
+}
+
+103045 "6 Aqr Aa:MU Aqr Aa:HR 7990 Aa"
+{
+	OrbitBarycenter "MU Aqr A"
+	AppMag 4.717
+	SpectralType "A3II"
+	Temperature 6906
+	Radius 2462778
+	SemiAxes [ 1 0.978 1 ]
+	EllipticalOrbit
+	{
+		Epoch 2458474.64498843
+		Period 2.404
+		SemiMajorAxis 1.274782
+		Eccentricity 0.15
+		Inclination 63.63765
+		AscendingNode 142.05158
+		ArgOfPericenter 26.5993
+	}
+	UniformRotation
+	{
+		Period 80.04392
+		Inclination 63.63765
+		AscendingNode 142.05158
+	}
+}
+
+"6 Aqr Ab:MU Aqr Ab:HR 7990 Ab"
+{
+	OrbitBarycenter "MU Aqr A"
+	AbsMag 2.51
+	SpectralType "F0"
+	EllipticalOrbit
+	{
+		Epoch 2458474.64498843
+		Period 2.404
+		SemiMajorAxis 1.427114
+		Eccentricity 0.15
+		Inclination 63.63764
+		AscendingNode 142.05157
+		ArgOfPericenter 206.59932
+	}
+	UniformRotation
+	{
+		Period 600
+		Inclination 63.63764
+		AscendingNode 142.05157
+	}
+	InfoURL "https://arxiv.org/abs/2405.10071"
+}
+
+1012015757 "6 Aqr B:MU Aqr B:HR 7990 B:HD 198801:TIC 23961340:TOI-7062"
+{
+	RA 313.291901666667
+	Dec -9.043929444444
+	Distance 155.9719655
+	AppMag 9.76
+	SpectralType "K2"
+	Temperature 4942
+	Radius 532906
+	UniformRotation
+	{
+		Period 600
+		Inclination 74.17131
+		AscendingNode -49.16162
+	}
+}
+
 Barycenter "MU2 Oct"
 {
 	RA 310.433753333333
@@ -81518,7 +81870,7 @@ Barycenter "MU2 Oct"
 	{
 		Epoch 2935600
 		Period 44300
-		SemiMajorAxis 799.456253
+		SemiMajorAxis 800.206532
 		Eccentricity 0.744
 		Inclination 38.73068
 		AscendingNode 179.41197
@@ -81543,11 +81895,17 @@ Barycenter "MU2 Oct"
 	{
 		Epoch 2935600
 		Period 44300
-		SemiMajorAxis 901.543747
+		SemiMajorAxis 900.793468
 		Eccentricity 0.744
 		Inclination 38.73068
 		AscendingNode 179.41197
 		ArgOfPericenter 189.63975
+	}
+	UniformRotation
+	{
+		Period 600
+		Inclination 38.73068
+		AscendingNode 179.41197
 	}
 }
 
@@ -81571,8 +81929,8 @@ Barycenter 82545 "Pipirima:MU2 Sco:HR 6252"
 	UniformRotation
 	{
 		Period 130.762753
-		Inclination 98.01292
-		AscendingNode 229.90243
+		Inclination 135.08092
+		AscendingNode 143.30428
 	}
 }
 
@@ -85547,8 +85905,8 @@ Barycenter 7978 "q1 Eri:GJ 3109:HR 506"
 	UniformRotation
 	{
 		Period 269.966134
-		Inclination 9.29534
-		AscendingNode 116.11256
+		Inclination 64.75843
+		AscendingNode 295.79589
 	}
 }
 
@@ -86472,8 +86830,8 @@ Barycenter 34693 "TAU Gem:46 Gem:HR 2697"
 	UniformRotation
 	{
 		Period 600
-		Inclination 85.71774
-		AscendingNode -170.59836
+		Inclination 121.58217
+		AscendingNode 253.92006
 	}
 }
 
@@ -87498,6 +87856,41 @@ Barycenter 1001035288 "TIC 4672985"
 	}
 }
 
+Barycenter "TOI-1027"
+{
+	RA 167.119337489515
+	Dec -29.643696554947
+	Distance 184.1181499
+}
+
+"TOI-1027 A"
+{
+	RA 167.133708333333
+	Dec -29.653191083333
+	Distance 184.1181499
+	AppMag 11.461
+	SpectralType "K6"
+	Temperature 4272
+	Radius 473076
+	UniformRotation
+	{
+		Period 600
+		Inclination 112.81705
+		AscendingNode 166.02014
+	}
+}
+
+"TOI-1027 B"
+{
+	RA 167.103287889818
+	Dec -29.63309290621
+	Distance 184.1181499
+	AbsMag 8.15
+	SpectralType "K7"
+	Temperature 4140
+	InfoURL "https://arxiv.org/abs/2009.12234"
+}
+
 Barycenter 1026377718 "TOI-1036:TIC 146172354"
 {
 	RA 157.867464654
@@ -88377,9 +88770,9 @@ Barycenter "TOI-1248:TIC 232612416"
 	Radius 589954
 	UniformRotation
 	{
-		Period 600
-		Inclination 63.28602
-		AscendingNode 24.02597
+		Period 768
+		Inclination 64.21445
+		AscendingNode 24.28419
 	}
 }
 
@@ -89242,9 +89635,9 @@ Barycenter 1017124584 "TOI-1443:TIC 237232044"
 
 Barycenter "TOI-1450:TIC 377293776"
 {
-	RA 286.853352145715
-	Dec 59.086101758562
-	Distance 73.1976078
+	RA 286.853352246539
+	Dec 59.086101621505
+	Distance 73.2571232
 }
 
 "TOI-1450 A:TIC 377293776 A"
@@ -89583,15 +89976,15 @@ Barycenter 1003824480 "TOI-1516:TIC 376637093"
 	Dec 67.034827166667
 	Distance 741.5335044
 	AppMag 8.952
-	SpectralType "F0"
+	SpectralType "F0V"
 	Temperature 7300
 	Radius 1356615
-	SemiAxes [ 1 0.97 1 ]
+	SemiAxes [ 1 0.974 1 ]
 	UniformRotation
 	{
-		Period 27.82303
-		Inclination 77.97966
-		AscendingNode 347.54317
+		Period 29.708154
+		Inclination 78.03535
+		AscendingNode 347.52424
 	}
 }
 
@@ -89918,6 +90311,42 @@ Barycenter "TOI-1696:TIC 470381900"
 	AbsMag 19.36
 	SpectralType "M9"
 	InfoURL "https://arxiv.org/abs/2412.08465"
+}
+
+Barycenter 1004283415 "TOI-1699:TIC 22705558"
+{
+	RA 125.188753554034
+	Dec 46.203547513954
+	Distance 674.7824487
+}
+
+"TOI-1699 A:TIC 22705558 A"
+{
+	RA 125.1887775
+	Dec 46.203713916667
+	Distance 674.7824487
+	AppMag 11.4
+	SpectralType "G5V"
+	Temperature 5649
+	Radius 720745
+	UniformRotation
+	{
+		Period 600
+		Inclination 103.94544
+		AscendingNode 121.47051
+	}
+}
+
+"TOI-1699 B:TIC 22705558 B"
+{
+	RA 125.1886941771
+	Dec 46.20313489819
+	Distance 674.7824487
+	AbsMag 11.098
+	SpectralType "M3V"
+	Temperature 3368
+	Radius 283150
+	InfoURL "https://arxiv.org/abs/2206.12472"
 }
 
 Barycenter 1010094525 "TOI-1710:TIC 445805961"
@@ -90332,21 +90761,55 @@ Barycenter 1007364266 "TOI-1759:TIC 408636441"
 	}
 }
 
-1004756991 "TOI-178:TIC 251848941"
+Barycenter 1004756991 "TOI-178:TIC 251848941"
 {
 	RA 7.3012625
 	Dec -30.45374025
 	Distance 205.1296205
+}
+
+"TOI-178 A:TIC 251848941 A"
+{
+	OrbitBarycenter 1004756991
 	AppMag 11.95
 	SpectralType "K6"
 	Temperature 4316
 	Radius 458605
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 21.862399
+		SemiMajorAxis 0.207267
+		Eccentricity 0.76
+		Inclination 66.04688
+		AscendingNode 6.76516
+		ArgOfPericenter 236.86676
+	}
 	UniformRotation
 	{
 		Period 864
 		Inclination 65.9088
 		AscendingNode 6.53314
 	}
+}
+
+"TOI-178 h:TIC 251848941 h"
+{
+	OrbitBarycenter 1004756991
+	AbsMag 25
+	SpectralType "Y0"
+	Radius 69911
+	EllipticalOrbit
+	{
+		Epoch 2461041.5
+		Period 21.862399
+		SemiMajorAxis 6.692733
+		Eccentricity 0.76
+		Inclination 66.04688
+		AscendingNode 6.76516
+		ArgOfPericenter 56.86676
+	}
+	InfoURL "https://arxiv.org/abs/2611.24854"
 }
 
 "TOI-1782:TIC 160045097"
@@ -90728,16 +91191,16 @@ Barycenter 1001501463 "TOI-1855:TIC 81247740"
 
 Barycenter 1005964434 "TOI-1859:TIC 229742722"
 {
-	RA 279.83172832509
-	Dec 69.522585393389
-	Distance 731.8460447
+	RA 279.831592501472
+	Dec 69.522638744185
+	Distance 728.921883
 }
 
 "TOI-1859 A:TIC 229742722 A"
 {
-	RA 279.83175
-	Dec 69.522872222222
-	Distance 731.8460447
+	RA 279.831614166667
+	Dec 69.522925444444
+	Distance 728.921883
 	AppMag 10.33
 	SpectralType "F6"
 	Temperature 6341
@@ -90745,16 +91208,16 @@ Barycenter 1005964434 "TOI-1859:TIC 229742722"
 	UniformRotation
 	{
 		Period 132.213512
-		Inclination 87.62071
-		AscendingNode 279.10473
+		Inclination 87.33514
+		AscendingNode 279.09137
 	}
 }
 
 "TOI-1859 B:TIC 229742722 B"
 {
-	RA 279.831528931279
-	Dec 69.51994677146
-	Distance 731.8460447
+	RA 279.831393097945
+	Dec 69.519999993682
+	Distance 728.921883
 	AbsMag 14.3
 	SpectralType "M5"
 	Temperature 3014
@@ -91333,6 +91796,23 @@ Barycenter "TOI-2031"
 	}
 }
 
+"TOI-2079:TIC 224298134"
+{
+	RA 185.339397916667
+	Dec 57.752466805556
+	Distance 120.6078153
+	AppMag 12.816
+	SpectralType "M1.5"
+	Temperature 3695
+	Radius 333379
+	UniformRotation
+	{
+		Period 415.92
+		Inclination 115.00548
+		AscendingNode -175.24941
+	}
+}
+
 "TOI-2081:TIC 321669174"
 {
 	RA 264.303065833333
@@ -91670,15 +92150,15 @@ Barycenter "TOI-2119:TIC 236387002"
 	RA 23.504135833333
 	Dec 65.514915333333
 	Distance 104.9675099
-	AbsMag 13.137
+	AppMag 15.648
 	SpectralType "M4.5V"
-	Temperature 3131
-	Radius 170446
+	Temperature 3138
+	Radius 166968
 	UniformRotation
 	{
 		Period 600
-		Inclination 69.48413
-		AscendingNode 24.72321
+		Inclination 69.46619
+		AscendingNode 24.73617
 	}
 }
 
@@ -93453,6 +93933,23 @@ Barycenter 1001242010 "TOI-2533:TIC 418012030"
 	InfoURL "https://arxiv.org/abs/2310.07936"
 }
 
+"TOI-2535:TIC 204698337"
+{
+	RA 185.529790833333
+	Dec -24.943057833333
+	Distance 1130.0536919
+	AppMag 13.495
+	SpectralType "K0"
+	Temperature 5256
+	Radius 610129
+	UniformRotation
+	{
+		Period 600
+		Inclination 106.43518
+		AscendingNode 182.54736
+	}
+}
+
 "TOI-2537:TIC 399967279"
 {
 	RA 54.38825
@@ -93808,6 +94305,23 @@ Barycenter "TOI-263:TIC 120916706:2MASS J02282595-2505505"
 		Period 600
 		Inclination 76.14356
 		AscendingNode 55.32323
+	}
+}
+
+1019767146 "TOI-2665:TIC 186936449"
+{
+	RA 134.159094166667
+	Dec -34.628479083333
+	Distance 727.4262251
+	AppMag 11.016
+	SpectralType "G1"
+	Temperature 5873
+	Radius 905801
+	UniformRotation
+	{
+		Period 316.184336
+		Inclination 102.49598
+		AscendingNode 128.83118
 	}
 }
 
@@ -97226,6 +97740,41 @@ Barycenter 1003094191 "TOI-4633:TIC 307958020"
 	}
 }
 
+Barycenter "TOI-4642:TIC 336961891"
+{
+	RA 30.864098258326
+	Dec 6.804000526858
+	Distance 76.8433209
+}
+
+"TOI-4642 A:TIC 336961891 A"
+{
+	RA 30.858049292445
+	Dec 6.800282088229
+	Distance 76.8433209
+	AbsMag 12.8
+	SpectralType "M4"
+	Temperature 3180
+	UniformRotation
+	{
+		Period 600
+		Inclination 70.03366
+		AscendingNode 33.07346
+	}
+}
+
+"TOI-4642 B:TIC 336961891 B"
+{
+	RA 30.884262083333
+	Dec 6.816395694444
+	Distance 76.8433209
+	AbsMag 12.98
+	SpectralType "M4"
+	Temperature 3266
+	Radius 168423
+	InfoURL "https://arxiv.org/abs/2412.08465"
+}
+
 "TOI-4662:TIC 166778944"
 {
 	RA 57.515897083333
@@ -97473,6 +98022,23 @@ Barycenter "TOI-4737:TIC 142532090"
 	}
 }
 
+"TOI-475:TIC 100608026:2MASS J05465951-3231592"
+{
+	RA 86.748014166667
+	Dec -32.5330905
+	Distance 191.1873716
+	AppMag 12.196
+	SpectralType "K7"
+	Temperature 4105
+	Radius 462923
+	UniformRotation
+	{
+		Period 600
+		Inclination 88.70702
+		AscendingNode 87.01585
+	}
+}
+
 1020665992 "TOI-4773:TIC 415276070"
 {
 	RA 114.942685416667
@@ -97683,6 +98249,23 @@ Barycenter "TOI-4776 A:TIC 196286578 A"
 		Period 505.927317
 		Inclination 110.05254
 		AscendingNode -157.22779
+	}
+}
+
+"TOI-493:TIC 19025965:2MASS J07583071+1253005"
+{
+	RA 119.6279375
+	Dec 12.883455027778
+	Distance 350.3212569
+	AppMag 12.553
+	SpectralType "M0V"
+	Temperature 4383
+	Radius 497586
+	UniformRotation
+	{
+		Period 600
+		Inclination 101.34098
+		AscendingNode 117.55529
 	}
 }
 
@@ -98009,6 +98592,23 @@ Barycenter 15683 "TOI-5076:TIC 303432813"
 	}
 }
 
+"TOI-5112:TIC 337385330"
+{
+	RA 110.304772083333
+	Dec 17.588810583333
+	Distance 143.1300177
+	AbsMag 8.562
+	SpectralType "K8"
+	Temperature 3973
+	Radius 424377
+	UniformRotation
+	{
+		Period 600
+		Inclination 97.93411
+		AscendingNode 108.751
+	}
+}
+
 1014957613 "TOI-512:TIC 119292328"
 {
 	RA 96.646685416667
@@ -98159,6 +98759,23 @@ Barycenter 1001021894 "TOI-5120:TIC 58723861"
 		Period 600
 		Inclination 110.99451
 		AscendingNode 152.26845
+	}
+}
+
+1000724950 "TOI-5172:TIC 53287554"
+{
+	RA 192.989839583333
+	Dec -0.498877666667
+	Distance 274.4774772
+	AbsMag 7.162
+	SpectralType "K4"
+	Temperature 4570
+	Radius 492288
+	UniformRotation
+	{
+		Period 600
+		Inclination 112.82945
+		AscendingNode -166.18781
 	}
 }
 
@@ -98645,6 +99262,23 @@ Barycenter "TOI-5319:TIC 246965431"
 		Period 806.908077
 		Inclination 66.87838
 		AscendingNode 6.28617
+	}
+}
+
+"TOI-533:TIC 309791156:2MASS J05201313-6238456"
+{
+	RA 80.054709583333
+	Dec -62.646053472222
+	Distance 404.9264362
+	AppMag 11.812
+	SpectralType "K4"
+	Temperature 4666
+	Radius 788576
+	UniformRotation
+	{
+		Period 600
+		Inclination 86.06072
+		AscendingNode 80.86092
 	}
 }
 
@@ -99217,6 +99851,23 @@ Barycenter 1003461866 "TOI-5422:TIC 80611440"
 		Period 600
 		Inclination 80.74151
 		AscendingNode 67.91436
+	}
+}
+
+1010851907 "TOI-5554:TIC 91287873"
+{
+	RA 104.744002916667
+	Dec 28.716266
+	Distance 128.9047536
+	AbsMag 8.477
+	SpectralType "K8"
+	Temperature 3997
+	Radius 436010
+	UniformRotation
+	{
+		Period 600
+		Inclination 95.81027
+		AscendingNode 103.57427
 	}
 }
 
@@ -99894,6 +100545,23 @@ Barycenter 1001517653 "TOI-569:TIC 123482865"
 	}
 }
 
+"TOI-5722:TIC 458481611"
+{
+	RA 233.4804075
+	Dec 64.647503444444
+	Distance 1041.2338672
+	AppMag 13.696
+	SpectralType "K3"
+	Temperature 4911
+	Radius 553294
+	UniformRotation
+	{
+		Period 600
+		Inclination 103.69281
+		AscendingNode -124.19166
+	}
+}
+
 "TOI-5728:TIC 219875976"
 {
 	RA 260.350215
@@ -99942,6 +100610,23 @@ Barycenter 1001517653 "TOI-569:TIC 123482865"
 		Period 266.16
 		Inclination 98.32163
 		AscendingNode 109.52928
+	}
+}
+
+"TOI-5735:TIC 157769780"
+{
+	RA 147.124479166667
+	Dec 77.389289222222
+	Distance 74.7838032
+	AppMag 12.976 # From 2MASS JHK
+	SpectralType "M4"
+	Temperature 3222
+	Radius 146729
+	UniformRotation
+	{
+		Period 600
+		Inclination 109.51623
+		AscendingNode 144.8371
 	}
 }
 
@@ -101713,6 +102398,23 @@ Barycenter "TOI-6508:TIC 142277868"
 		Period 600
 		Inclination 97.72992
 		AscendingNode 108.24499
+	}
+}
+
+"TOI-6715:TIC 460950389"
+{
+	RA 159.15814625
+	Dec -64.798275888889
+	Distance 490.7628712
+	AbsMag 6.601
+	SpectralType "K3"
+	Temperature 4743
+	Radius 552098
+	UniformRotation
+	{
+		Period 600
+		Inclination 111.82352
+		AscendingNode 157.46446
 	}
 }
 
@@ -105419,7 +106121,7 @@ Barycenter "WASP-12 BC"
 	}
 	UniformRotation
 	{
-		Period 162.48
+		Period 1440
 		Inclination 96.78494
 		AscendingNode 15.08976
 	}
@@ -109905,18 +110607,19 @@ Barycenter 1003545709 "WISPIT 2"
 	Radius 986503
 	EllipticalOrbit
 	{
-		Epoch 2451544.5
-		Period 0.013142
-		SemiMajorAxis 0.018277
-		Inclination 74.10957
-		AscendingNode 334.64612
-		ArgOfPericenter 274.40336
+		Epoch 2461153.223
+		Period 0.013149
+		SemiMajorAxis 0.019271
+		Eccentricity 0.0079
+		Inclination 94.05332
+		AscendingNode 246.49018
+		ArgOfPericenter 295.79106
 	}
 	UniformRotation
 	{
 		Period 112.8096
-		Inclination 74.10957
-		AscendingNode 334.64612
+		Inclination 94.05332
+		AscendingNode -113.50982
 	}
 }
 
@@ -109927,18 +110630,19 @@ Barycenter 1003545709 "WISPIT 2"
 	SpectralType "M3"
 	EllipticalOrbit
 	{
-		Epoch 2451544.5
-		Period 0.013142
-		SemiMajorAxis 0.053723
-		Inclination 74.10957
-		AscendingNode 334.64612
-		ArgOfPericenter 94.40336
+		Epoch 2461153.223
+		Period 0.013149
+		SemiMajorAxis 0.052729
+		Eccentricity 0.0079
+		Inclination 94.05332
+		AscendingNode 246.49018
+		ArgOfPericenter 115.79106
 	}
 	UniformRotation
 	{
 		Period 600
-		Inclination 74.10957
-		AscendingNode 334.64612
+		Inclination 94.05332
+		AscendingNode -113.50982
 	}
 	InfoURL "https://arxiv.org/abs/2607.22405"
 }
