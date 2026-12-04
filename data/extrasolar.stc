@@ -28578,6 +28578,62 @@ Barycenter "TOI-129 AB"
 	}
 }
 
+Barycenter 79431 "Sharjah"
+{
+	RA 243.174084166667
+	Dec -18.875503111111
+	Distance 47.5376908
+}
+
+"Sharjah A:HIP 79431 A"
+{
+	OrbitBarycenter 79431
+	AppMag 11.372
+	SpectralType "M3V"
+	Temperature 3191
+	EllipticalOrbit
+	{
+		Epoch 2457839.6
+		Period 0.300942
+		SemiMajorAxis 0.020581
+		Eccentricity 0.332
+		Inclination 85.55753
+		AscendingNode 331.72383
+		ArgOfPericenter 165.93118
+	}
+	UniformRotation
+	{
+		Period 600
+		Inclination 85.55753
+		AscendingNode 331.72383
+	}
+}
+
+"Barajeel:HIP 79431 b"
+{
+	OrbitBarycenter 79431
+	AbsMag 25
+	SpectralType "T9"
+	Radius 69911
+	EllipticalOrbit
+	{
+		Epoch 2457839.6
+		Period 0.300942
+		SemiMajorAxis 0.337419
+		Eccentricity 0.332
+		Inclination 85.55753
+		AscendingNode 331.72383
+		ArgOfPericenter 345.93118
+	}
+	UniformRotation
+	{
+		Period 600
+		Inclination 85.55753
+		AscendingNode 331.72383
+	}
+	InfoURL "https://arxiv.org/abs/1001.1174v1"
+}
+
 8152 "TOI-266:TIC 164767175"
 {
 	RA 26.20964875
