@@ -4557,26 +4557,26 @@
 	Texture "exo-class2.*"
 	Color [ 0.98 0.97 1 ]
 	GeomAlbedo 0.75
-	Mass 1687.605
-	Radius 70409
-	Oblateness 0.08
+	Mass 32.735
+	Radius 38996
+	Oblateness 0.04
 	EllipticalOrbit
 	{
 		Epoch 2461041.5
-		Period 2.127
-		SemiMajorAxis 1.83
-		Eccentricity 0.92
+		Period 1.64709103
+		SemiMajorAxis 1.542
+		Eccentricity 0.185
 		Inclination 61.02438
 		AscendingNode 322.18852
 		ArgOfPericenter 104.11994
 	}
 	UniformRotation
 	{
-		Period 4.834236
+		Period 17.096624
 		Inclination 61.02438
 		AscendingNode -37.81148
 	}
-	InfoURL "https://axiv.org/abs/2611.31419"
+	InfoURL "https://arxiv.org/abs/2611.31419"
 }
 
 "Delorme 1 b:2MASS J01033563-5515561 b:b" "2MASS J01033563-5515561"
