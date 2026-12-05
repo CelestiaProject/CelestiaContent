@@ -1726,6 +1726,12 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	InfoURL	"https://en.wikipedia.org/wiki/Neptune"
 }
 
+AltSurface "Limit of knowledge" "Sol/Neptune"
+{
+	Texture	"neptune.*"
+	OverlayTexture	"neptune-lok-mask.*"
+}
+
 # Size from Stooke (1994), Earth, Moon, and Planets 65, 31-54
 #   "The Surfaces of Larissa and Proteus"
 #   https://ui.adsabs.harvard.edu/abs/1994EM%26P...65...31S/abstract
