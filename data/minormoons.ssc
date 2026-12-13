@@ -2521,6 +2521,7 @@
 	}
 	UniformRotation  # orientate meridian at epoch
 	{
+		Epoch	2451545.0  # 2000 Jan 01 12:00
 		MeridianAngle	326.59
 	}
 	LunarLambert	0.5
@@ -2964,7 +2965,7 @@
 		Epoch	2455259.070905  # 2010 Mar 03 13:41 UT
 		Inclination	0.22
 		AscendingNode	211.13
-		MeridianAngle	54.68
+		MeridianAngle	222.89
 	}
 	LunarLambert	0.5
 	GeomAlbedo	1.67
