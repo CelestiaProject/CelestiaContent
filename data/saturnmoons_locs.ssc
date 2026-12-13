@@ -13,14 +13,14 @@
 
 Location "Hilairea" "Sol/Saturn/Epimetheus"
 {
-	LongLat	[ -217 -24 -3 ]
+	LongLat	[ -217 -24 0 ]
 	Size	30
 	Type	"AA"
 }
 
 Location "Pollux" "Sol/Saturn/Epimetheus"
 {
-	LongLat	[ -266 -42 -6 ]
+	LongLat	[ -266 -42 0 ]
 	Size	30
 	Type	"AA"
 }
@@ -30,28 +30,28 @@ Location "Pollux" "Sol/Saturn/Epimetheus"
 
 Location "Castor" "Sol/Saturn/Janus"
 {
-	LongLat	[ -256 5 -5 ]
+	LongLat	[ -256 5 0 ]
 	Size	30
 	Type	"AA"
 }
 
 Location "Idas" "Sol/Saturn/Janus"
 {
-	LongLat	[ -332 -27 -2 ]
+	LongLat	[ -332 -27 0 ]
 	Size	40
 	Type	"AA"
 }
 
 Location "Lynceus" "Sol/Saturn/Janus"
 {
-	LongLat	[ -272 14 -7 ]
+	LongLat	[ -272 14 0 ]
 	Size	30
 	Type	"AA"
 }
 
 Location "Phoibe" "Sol/Saturn/Janus"
 {
-	LongLat	[ -349 55 4 ]
+	LongLat	[ -349 55 0 ]
 	Size	30
 	Type	"AA"
 }
