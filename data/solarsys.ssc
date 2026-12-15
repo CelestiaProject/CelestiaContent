@@ -869,13 +869,13 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	# Rotation period from Mankovich et al. (2023), Planet. Sci. Journal 4, 59
 	#   "Saturn's Seismic Rotation Revisited"
 	#   https://ui.adsabs.harvard.edu/abs/2023PSJ.....4...59M/abstract
-	BodyFrame	{ EclipticJ2000 {} }
+	BodyFrame	{ EquatorJ2000 {} }
 	UniformRotation
 	{
 		Period<min>	634.7
-		Inclination	28.054629
-		AscendingNode	169.524973
-		MeridianAngle	358.93  # correct System III prime meridian
+		Inclination	6.465649
+		AscendingNode	130.594872
+		MeridianAngle	38.90  # correct System III prime meridian
 	}
 	GeomAlbedo	0.499740
 	BondAlbedo	0.41
@@ -1242,11 +1242,11 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	PrecessingRotation
 	{
 		Epoch	2453639.0  # 2005 Sept 25 12:00
-		Period	120  # 72 deg/day
+		Period	120        # 72 deg/day
 		Inclination	33.4
 		AscendingNode	45.1
-		MeridianAngle	115  # approx.
-		PrecessionPeriod<d>	320
+		MeridianAngle	115       # approximate
+		PrecessionPeriod<d>	-320  # counterclockwise
 	}
 	LunarLambert	1  # lunar-like scattering
 	GeomAlbedo	0.44  # Verbiscer et al. (2018), "Enceladus and the Icy Moons of Saturn", p. 325

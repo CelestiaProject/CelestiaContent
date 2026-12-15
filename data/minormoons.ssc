@@ -1,8 +1,9 @@
-# SPDX-FileCopyrightText: 2009 Chris Laurel
-# SPDX-FileCopyrightText: 2019 Hleb Valoshka <375gnu@gmail.com>
+# SPDX-FileCopyrightText: 2001-2002, 2004, 2006-2008 Chris Laurel
+# SPDX-FileCopyrightText: 2003-2010 Grant Hutchison
+# SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
 # SPDX-FileCopyrightText: 2021-2022 SevenSpheres
 # SPDX-FileCopyrightText: 2024-2025 AstroChara
-# SPDX-FileCopyrightText: 2025 Pedro J. Garcia
+# SPDX-FileCopyrightText: 2025-2026 Pedro J. Garcia
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 # Minor moons of the giant planets.
@@ -11,9 +12,6 @@
 # http://lnfm1.sai.msu.ru/neb/nss/pardihe.htm,
 # supplemented by Karkoschka "Sizes, shapes and albedos
 # of the inner satellites of Neptune" Icarus 2003; 162: 400
-# and Porco et al. "Physical characteristics and possible
-# accretionary origins for Saturn's small satellites" (2006)
-# http://www.lpi.usra.edu/meetings/lpsc2006/pdf/2289.pdf
 
 # Minor moons of Jupiter
 
@@ -2481,64 +2479,53 @@
 
 # Minor moons of Saturn
 
-"S 2009 S 1" "Sol/Saturn"
-{
-	Class	"minormoon"
-	Mesh	"roughsphere.cms"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.941 0.808 ]
-	BlendTexture	true
-	Radius	0.15
-	EllipticalOrbit
-	{
-		Epoch	2455038.97976  # 2009 Jul 26 11:30:51
-		Period	0.47249694420833
-		SemiMajorAxis	117000
-		Eccentricity	0.0
-		Inclination	0.0
-		AscendingNode	0.0
-		ArgOfPericenter	0.0
-		MeanAnomaly	145.0
-	}
-	UniformRotation
-	{
-		MeridianAngle	296.8
-	}
-	LunarLambert	0.5
-	GeomAlbedo	0.5
-	InfoURL	"https://en.wikipedia.org/wiki/S/2009_S_1"
-}
+# Thomas & Helfenstein (2020), Icarus 344, article id. 113355
+#   "The small inner satellites of Saturn: Shapes, structures and some implications"
+#   https://ui.adsabs.harvard.edu/abs/2020Icar..34413355T/abstract
+# Shapes of Anthe and Polydeuces from Hedman et al. (2020), AJ 159 (4), id.129
+#   "Photometric Analyses of Saturn's Small Moons:
+#   Aegaeon, Methone, and Pallene Are Dark; Helene and Calypso Are Bright"
+#   https://ui.adsabs.harvard.edu/abs/2020AJ....159..129H/abstract
+# Mean orbital elements from Jacobson et al. (2008), AJ 135 (1), pp. 261-263
+#   "Revised Orbits of Saturn's Small Inner Satellites"
+#   https://iopscience.iop.org/article/10.1088/0004-6256/135/1/261
+#   https://ui.adsabs.harvard.edu/abs/2008AJ....135..261J/abstract
+# Geometric albedos from Verbiscer et al. (2018)
+#   "Surface Properties of Saturn's Icy Moons from Optical Remote Sensing"
+#   (chapter from "Enceladus and the Icy Moons of Saturn"), p. 325
+#   (10° phase albedos from Thomas et al., "The Inner Small Satellites of Saturn, and Hyperion", p. 400)
+# Phase integrals of Janus and Telesto from Buratti et al. (2010), Icarus 206 (2), p. 524-536
+#   "Cassini spectra and photometry 0.25-5.1 μm of the small inner satellites of Saturn"
+#   https://ui.adsabs.harvard.edu/abs/2010Icar..206..524B/abstract
 
 "Pan:Saturn XVIII:S 1981 S 13" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Mesh	"pan.cmod"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.980 0.839 ]
-	BlendTexture	true
-	Radius	17.2
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	MeshCenter	[ 0.1251 -0.2712 0.4646 ]
+	Texture	"pan.*"  # 10° phase albedo
+	Color	[ 1.0 0.981 0.887 ]
+	Radius	17.3  # maximum semi-axis
+	Mass<kg>	4.30e15
+	Density	400
 	EllipticalOrbit
 	{
-		Epoch	2457819.5  # 2017 Mar 07
-		Period	0.575050718
-		SemiMajorAxis	133584
+		Epoch	2451545.0  # 2000 Jan 01 12:00
+		Period	0.575050720
+		SemiMajorAxis	133584.0
 		Eccentricity	0.0000144
-		Inclination	28.051652
-		AscendingNode	169.525535
-		ArgOfPericenter	182.709410
-		MeanAnomaly	0.034670
+		Inclination	0.0001
+		AscendingNode	282
+		LongOfPericenter	208
+		MeanLongitude	146.592
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453177.5  # 2004 Jun 21
-		MeridianAngle	287
+		Epoch	2451545.0  # 2000 Jan 01 12:00
+		MeridianAngle	326.59
 	}
 	LunarLambert	0.5
-	GeomAlbedo	0.5
+	GeomAlbedo	0.86
 	InfoURL	"https://en.wikipedia.org/wiki/Pan_(moon)"
 }
 
@@ -2546,65 +2533,66 @@
 {
 	Class	"minormoon"
 	Mesh	"daphnis.cmod"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.969 0.910 ]
+	MeshCenter	[ -0.0036 0.1551 -0.0825 ]
+	Texture	"daphnis.*"  # brightness: 0.84199
+	Color	[ 0.911 0.848 0.778 ]  # 10° phase albedo
 	BlendTexture	true
-	Radius	4.3
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Radius	4.9  # maximum semi-axis
+	Mass<kg>	6.80e13
+	Density	276
 	EllipticalOrbit
 	{
-		Epoch	2457769.5  # 2017 Jan 16
-		Period	0.5940798
+		Epoch	2457769.5  # 2017 Jan 16 (Cassini encounter)
+		Period	0.594079834
 		SemiMajorAxis	136505.5
 		Eccentricity	0.0000331
-		Inclination	28.051450
-		AscendingNode	169.526938
-		ArgOfPericenter	309.379074
-		MeanAnomaly	359.875523
+		Inclination	0.0036
+		AscendingNode	103         # mean; propagated to epoch
+		LongOfPericenter	184     # mean; propagated to epoch
+		MeanLongitude	349.225727  # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
 		Epoch	2457769.5  # 2017 Jan 16
-		MeridianAngle	130
+		MeridianAngle	169.23
 	}
 	LunarLambert	0.5
-	GeomAlbedo	0.5
+	GeomAlbedo	0.91
 	InfoURL	"https://en.wikipedia.org/wiki/Daphnis_(moon)"
 }
 
+# Masses and densities of Atlas, Prometheus, Pandora, Epimetheus and Janus from
+# Lainey et al. (2023), A&A 670, id.L25
+#   "Characterising the interior of five inner Saturnian moons using Cassini ISS data"
+#   https://ui.adsabs.harvard.edu/abs/2023A%26A...670L..25L/abstract
 "Atlas:Saturn XV:S 1980 S 28" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Mesh	"atlas.cmod"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.965 0.847 ]
-	BlendTexture	true
-	Radius	20.4
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	MeshCenter	[ -0.3930 0.3315 -0.2386 ]
+	Texture	"atlas.*"  # 10° phase albedo
+	Color	[ 1.0 0.979 0.923 ]
+	Radius	20.4  # maximum semi-axis
+	Mass<kg>	5.490e15  # GM = (3.664E-4 ± 2.8E-6) km^3/s^2
+	Density	393.5
 	EllipticalOrbit
 	{
-		Epoch	2457855.5  # 2017 Apr 12
-		Period	0.6016947883
-		SemiMajorAxis	137665
+		Epoch	2457855.5  # 2017 Apr 12 (Cassini encounter)
+		Period	0.601692409
+		SemiMajorAxis	137670
 		Eccentricity	0.0012
-		Inclination	28.051123
-		AscendingNode	169.531417
-		ArgOfPericenter	293.154789
-		MeanAnomaly	13.446178
+		Inclination	0.0031
+		AscendingNode	138.5832      # mean; propagated to epoch
+		LongOfPericenter	251.0083  # mean; propagated to epoch
+		MeanLongitude	346.576134    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453177.5  # 2004 Jun 21
-		MeridianAngle	151
+		Epoch	2457855.5  # 2017 Apr 12
+		MeridianAngle	166.58
 	}
 	LunarLambert	0.5
-	GeomAlbedo	0.4
+	GeomAlbedo	0.82
 	InfoURL	"https://en.wikipedia.org/wiki/Atlas_(moon)"
 }
 
@@ -2612,32 +2600,31 @@
 {
 	Class	"minormoon"
 	Mesh	"prometheus.cmod"
-	Texture	"prometheus.*"
-	Color	[ 1.0 0.976 0.937 ]
+	MeshCenter	[ -1.333 0.3138 0.0102 ]
+	Texture	"prometheus.*"  # brightness: 0.90234
+	Color	[ 0.967 0.936 0.845 ]  # 10° phase albedo
 	BlendTexture	true
-	Radius	67.8
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Radius	68.5  # maximum semi-axis
+	Mass<kg>	1.59720e17  # GM = (1.06602E-2 ± 4.8E-6) km^3/s^2
+	Density	487.3
 	EllipticalOrbit
 	{
-		Epoch	2457362.5  # 2015 Dec 06
+		Epoch	2457362.5  # 2015 Dec 06 (Cassini encounter)
 		Period	0.612990038
-		SemiMajorAxis	139378
+		SemiMajorAxis	139380
 		Eccentricity	0.0022
-		Inclination	28.044691
-		AscendingNode	169.534762
-		ArgOfPericenter	178.087116
-		MeanAnomaly	8.275425
+		Inclination	0.0075
+		AscendingNode	183.2873      # mean; propagated to epoch
+		LongOfPericenter	199.1207  # mean; propagated to epoch
+		MeanLongitude	226.340177    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453005.5  # 2004 Jan 01
-		MeridianAngle	86
+		Epoch	2457362.5  # 2015 Dec 06
+		MeridianAngle	46.34
 	}
 	LunarLambert	0.5
-	GeomAlbedo	0.6
+	GeomAlbedo	1.05
 	InfoURL	"https://en.wikipedia.org/wiki/Prometheus_(moon)"
 }
 
@@ -2645,129 +2632,142 @@
 {
 	Class	"minormoon"
 	Mesh	"pandora.cmod"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.976 0.949 ]
-	BlendTexture	true
-	Radius	52
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	MeshCenter	[ -0.7018 0.3389 -0.4881 ]
+	Texture	"pandora.*"  # 10° phase albedo
+	Color	[ 1.0 0.992 0.952 ]
+	Radius	51.5  # maximum semi-axis
+	Mass<kg>	1.3571e17  # GM = (9.058E-3 ± 1.1E-5) km^3/s^2
+	Density	504.5
 	EllipticalOrbit
 	{
-		Epoch	2457740.5  # 2016 Dec 18
-		Period	0.628504213
-		SemiMajorAxis	141711
+		Epoch	2457740.5  # 2016 Dec 18 (Cassini encounter)
+		Period	0.628504141
+		SemiMajorAxis	141710
 		Eccentricity	0.0042
-		Inclination	28.054034
-		AscendingNode	169.418793
-		ArgOfPericenter	106.067788
-		MeanAnomaly	24.007368
+		Inclination	0.0507
+		AscendingNode	313.5774      # mean; propagated to epoch
+		LongOfPericenter	119.7829  # mean; propagated to epoch
+		MeanLongitude	169.950818    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453005.5  # 2004 Jan 01
-		MeridianAngle	33
+		Epoch	2457740.5  # 2016 Dec 18
+		MeridianAngle	349.95
 	}
 	LunarLambert	0.5
-	GeomAlbedo	0.6
+	GeomAlbedo	0.99
 	InfoURL	"https://en.wikipedia.org/wiki/Pandora_(moon)"
+}
+
+# Mean motions of Janus/Epimetheus from Cooper et al. (2015), AJ 149 (1), article id. 27
+#   "Saturn's Inner Satellites: Orbits, Masses, and the Chaotic Motion of Atlas
+#   from New Cassini Imaging Observations"
+#   https://ui.adsabs.harvard.edu/abs/2015AJ....149...27C/abstract
+"Janus:Saturn X:S 1980 S 1:S 1966 S 2:S 1979 S 2:S 1980 S 2" "Sol/Saturn"
+{
+	Class	"minormoon"
+	Mesh	"janus.cmod"
+	MeshCenter	[ -3.378 1.429 -1.409 ]
+	Texture	"janus.*"
+	Color	[ 1.0 0.986 0.939 ]
+	Radius	101.7  # maximum semi-axis
+	Mass<kg>	1.89388e18  # GM = (0.126403 ± 1.9E-5) km^3/s^2
+	Density	641.3
+	EllipticalOrbit
+	{
+		Epoch	2454647.5  # 2008 Jun 30 (Cassini encounter)
+		Period	0.69458906
+		SemiMajorAxis	151440       # mean (2006 Jul-2008 Jul)
+		Eccentricity	0.0068       # mean (2006 Jul-2008 Jul)
+		Inclination	0.1639           # mean (2006 Jul-2008 Jul)
+		AscendingNode	288.3394     # mean; propagated to epoch
+		LongOfPericenter	60.1039  # mean; propagated to epoch
+		MeanLongitude	173.955185   # at epoch
+	}
+	UniformRotation  # to match orbit
+	{
+		Epoch	2454647.5  # 2008 Jun 30
+		Inclination	0.16
+		AscendingNode	288.34
+		MeridianAngle	65.62
+	}
+	LunarLambert	0.5
+	GeomAlbedo	0.71
+	SphAlbedo	0.50  # from phase integral = 0.70 (assumed from Rhea)
+	InfoURL	"https://en.wikipedia.org/wiki/Janus_(moon)"
 }
 
 "Epimetheus:Saturn XI:S 1980 S 3" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Mesh	"epimetheus.cmod"
-	Texture	"epimetheus.*"
-	Color	[ 1.0 0.976 0.937 ]
+	MeshCenter	[ -2.293 -0.6485 2.226 ]
+	Texture	"epimetheus.*"  # brightness: 0.92700
+	Color	[ 0.730 0.725 0.698 ]  # 10° phase albedo
 	BlendTexture	true
-	Radius	64.9
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Radius	64.8  # maximum semi-axis
+	Mass<kg>	5.25607e17  # GM = (3.50806E-2 ± 5.4E-6) km^3/s^2
+	Density	623.3
 	EllipticalOrbit
 	{
-		Epoch	2457783.5  # 2017 Jan 30
-		Period	0.69449693  # 0.694333517: period set to Janus/Epimetheus average
-		SemiMajorAxis	151422
-		Eccentricity	0.0098
-		Inclination	28.402302
-		AscendingNode	169.425600
-		ArgOfPericenter	114.044328
-		MeanAnomaly	83.365760
+		Epoch	2457362.5  # 2015 Dec 06 (Cassini encounter)
+		Period	0.69458906
+		SemiMajorAxis	151490        # mean (2006 Jul-2008 Jul)
+		Eccentricity	0.0097        # mean (2006 Jul-2008 Jul)
+		Inclination	0.3525            # mean (2006 Jul-2008 Jul)
+		# Used precession rates from Cooper et al. (2015)
+		AscendingNode	170.0335      # mean; propagated to epoch
+		LongOfPericenter	349.8264  # mean; propagated to epoch
+		MeanLongitude	277.111882    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # to match orbit
 	{
-		Epoch	2453005.5  # 2004 Jan 01
-		MeridianAngle	126
+		Epoch	2457362.5  # 2015 Dec 06
+		Inclination	0.35
+		AscendingNode	170.03
+		MeridianAngle	287.08
 	}
 	LunarLambert	0.5
 	GeomAlbedo	0.73
-	BondAlbedo	0.41
 	InfoURL	"https://en.wikipedia.org/wiki/Epimetheus_(moon)"
 }
 
-"Janus:Saturn X:S 1966 S 2:S 1979 S 2:S 1980 S 1:S 1980 S 2" "Sol/Saturn"
-{
-	Class	"minormoon"
-	Mesh	"janus.cmod"
-	Texture	"janus.*"
-	Color	[ 1.0 0.976 0.937 ]
-	BlendTexture	true
-	Radius	101.5
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
-	EllipticalOrbit
-	{
-		Epoch	2457783.5  # 2017 Jan 30
-		Period	0.69449693  # 0.694660342: period set to Janus/Epimetheus average
-		SemiMajorAxis	151472
-		Eccentricity	0.0068
-		Inclination	28.166292
-		AscendingNode	169.272081
-		ArgOfPericenter	15.353026
-		MeanAnomaly	93.676495
-	}
-	UniformRotation
-	{
-		Epoch	2453005.5  # 2004 Jan 01
-		MeridianAngle	312
-	}
-	LunarLambert	0.5
-	GeomAlbedo	0.71
-	BondAlbedo	0.37
-	InfoURL	"https://en.wikipedia.org/wiki/Janus_(moon)"
-}
+# Albedos of Aegaeon, Methone, Pallene and size of Anthe from
+# Thomas et al. (2013), Icarus 226 (1), p. 999-1019
+#   "The inner small satellites of Saturn: A variety of worlds"
+#   https://ciclops.org/media/sp/2014/7895_18810_0.pdf
+#   https://ui.adsabs.harvard.edu/abs/2013Icar..226..999T/abstract
 
+# Mean orbital elements from Hedman et al. (2010), Icarus 207 (1), p. 433-447
+#   "Aegaeon (Saturn LIII), a G-ring object"
+#   https://ui.adsabs.harvard.edu/abs/2010Icar..207..433H/abstract
 "Aegaeon:Saturn LIII:S 2008 S 1" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Texture	"icymoon.*"
-	SemiAxes	[ 0.7 0.25 0.2 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Color	[ 0.598 0.583 0.549 ]
+	BlendTexture	true
+	SemiAxes	[ 0.70 0.25 0.20 ]
+	Mass<kg>	7.82e10
+	Density	539
 	EllipticalOrbit
 	{
-		Epoch	2457375.5  # 2015 Dec 19
+		Epoch	2455223.5  # 2010 Jan 27 (Cassini encounter)
 		Period	0.80811114
-		SemiMajorAxis	167493.665
-		Eccentricity	0.00042277
-		Inclination	28.051281
-		AscendingNode	169.527397
-		ArgOfPericenter	46.503060
-		MeanAnomaly	1.064699
+		SemiMajorAxis	167494       # mean
+		Eccentricity	0.00024      # mean
+		Inclination	0.0010           # mean
+		AscendingNode	26           # propagated to epoch
+		LongOfPericenter	359.715  # propagated to epoch
+		MeanLongitude	87.314765    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	335
+		Epoch	2455223.5  # 2010 Jan 27
+		MeridianAngle	267.31
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.15
+	LunarLambert	1
+	GeomAlbedo	0.25  # 611 nm
 	InfoURL	"https://en.wikipedia.org/wiki/Aegaeon_(moon)"
 }
 
@@ -2775,213 +2775,234 @@
 {
 	Class	"minormoon"
 	Texture	"icymoon.*"
+	Color	[ 0.748 0.749 0.75 ]  # 10° phase albedo
+	BlendTexture	true
 	SemiAxes	[ 1.94 1.29 1.21 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Mass<kg>	3.92e12
+	Density	307
 	EllipticalOrbit
 	{
-		Epoch	2456067.5  # 2012 May 20
-		Period	1.009573975
-		SemiMajorAxis	194440
-		Eccentricity	0.0001
-		Inclination	28.060787
-		AscendingNode	169.547233
-		ArgOfPericenter	346.235329
-		MeanAnomaly	16.189134
+		Epoch	2456067.5  # 2012 May 20 (Cassini encounter)
+		Period	1.00957630
+		SemiMajorAxis	194230
+		Eccentricity	0.0000
+		Inclination	0.0131
+		AscendingNode	40.8660      # mean; propagated to epoch
+		LongOfPericenter	47.2726  # mean; propagated to epoch
+		MeanLongitude	42.410981    # at epoch
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453177.5  # 2004 Jun 21
-		MeridianAngle	335
+		Epoch	2456067.5  # 2012 May 20
+		MeridianAngle	222.41
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.7
+	LunarLambert	1
+	GeomAlbedo	0.57  # 611 nm
 	InfoURL	"https://en.wikipedia.org/wiki/Methone_(moon)"
 }
 
+# Orbit from Cooper et al. (2008), Icarus 195 (2), p. 765-777
+#   "Astrometry and dynamics of Anthe (S/2007 S 4), a new satellite of Saturn"
+#   https://ciclops.org/media/sp/2008/5170_11573_0.pdf
+#   https://ui.adsabs.harvard.edu/abs/2008Icar..195..765C/abstract
 "Anthe:Saturn XLIX:S 2007 S 4" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Texture	"icymoon.*"
-	SemiAxes	[ 1.15 0.85 0.85 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Color	[ 0.644 0.636 0.617 ]
+	BlendTexture	true
+	Radius	1.1
+	SemiAxes	[ 1.29 0.90 0.86 ]  # b/a = 0.7, c/b = 0.95
 	EllipticalOrbit
 	{
-		Epoch	2457417.5  # 2016 Jan 30
-		Period	1.05089
-		SemiMajorAxis	197700
-		Eccentricity	0.0011
-		Inclination	28.036145
-		AscendingNode	169.495192
-		ArgOfPericenter	317.838016
-		MeanAnomaly	336.638804
+		Epoch	2454250.668839  # 2007 May 30 04:02:02.511 UT
+		Period	1.0365175
+		SemiMajorAxis	197655  # mean
+		Eccentricity	0.0012  # mean
+		Inclination	0.017       # mean
+		AscendingNode	5
+		LongOfPericenter	53.422
+		MeanLongitude	141.715119
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.5
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2454250.668839  # 2007 May 30 04:02:02.511 UT
+		MeridianAngle	321.72
+	}
+	LunarLambert	1
+	GeomAlbedo	0.47  # assume same as Pallene (611 nm)
 	InfoURL	"https://en.wikipedia.org/wiki/Anthe_(moon)"
 }
 
-"Pallene:Saturn XXXIII:S 1981 S 14:S 2004 S 2" "Sol/Saturn"
+"Pallene:Saturn XXXIII:S 2004 S 2:S 1981 S 14" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Texture	"icymoon.*"
+	Color	[ 0.645 0.638 0.62 ]  # 10° phase albedo
+	BlendTexture	true
 	SemiAxes	[ 2.88 2.08 1.84 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Mass<kg>	1.15e13
+	Density	251
 	EllipticalOrbit
 	{
-		Epoch	2455818.5  # 2011 Sept 14
-		Period	1.153745829
+		Epoch	2453177.5  # 2004 Jun 21
+		Period	1.15374576
 		SemiMajorAxis	212280
 		Eccentricity	0.0040
-		Inclination	27.956054
-		AscendingNode	169.856215
-		ArgOfPericenter	218.558432
-		MeanAnomaly	250.286921
+		Inclination	0.1813
+		AscendingNode	7.4458
+		LongOfPericenter	78.3827
+		MeanLongitude	125.4655
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
 		Epoch	2453177.5  # 2004 Jun 21
-		MeridianAngle	266
+		MeridianAngle	305.47
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.5
+	LunarLambert	1
+	GeomAlbedo	0.47  # 611 nm
 	InfoURL	"https://en.wikipedia.org/wiki/Pallene_(moon)"
 }
 
+# Mean orbital elements of Telesto, Calypso and Helene from
+#   https://web.archive.org/web/20210810200208/https://ssd.jpl.nasa.gov/?sat_elem
 "Telesto:Saturn XIII:Tethys B:S 1980 S 13:S 1980 S 24:S 1980 S 33:S 1981 S 1" "Sol/Saturn"
-# L4 Tethys trojan
+# Leading Lagrange point of Tethys (L4)
 {
 	Class	"minormoon"
 	Mesh	"telesto.cmod"
-	Texture	"icymoon.*"
-	Color	[ 0.988 0.992 1.0 ]
+	MeshCenter	[ 0.4676 0.6429 -0.1730 ]
+	Texture	"telesto.*"  # brightness: 0.89568
+	Color	[ 0.793 0.814 0.789 ]
 	BlendTexture	true
-	Radius	16.3
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Radius	16.6  # maximum semi-axis
 	EllipticalOrbit
 	{
-		Epoch	2455640.5  # 2011 Mar 20
-		Period	1.887802
-		SemiMajorAxis	294710
+		Epoch	2453654.5  # 2005 Oct 11 (Cassini encounter)
+		Period	1.887802557
+		SemiMajorAxis	294720
 		Eccentricity	0.0002
-		Inclination	27.887540
-		AscendingNode	172.016316
-		ArgOfPericenter	14.341738
-		MeanAnomaly	355.789388
+		Inclination	1.180
+		AscendingNode	171.844    # mean; propagated to epoch
+		ArgOfPericenter	234.482    # mean; propagated to epoch
+		MeanLongitude	44.191047  # at epoch
 	}
-	UniformRotation
+	UniformRotation  # to match orbit
 	{
-		MeridianAngle	306.0
+		Epoch	2453654.5  # 2005 Oct 11
+		Inclination	1.18
+		AscendingNode	171.84
+		MeridianAngle	52.35
 	}
 	LunarLambert	0.5
-	GeomAlbedo	1.0
+	GeomAlbedo	0.97
+	SphAlbedo	0.48  # from phase integral = 0.5
 	InfoURL	"https://en.wikipedia.org/wiki/Telesto_(moon)"
 }
 
 "Calypso:Saturn XIV:Tethys C:S 1980 S 25:S 1980 S 29:S 1980 S 30:S 1980 S 32:S 1981 S 2" "Sol/Saturn"
-# L5 Tethys trojan
+# Trailing Lagrange point of Tethys (L5)
 {
 	Class	"minormoon"
 	Mesh	"calypso.cmod"
-	Texture	"icymoon.*"
-	Color	[ 1.0 0.984 0.969 ]
+	MeshCenter	[ 1.167 0.1154 -0.3902 ]
+	Texture	"calypso.*"  # brightness: 0.93323
+	Color	[ 0.91 0.928 0.902 ]  # 10° phase albedo
 	BlendTexture	true
-	Radius	15.1
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	Radius	14.7  # maximum semi-axis
 	EllipticalOrbit
 	{
-		Epoch	2455240.5  # 2010 Feb 13
-		Period	1.887802
-		SemiMajorAxis	294710
+		Epoch	2455240.5  # 2010 Feb 13 (Cassini encounter)
+		Period	1.887802557
+		SemiMajorAxis	294721
 		Eccentricity	0.0005
-		Inclination	27.910362
-		AscendingNode	166.339482
-		ArgOfPericenter	298.617147
-		MeanAnomaly	359.826241
+		Inclination	1.500
+		AscendingNode	303.264     # mean; propagated to epoch
+		ArgOfPericenter	42.039      # mean; propagated to epoch
+		MeanLongitude	335.597149  # at epoch
 	}
-	UniformRotation
+	UniformRotation  # to match orbit
 	{
-		MeridianAngle	255
+		Epoch	2455240.5  # 2010 Feb 13
+		Inclination	1.50
+		AscendingNode	303.26
+		MeridianAngle	212.33
 	}
 	LunarLambert	0.5
 	GeomAlbedo	1.34
 	InfoURL	"https://en.wikipedia.org/wiki/Calypso_(moon)"
 }
 
-"Polydeuces:Saturn XXXIV:Dione C:S 2004 S 5" "Sol/Saturn"
-# L5 Dione trojan
-{
-	Class	"minormoon"
-	Texture	"icymoon.*"
-	SemiAxes	[ 1.5 1.25 1 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
-	EllipticalOrbit
-	{
-		Epoch	2453418.5  # 2005 Feb 17
-		Period	2.736915
-		SemiMajorAxis	377200
-		Eccentricity	0.0192
-		Inclination	27.936177
-		AscendingNode	169.230195
-		ArgOfPericenter	141.419730
-		MeanAnomaly	147.541378
-	}
-	UniformRotation
-	{
-		Epoch	2453006.5  # 2004 Jan 02
-		MeridianAngle	248
-	}
-	LunarLambert	0.5
-	GeomAlbedo	0.5
-	InfoURL	"https://en.wikipedia.org/wiki/Polydeuces_(moon)"
-}
-
+# Mass and density from Jacobson et al. (2022), AJ 164 (5), id.199
+#   "The Orbits of the Main Saturnian Satellites, the Saturnian System Gravity
+#   Field, and the Orientation of Saturn's Pole"
+#   https://ui.adsabs.harvard.edu/abs/2022AJ....164..199J/abstract
 "Helene:Saturn XII:Dione B:S 1980 S 6" "Sol/Saturn"
-# L4 Dione trojan
+# Leading Lagrange point of Dione (L4)
 {
 	Class	"minormoon"
 	Mesh	"helene.cmod"
-	Texture	"icymoon.*"
-	Radius	21.7
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Saturn" }
-	}
+	MeshCenter	[ -0.0147 1.016 -0.2608 ]
+	Texture	"helene.*"  # brightness: 0.94304
+	Color	[ 0.756 0.765 0.742 ]
+	BlendTexture	true
+	Radius	22.6  # maximum semi-axis
+	Mass<kg>	7.1e15
+	Density	292.6
 	EllipticalOrbit
 	{
-		Epoch	2455258.5  # 2010 Mar 03
-		Period	2.736915
-		SemiMajorAxis	377420
-		Eccentricity	0.0071
-		Inclination	27.836876
-		AscendingNode	169.597925
-		ArgOfPericenter	124.703054
-		MeanAnomaly	14.256125
+		Epoch	2455259.070905      # 2010 Mar 03 13:41 UT (Cassini encounter)
+		Period	2.736915573         # mean
+		SemiMajorAxis	377854.967  # at epoch
+		Eccentricity	0.007647    # at epoch
+		Inclination	0.217854        # at epoch
+		AscendingNode	211.132762  # at epoch
+		ArgOfPericenter	317.075789  # at epoch
+		MeanAnomaly	85.815502       # at epoch
 	}
-	UniformRotation
+	UniformRotation  # to match orbit
 	{
-		MeridianAngle	10
+		Epoch	2455259.070905  # 2010 Mar 03 13:41 UT
+		Inclination	0.22
+		AscendingNode	211.13
+		MeridianAngle	222.89
 	}
 	LunarLambert	0.5
 	GeomAlbedo	1.67
+	BondAlbedo	0.43  # Howett & Royer, 2021Icar..36014366H
+	SphAlbedo	0.48  # from Bond albedo and spectrum
 	InfoURL	"https://en.wikipedia.org/wiki/Helene_(moon)"
+}
+
+"Polydeuces:Saturn XXXIV:Dione C:S 2004 S 5" "Sol/Saturn"
+# Trailing Lagrange point of Dione (L5)
+{
+	Class	"minormoon"
+	Mesh	"roughsphere.cms"
+	Texture	"icymoon.*"
+	Color	[ 1.0 0.976 0.931 ]  # 10° phase albedo
+	BlendTexture	true
+	SemiAxes	[ 1.75 1.55 1.31 ]
+	EllipticalOrbit
+	{
+		Epoch	2457189.5  # 2015 Jun 16 (Cassini encounter)
+		Period	2.73691946
+		SemiMajorAxis	377200
+		Eccentricity	0.0192
+		Inclination	0.1774
+		# Precession rates are apparently given in deg/yr
+		AscendingNode	319.3615      # mean; propagated to epoch
+		LongOfPericenter	140.8677  # mean; propagated to epoch
+		MeanLongitude	239.301013    # at epoch
+	}
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2457189.5  # 2015 Jun 16
+		MeridianAngle	59.30
+	}
+	LunarLambert	0.5
+	GeomAlbedo	1.24
+	InfoURL	"https://en.wikipedia.org/wiki/Polydeuces_(moon)"
 }
 
 "S 2019 S 1" "Sol/Saturn"
