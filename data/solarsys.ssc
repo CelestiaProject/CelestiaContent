@@ -1415,8 +1415,8 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	InternalHeatFlux	0.089
 	Rings
 	{
-		Inner	37812
-		Outer	52392
+		Inner	41660
+		Outer	51800
 		Texture	"uranus-rings.*"
 	}
 	InfoURL	"https://en.wikipedia.org/wiki/Uranus"
