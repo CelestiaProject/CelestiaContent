@@ -8,12 +8,7 @@
 
 # Minor moons of the giant planets.
 
-# Semiaxes from the Natural Satellites Data Center
-# http://lnfm1.sai.msu.ru/neb/nss/pardihe.htm,
-# supplemented by Karkoschka "Sizes, shapes and albedos
-# of the inner satellites of Neptune" Icarus 2003; 162: 400
-
-# Minor moons of Jupiter
+# Inner small moons of Jupiter
 
 # Thomas et al. (1998), Icarus 135, 360-371
 #   "The Small Inner Satellites of Jupiter"
@@ -247,6 +242,9 @@
 	SphAlbedo	0.019
 	InfoURL	"https://en.wikipedia.org/wiki/Thebe_(moon)"
 }
+
+
+# Irregular moons of Jupiter
 
 "Themisto:Jupiter XVIII:S 1975 J 1:S 2000 J 1" "Sol/Jupiter"
 {
@@ -2477,12 +2475,12 @@
 }
 
 
-# Minor moons of Saturn
+# Inner small moons of Saturn
 
 # Thomas & Helfenstein (2020), Icarus 344, article id. 113355
 #   "The small inner satellites of Saturn: Shapes, structures and some implications"
 #   https://ui.adsabs.harvard.edu/abs/2020Icar..34413355T/abstract
-# Shapes of Anthe and Polydeuces from Hedman et al. (2020), AJ 159 (4), id.129
+# Semiaxes of Anthe and Polydeuces from Hedman et al. (2020), AJ 159 (4), id.129
 #   "Photometric Analyses of Saturn's Small Moons:
 #   Aegaeon, Methone, and Pallene Are Dark; Helene and Calypso Are Bright"
 #   https://ui.adsabs.harvard.edu/abs/2020AJ....159..129H/abstract
@@ -2510,7 +2508,7 @@
 	Density	400
 	EllipticalOrbit
 	{
-		Epoch	2451545.0  # 2000 Jan 01 12:00
+		Epoch	2451545.0  # 2000 Jan 01 12:00 TDB
 		Period	0.575050720
 		SemiMajorAxis	133584.0
 		Eccentricity	0.0000144
@@ -2521,7 +2519,7 @@
 	}
 	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2451545.0  # 2000 Jan 01 12:00
+		Epoch	2451545.0  # 2000 Jan 01 12:00 TDB
 		MeridianAngle	326.59
 	}
 	LunarLambert	0.5
@@ -2732,15 +2730,14 @@
 	InfoURL	"https://en.wikipedia.org/wiki/Epimetheus_(moon)"
 }
 
-# Albedos of Aegaeon, Methone, Pallene and size of Anthe from
-# Thomas et al. (2013), Icarus 226 (1), p. 999-1019
+# Mean orbital elements of Aegaeon and radius of Anthe from
+# Hedman et al. (2010), Icarus 207 (1), p. 433-447
+#   "Aegaeon (Saturn LIII), a G-ring object"
+#   https://ui.adsabs.harvard.edu/abs/2010Icar..207..433H/abstract
+# Albedos of Aegaeon, Methone and Pallene from Thomas et al. (2013), Icarus 226 (1), p. 999-1019
 #   "The inner small satellites of Saturn: A variety of worlds"
 #   https://ciclops.org/media/sp/2014/7895_18810_0.pdf
 #   https://ui.adsabs.harvard.edu/abs/2013Icar..226..999T/abstract
-
-# Mean orbital elements from Hedman et al. (2010), Icarus 207 (1), p. 433-447
-#   "Aegaeon (Saturn LIII), a G-ring object"
-#   https://ui.adsabs.harvard.edu/abs/2010Icar..207..433H/abstract
 "Aegaeon:Saturn LIII:S 2008 S 1" "Sol/Saturn"
 {
 	Class	"minormoon"
@@ -2845,7 +2842,7 @@
 	Density	251
 	EllipticalOrbit
 	{
-		Epoch	2453177.5  # 2004 Jun 21
+		Epoch	2453177.5  # 2004 Jun 21 TDB
 		Period	1.15374576
 		SemiMajorAxis	212280
 		Eccentricity	0.0040
@@ -2856,7 +2853,7 @@
 	}
 	UniformRotation  # orientate meridian at epoch
 	{
-		Epoch	2453177.5  # 2004 Jun 21
+		Epoch	2453177.5  # 2004 Jun 21 TDB
 		MeridianAngle	305.47
 	}
 	LunarLambert	1
@@ -2933,7 +2930,7 @@
 	InfoURL	"https://en.wikipedia.org/wiki/Calypso_(moon)"
 }
 
-# Mass and density from Jacobson et al. (2022), AJ 164 (5), id.199
+# Mass and density from Jacobson (2022), AJ 164 (5), id.199
 #   "The Orbits of the Main Saturnian Satellites, the Saturnian System Gravity
 #   Field, and the Orientation of Saturn's Pole"
 #   https://ui.adsabs.harvard.edu/abs/2022AJ....164..199J/abstract
@@ -3004,6 +3001,9 @@
 	GeomAlbedo	1.24
 	InfoURL	"https://en.wikipedia.org/wiki/Polydeuces_(moon)"
 }
+
+
+# Irregular moons of Saturn
 
 "S 2019 S 1" "Sol/Saturn"
 {
@@ -4760,41 +4760,66 @@
 }
 
 
-# Minor moons of Uranus
-# Masses of Cordelia, Ophelia, Cressida from French et al. (2024), arXiv:2401.04634
-# "The Uranus System from Occultation Observations (1977-2006): Rings,
-# Pole Direction, Gravity Field, and Masses of Cressida, Cordelia, and Ophelia"
-# https://arxiv.org/abs/2401.04634
+# Inner small moons of Uranus
+
+# Semiaxes; albedos of Cordelia, Ophelia and Puck; Bond albedos for other moons from
+# Karkoschka et al. (2001), Icarus 151 (1), pp. 51-68
+#   "Comprehensive Photometry of the Rings and 16 Satellites of Uranus with the
+#   Hubble Space Telescope"
+#   http://lunar.earth.northwestern.edu/courses/450/uranus2.pdf
+#   https://ui.adsabs.harvard.edu/abs/2001Icar..151...51K/abstract
+# Radii of Cupid and Perdita; mean motions of Cupid, Perdita and Mab; geometric albedos from
+# Showalter & Lissauer (2006), Science 311 (5763), pp. 973-977
+#   "The Second Ring-Moon System of Uranus: Discovery and Dynamics"
+#   https://ui.adsabs.harvard.edu/abs/2006Sci...311..973S/abstract
+#   (supplementary material)
+# Masses and mean motions of Cordelia, Ophelia and Cressida from
+# French et al. (2024), Icarus 411, article id. 115957
+#   "The Uranus system from occultation observations (1977-2006):
+#   Rings, pole direction, gravity field, and masses of Cressida, Cordelia, and Ophelia"
+#   https://ui.adsabs.harvard.edu/abs/2024Icar..41115957F/abstract
+# Orbits of Cordelia and Bianca; periods for other moons from
+# Jacobson (1998), AJ 115 (3), pp. 1195-1199
+#   "The Orbits of the Inner Uranian Satellites from Hubble Space Telescope and
+#   Voyager 2 Observations"
+#   https://ui.adsabs.harvard.edu/abs/1998AJ....115.1195J/abstract
+# Other orbital elements from French et al. (2017)
+#   "Orbital and Photometric Analysis of the Inner Uranian Satellites from Hubble Images"
+#   https://www.robertfrench.org/static/papers/DPS2017-poster.pdf
+
+# Orbital longitudes are corrected for the difference between the ascending
+# nodes of Uranus' equator on the ecliptic versus Earth's equator (354.94149 deg),
+# as derived from the pole orientation used by Jacobson (1998).
 
 "Cordelia:Uranus VI:S 1986 U 7" "Sol/Uranus"
 {
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.215 0.215 0.205 ]  # ε ring
+	BlendTexture	true
 	SemiAxes	[ 25 18 18 ]
 	Mass<kg>	6.08e16
 	Density	1790
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.33503384
+		Epoch	2446450.0  # 1986 Jan 19 12:00
+		Period	0.3350324261
 		SemiMajorAxis	49751.722
 		Eccentricity	0.00026
-		Inclination	97.884000
-		AscendingNode	167.597792
-		ArgOfPericenter	215.670318
-		MeanAnomaly	4.561096
+		Inclination	0.08479
+		AscendingNode	33.31580
+		LongOfPericenter	170.14291
+		MeanLongitude	64.94803
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	36
+		Epoch	2446450.0  # 1986 Jan 19 12:00
+		MeridianAngle	244.95
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.056  # Fig. 12
+	SphAlbedo	0.018  # assume same as ring particles
 	InfoURL	"https://en.wikipedia.org/wiki/Cordelia_(moon)"
 }
 
@@ -4803,31 +4828,66 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.215 0.215 0.205 ]  # ε ring
+	BlendTexture	true
 	SemiAxes	[ 27 19 19 ]
 	Mass<kg>	3.57e16
 	Density	870
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.37640039
-		SemiMajorAxis	53763.390
-		Eccentricity	0.00992
-		Inclination	97.770276
-		AscendingNode	167.609085
-		ArgOfPericenter	208.889169
-		MeanAnomaly	68.042151
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period	0.376404344
+		SemiMajorAxis	53763.797
+		Eccentricity	0.00948
+		Inclination	0.09080
+		AscendingNode	81.94791
+		LongOfPericenter	265.53332
+		MeanLongitude	226.93324
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	155
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	46.93
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.062  # Fig. 12
+	SphAlbedo	0.018  # assume same as ring particles
 	InfoURL	"https://en.wikipedia.org/wiki/Ophelia_(moon)"
+}
+
+# Radius from CBET 5593: http://www.cbat.eps.harvard.edu/iau/cbet/005500/CBET005593.txt
+# Orbit from NASA/JPL Solar System Dynamics. Data retrieved on 2026-12-16.
+#   "Planetary Satellite Mean Elements"
+#   https://ssd.jpl.nasa.gov/sats/elem/
+"Uranus XXVIII:S 2025 U 1" "Sol/Uranus"
+{
+	# Assume Portia group membership for color and albedo
+	Class	"minormoon"
+	Mesh	"asteroid.cms"
+	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]
+	BlendTexture	true
+	Radius	4.5
+	EllipticalOrbit
+	{
+		Epoch	2460676.5  # 2025 Jan 01 TDB
+		Period	0.4201
+		SemiMajorAxis	57844
+		Eccentricity	0.039
+		Inclination	4.0
+		AscendingNode	65.7
+		ArgOfPericenter	313.9
+		MeanAnomaly	275.6
+	}
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2460676.5  # 2025 Jan 01 TDB
+		MeridianAngle	115.2
+	}
+	LunarLambert	1
+	GeomAlbedo	0.070
+	SphAlbedo	0.026
+	InfoURL	"https://en.wikipedia.org/wiki/Uranus_XXVIII"
 }
 
 "Bianca:Uranus VIII:S 1986 U 9" "Sol/Uranus"
@@ -4835,28 +4895,28 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 32 23 23 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.434578986
+		Epoch	2446450.0  # 1986 Jan 19 12:00
+		Period<s>	37547.6244
 		SemiMajorAxis	59165.550
 		Eccentricity	0.00092
-		Inclination	97.820162
-		AscendingNode	167.659318
-		ArgOfPericenter	24.145954
-		MeanAnomaly	338.548828
+		Inclination	0.19308
+		AscendingNode	88.16193
+		LongOfPericenter	96.45504
+		MeanLongitude	234.94060
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	52
+		Epoch	2446450.0  # 1986 Jan 19 12:00
+		MeridianAngle	54.94
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.065
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Bianca_(moon)"
 }
 
@@ -4865,30 +4925,30 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 46 37 37 ]
 	Mass<kg>	1.839e17
 	Density	700
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.463569601
-		SemiMajorAxis	61766.730
-		Eccentricity	0.00036
-		Inclination	97.697129
-		AscendingNode	167.598291
-		ArgOfPericenter	243.484050
-		MeanAnomaly	23.508680
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period	0.4635694668
+		SemiMajorAxis	61766.760
+		Eccentricity	0.00056
+		Inclination	0.05023
+		AscendingNode	202.39021
+		LongOfPericenter	269.59718
+		MeanLongitude	132.64266
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	120
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	312.64
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.069
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Cressida_(moon)"
 }
 
@@ -4897,28 +4957,28 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 45 27 27 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.473649597
-		SemiMajorAxis	62658.364
-		Eccentricity	0.00013
-		Inclination	97.762544
-		AscendingNode	167.583929
-		ArgOfPericenter	156.564436
-		MeanAnomaly	332.645579
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period<s>	40923.3252
+		SemiMajorAxis	62658.422
+		Eccentricity	0.00073
+		Inclination	0.04673
+		AscendingNode	117.37015
+		LongOfPericenter	152.87603
+		MeanLongitude	347.84041
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	92
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	167.84
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.084
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Desdemona_(moon)"
 }
 
@@ -4927,28 +4987,28 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 75 37 37 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.493065490
-		SemiMajorAxis	64358.222
-		Eccentricity	0.00066
-		Inclination	97.747420
-		AscendingNode	167.664626
-		ArgOfPericenter	11.981912
-		MeanAnomaly	337.182978
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period<s>	42600.8583
+		SemiMajorAxis	64358.268
+		Eccentricity	0.00122
+		Inclination	0.03518
+		AscendingNode	139.23048
+		LongOfPericenter	84.91247
+		MeanLongitude	71.11615
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	236
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	251.12
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.075
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Juliet_(moon)"
 }
 
@@ -4957,28 +5017,28 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 78 63 63 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.5131959201
-		SemiMajorAxis	66097.265
-		Eccentricity	0.00005
-		Inclination	97.730829
-		AscendingNode	167.608555
-		ArgOfPericenter	259.164587
-		MeanAnomaly	353.282931
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period<s>	44340.1275
+		SemiMajorAxis	66097.314
+		Eccentricity	0.00051
+		Inclination	0.01643
+		AscendingNode	26.69484
+		LongOfPericenter	1.86081
+		MeanLongitude	45.38140
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	149
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	225.38
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.069
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Portia_(moon)"
 }
 
@@ -4987,28 +5047,28 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	Radius	36
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.558459529
-		SemiMajorAxis	69926.795
-		Eccentricity	0.00011
-		Inclination	97.742392
-		AscendingNode	167.605646
-		ArgOfPericenter	306.349800
-		MeanAnomaly	358.930224
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period<s>	48250.9033
+		SemiMajorAxis	69926.849
+		Eccentricity	0.00090
+		Inclination	0.04922
+		AscendingNode	244.34298
+		LongOfPericenter	234.66703
+		MeanLongitude	134.79331
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	216
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	314.79
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.072
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Rosalind_(moon)"
 }
 
@@ -5017,24 +5077,28 @@
 	Class	"minormoon"
 	Mesh	"asteroid.cms"
 	Texture	"asteroid.*"
-	Radius	9
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
+	Radius	8.9
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.618
-		SemiMajorAxis	74392
-		Eccentricity	0.0013
-		Inclination	97.847305
-		AscendingNode	167.587980
-		ArgOfPericenter	5.332857
-		MeanAnomaly	80.715076
+		Epoch	2454710.5    # 2008 Sept 01 UT
+		Period	0.612824738  # HST
+		SemiMajorAxis	74392.338
+		Eccentricity	0.00047
+		Inclination	0.07028
+		AscendingNode	54.65947
+		LongOfPericenter	315.14588
+		MeanLongitude	104.00989
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.07
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	284.01
+	}
+	LunarLambert	1
+	GeomAlbedo	0.070
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Cupid_(moon)"
 }
 
@@ -5043,115 +5107,140 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
 	SemiAxes	[ 64 32 32 ]
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.623527470
-		SemiMajorAxis	75255.613
-		Eccentricity	0.00007
-		Inclination	97.717815
-		AscendingNode	167.635496
-		ArgOfPericenter	23.037486
-		MeanAnomaly	9.005716
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		Period<s>	53872.7734
+		SemiMajorAxis	75255.674
+		Eccentricity	0.00079
+		Inclination	0.00172
+		AscendingNode	227.22808
+		LongOfPericenter	33.72231
+		MeanLongitude	319.60351
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	225
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	139.60
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.067
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Belinda_(moon)"
 }
 
 "Perdita:Uranus XXV:S 1986 U 10" "Sol/Uranus"
 {
 	Class	"minormoon"
-	Mesh	"roughsphere.cms"
+	Mesh	"asteroid.cms"
 	Texture	"asteroid.*"
-	Radius	15
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
+	Color	[ 0.266 0.264 0.261 ]  # Portia group
+	BlendTexture	true
+	Radius	13.3
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.638021
-		SemiMajorAxis	76417
-		Eccentricity	0.0012
-		Inclination	97.759279
-		AscendingNode	167.655016
-		ArgOfPericenter	6.579126
-		MeanAnomaly	33.178749
+		Epoch	2454710.5    # 2008 Sept 01 UT
+		Period	0.638019137  # HST + Voyager, with libration
+		SemiMajorAxis	76416.764
+		Eccentricity	0.00345
+		Inclination	0.05889
+		AscendingNode	243.61019
+		LongOfPericenter	333.75350
+		MeanLongitude	62.43102
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	242.43
+	}
+	LunarLambert	1
+	GeomAlbedo	0.070
+	SphAlbedo	0.026  # Portia group
 	InfoURL	"https://en.wikipedia.org/wiki/Perdita_(moon)"
 }
 
-# Mass from Jacobson (2023)
-# "Update of the Orbits of the Regular Uranian Satellites and the Gravitational Field of the Uranian System"
-# https://ui.adsabs.harvard.edu/abs/2023DPS....5522102J/abstract
-# via French et al. (2024), arXiv:2401.04634
-# https://arxiv.org/abs/2401.04634
+# Orbit from Jacobson (2014), AJ 148 (5), article id. 76
+#   "The Orbits of the Uranian Satellites and Rings, the Gravity Field of the
+#   Uranian System, and the Orientation of the Pole of Uranus"
+#   https://ui.adsabs.harvard.edu/abs/2014AJ....148...76J/abstract
 "Puck:Uranus XV:S 1985 U 1" "Sol/Uranus"
 {
 	Class	"minormoon"
 	Mesh	"puck.cmod"
-	Orientation	[ -90 0 1 0 ]
-	Texture	"puck.*"
-	Radius	83.5
-	Mass<kg>	1.91e18
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
+	Orientation	[ -9 0 1 0 ]
+	Texture	"puck.*"  # brightness: 0.73825
+	Color	[ 0.28 0.279 0.278 ]
+	BlendTexture	true
+	Radius	81
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.76183287
-		SemiMajorAxis	86004.444
-		Eccentricity	0.00012
-		Inclination	97.642027
-		AscendingNode	167.326292
-		ArgOfPericenter	305.063804
-		MeanAnomaly	347.920939
+		Epoch	2451545.0  # 2000 Jan 01 12:00 TDT
+		Period	0.7618329397
+		SemiMajorAxis	86005
+		Eccentricity	0.00019
+		Inclination	0.3562
+		AscendingNode	210.9775
+		LongOfPericenter	93.8599
+		MeanLongitude	261.0348
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.11
+
+	# Jacobson & Park (2025), AJ 169 (2), id.65
+	#   "The Orbits of Uranus, Its Satellites and Rings, the Gravity Field of the
+	#   Uranian System, and the Orientation of the Poles of Uranus and Its Satellites"
+	#   https://ui.adsabs.harvard.edu/abs/2025AJ....169...65J/abstract
+	BodyFrame	{ EquatorJ2000 {} }
+	UniformRotation
+	{
+		Epoch	2446454.5        # 1986 Jan 24 (Voyager 2 encounter)
+		Inclination	74.790       # at epoch
+		AscendingNode	166.978  # at epoch
+		MeridianAngle	118.168  # at epoch
+	}
+	LunarLambert	1
+	GeomAlbedo	0.104
+	SphAlbedo	0.035
 	InfoURL	"https://en.wikipedia.org/wiki/Puck_(moon)"
 }
 
 "Mab:Uranus XXVI:S 2003 U 1" "Sol/Uranus"
 {
+	# A Miranda-like color and albedo are assumed, per
+	# Molter et al. (2023), Icarus 405, article id. 115697
+	#   "Keck near-infrared detections of Mab and Perdita"
+	#   https://ui.adsabs.harvard.edu/abs/2023Icar..40515697M/abstract
 	Class	"minormoon"
 	Mesh	"asteroid.cms"
 	Texture	"asteroid.*"
-	Radius	12.5
-	OrbitFrame
-	{
-		EclipticJ2000	{ Center "Sol/Uranus" }
-	}
+	Color	[ 0.723 0.729 0.738 ]
+	BlendTexture	true
+	Radius	6
 	EllipticalOrbit
 	{
-		Epoch	2446454.5  # 1986 Jan 24
-		Period	0.9229
-		SemiMajorAxis	97736
-		Eccentricity	0.0025
-		Inclination	97.627583
-		AscendingNode	167.573980
-		ArgOfPericenter	63.135530
-		MeanAnomaly	30.643751
+		Epoch	2454710.5    # 2008 Sept 01 UT
+		Period	0.922958342  # HST + Voyager
+		SemiMajorAxis	97735.966
+		Eccentricity	0.00347
+		Inclination	0.12217
+		AscendingNode	79.57270
+		LongOfPericenter	144.86357
+		MeanLongitude	148.00628
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.103
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2454710.5  # 2008 Sept 01 UT
+		MeridianAngle	328.01
+	}
+	LunarLambert	1
+	GeomAlbedo	0.46
+	SphAlbedo	0.20
 	InfoURL	"https://en.wikipedia.org/wiki/Mab_(moon)"
 }
+
+
+# Irregular moons of Uranus
 
 "Francisco:Uranus XXII:S 2001 U 3" "Sol/Uranus"
 {
@@ -5434,34 +5523,74 @@
 }
 
 
-# Minor satellites of Neptune
+# Inner small moons of Neptune
+
+# Semiaxes and geometric albedos from Karkoschka (2003), Icarus 162 (2), p. 400-407
+#   "Sizes, shapes, and albedos of the inner satellites of Neptune"
+#   https://ui.adsabs.harvard.edu/abs/2003Icar..162..400K/abstract
+# Masses and mean motions of Naiad and Thalassa;
+# semi-major axes, eccentricities and inclinations from
+# Brozović et al. (2020), Icarus 338, article id. 113462
+#   "Orbits and resonances of the regular moons of Neptune"
+#   https://ui.adsabs.harvard.edu/abs/2020Icar..33813462B/abstract
+# Radius of Hippocamp; other orbital elements from
+# Showalter et al. (2019), Nature 566 (7744), p.350-353
+#   "The seventh inner moon of Neptune"
+#   https://ui.adsabs.harvard.edu/abs/2019Natur.566..350S/abstract
+
+# Colors are scaled to the albedos at 15° phase angle reported by Karkoschka (2003).
+
+# Orbits are defined with respect to their local Laplace planes, which are
+# set up using the pole coordinates from Brozović et al. (2020).
 
 "Naiad:Neptune III:S 1989 N 6" "Sol/Neptune"
 {
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.278 0.277 0.273 ]
+	BlendTexture	true
 	SemiAxes	[ 48 30 26 ]
+	Mass<kg>	1.20e17  # GM = (0.0080 ± 0.0043) km^3/s^2
+	Density	800
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87071 0.4918 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.36004 -0.63744 0.68121 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.2943958
-		SemiMajorAxis	48224.41
-		Eccentricity	0.0047
-		Inclination	33.097475
-		AscendingNode	50.705828
-		ArgOfPericenter	68.933372
-		MeanAnomaly	354.335183
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.29439221660
+		SemiMajorAxis	48228
+		Eccentricity	0.00014
+		Inclination	4.728
+		AscendingNode	164.507
+		LongOfPericenter	317.200
+		MeanLongitude	156.354
 	}
-	UniformRotation
+	UniformRotation  # to match orbit
 	{
-		MeridianAngle	242.9
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Inclination	4.73
+		AscendingNode	164.51
+		MeridianAngle	171.85
 	}
-	LunarLambert	0.5
+	LunarLambert	1
 	GeomAlbedo	0.072
 	InfoURL	"https://en.wikipedia.org/wiki/Naiad_(moon)"
 }
@@ -5471,27 +5600,47 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.316 0.314 0.309 ]
+	BlendTexture	true
 	SemiAxes	[ 54 50 26 ]
+	Mass<kg>	3.54e17  # GM = (0.0236 ± 0.0064) km^3/s^2
+	Density	1230
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87071 0.4918 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.36005 -0.63745 0.68119 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.31148444
-		SemiMajorAxis	50074.44
-		Eccentricity	0.00176
-		Inclination	28.583199
-		AscendingNode	48.999293
-		ArgOfPericenter	170.470579
-		MeanAnomaly	357.658510
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.31148373518
+		SemiMajorAxis	50075
+		Eccentricity	0.00019
+		Inclination	0.168
+		AscendingNode	225.730
+		LongOfPericenter	229.884
+		MeanLongitude	50.874
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	77.6
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		MeridianAngle	230.87
 	}
-	LunarLambert	0.5
+	LunarLambert	1
 	GeomAlbedo	0.091
 	InfoURL	"https://en.wikipedia.org/wiki/Thalassa_(moon)"
 }
@@ -5501,28 +5650,46 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.32 0.312 0.308 ]
+	BlendTexture	true
 	SemiAxes	[ 90 74 64 ]
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87071 0.4918 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.36006 -0.63747 0.68117 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.33465551
-		SemiMajorAxis	52525.95
-		Eccentricity	0.00038
-		Inclination	28.441193
-		AscendingNode	48.705257
-		ArgOfPericenter	206.079137
-		MeanAnomaly	7.659222
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.3346555080
+		SemiMajorAxis	52526
+		Eccentricity	0.00027
+		Inclination	0.039
+		AscendingNode	244.989
+		LongOfPericenter	214.655
+		MeanLongitude	315.642
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	282.0
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		MeridianAngle	135.64
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.09
+	LunarLambert	1
+	GeomAlbedo	0.090
 	InfoURL	"https://en.wikipedia.org/wiki/Despina_(moon)"
 }
 
@@ -5531,62 +5698,94 @@
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.299 0.291 0.287 ]
+	BlendTexture	true
 	SemiAxes	[ 102 92 72 ]
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87071 0.4918 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.36013 -0.63759 0.68101 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.42874431
-		SemiMajorAxis	61952.57
-		Eccentricity	0.00022
-		Inclination	28.482346
-		AscendingNode	48.730913
-		ArgOfPericenter	94.040655
-		MeanAnomaly	346.601960
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.428744299
+		SemiMajorAxis	61953
+		Eccentricity	0.00020
+		Inclination	0.010
+		AscendingNode	196.943
+		LongOfPericenter	225.806
+		MeanLongitude	351.114
 	}
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		MeridianAngle	233.6
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		MeridianAngle	171.11
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.08
+	LunarLambert	1
+	GeomAlbedo	0.079
 	InfoURL	"https://en.wikipedia.org/wiki/Galatea_(moon)"
 }
 
-"Larissa:Neptune VII:S 1981 N 1:S 1989 N 2" "Sol/Neptune"
+"Larissa:Neptune VII:S 1989 N 2:S 1981 N 1" "Sol/Neptune"
 {
 	Class	"minormoon"
 	Mesh	"larissa.cmod"
 	MeshCenter	[ 4.564 -0.126 0.302 ]
 	Texture	"larissa.*"
-	Radius	108
+	Color	[ 1.0 0.984 0.967 ]
+	Radius	108  # maximum semi-axis
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87072 0.49179 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.36028 -0.63789 0.68066 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.55465332
-		SemiMajorAxis	73548.26
-		Eccentricity	0.001393
-		Inclination	28.693900
-		AscendingNode	48.446761
-		ArgOfPericenter	109.167352
-		MeanAnomaly	310.958996
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.554653315
+		SemiMajorAxis	73548
+		Eccentricity	0.00121
+		Inclination	0.214
+		AscendingNode	99.258
+		LongOfPericenter	44.434
+		MeanLongitude	47.807
 	}
-	BodyFrame	{ EquatorJ2000 {} }
-	UniformRotation
+	UniformRotation  # orientate meridian at epoch
 	{
-		Inclination	46.59
-		AscendingNode	29.36
-		MeridianAngle	179.41
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		MeridianAngle	227.81
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.09
+	LunarLambert	1
+	GeomAlbedo	0.091
 	InfoURL	"https://en.wikipedia.org/wiki/Larissa_(moon)"
 }
 
@@ -5595,26 +5794,51 @@
 	Class	"minormoon"
 	Mesh	"asteroid.cms"
 	Texture	"asteroid.*"
+	Color	[ 0.321 0.32 0.319 ]  # assume same as Proteus
+	BlendTexture	true
 	Radius	17.4
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.87073 0.49177 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.3618 -0.64061 0.67729 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	0.950
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		Period	0.950103103
 		SemiMajorAxis	105283
-		Eccentricity	0.00084
-		Inclination	28.732987
-		AscendingNode	48.550228
-		ArgOfPericenter	235.612981
-		MeanAnomaly	337.247813
+		Eccentricity	0.00001
+		Inclination	0.002
+		AscendingNode	32.855
+		LongOfPericenter	3.408
+		MeanLongitude	325.108
 	}
-	LunarLambert	0.5
+	UniformRotation  # orientate meridian at epoch
+	{
+		Epoch	2454832.5  # 2009 Jan 01 UT
+		MeridianAngle	145.11
+	}
+	LunarLambert	1
 	GeomAlbedo	0.09
 	InfoURL	"https://en.wikipedia.org/wiki/Hippocamp_(moon)"
 }
+
+
+# Irregular moons of Neptune
 
 "Halimede:Neptune IX:S 2002 N 1" "Sol/Neptune"
 {

@@ -1735,36 +1735,61 @@ AltSurface "Limit of knowledge" "Sol/Neptune"
 # Size from Stooke (1994), Earth, Moon, and Planets 65, 31-54
 #   "The Surfaces of Larissa and Proteus"
 #   https://ui.adsabs.harvard.edu/abs/1994EM%26P...65...31S/abstract
+# Orbit from Jacobson (2009), AJ 137 (5), pp. 4322-4329
+#   "The Orbits of the Neptunian Satellites and the Orientation of the Pole of Neptune"
+#   https://ui.adsabs.harvard.edu/abs/2009AJ....137.4322J/abstract
+# Geometric albedo from Pascu et al. (2003), Icarus 185 (2), p. 487-491
+#   "HST BVI photometry of Triton and Proteus"
+#   https://www.academia.edu/28445433/HST_BVI_photometry_of_Triton_and_Proteus
+#   https://ui.adsabs.harvard.edu/abs/2006Icar..185..487P/abstract
 "Proteus:Neptune VIII:S 1989 N 1" "Sol/Neptune"
 {
 	Class	"moon"
 	Mesh	"proteus.cmod"
-	Texture	"proteus.*"
+	Texture	"proteus.*"  # brightness: 0.77411
+	Color	[ 0.276 0.275 0.274 ]  # EE-33°; 15° phase albedo from Karkoschka, 2003Icar..162..400K
+	BlendTexture	true
 	Radius	212  # maximum semi-axis
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.871164 0.490992 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ 0.362392 -0.642991 0.674711 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	1.12231477
-		SemiMajorAxis	117647
-		Eccentricity	0.00053
-		Inclination	28.908433
-		AscendingNode	48.083589
-		ArgOfPericenter	81.195458
-		MeanAnomaly	34.162384
+		Epoch	2451545.0  # 2000 Jan 01 12:00 TDB
+		Period	1.122314776
+		SemiMajorAxis	117646
+		Eccentricity	0.00051
+		Inclination	0.0749
+		AscendingNode	315.1314
+		LongOfPericenter	23.0994
+		MeanLongitude	274.0371
 	}
 	BodyFrame	{ EquatorJ2000 {} }
 	UniformRotation
 	{
-		Inclination	47.57
-		AscendingNode	29.21
-		MeridianAngle	93.42
+		Epoch	2447763.5       # 1989 Aug 25 (Voyager 2 encounter)
+		Inclination	47.56       # at epoch
+		AscendingNode	29.20   # at epoch
+		MeridianAngle	318.98  # at epoch
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.096
+	LunarLambert	1
+	GeomAlbedo	0.0885  # 0.093 (leading), 0.084 (trailing)
 	InfoURL	"https://en.wikipedia.org/wiki/Proteus_(moon)"
 }
 
