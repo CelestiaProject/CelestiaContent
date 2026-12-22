@@ -142,7 +142,7 @@ Texture maps
 
    Phoebe is derived from a texture by JVV.
 
-   Uranus & Neptune's rings are composites of transparency data and Voyager imagery.
+   Neptune's rings are composites of transparency data and Voyager imagery.
 
    Pluto normal map is derived from the USGS DEM.
 
@@ -221,6 +221,10 @@ Texture maps
     https://doi.org/10.26007/96fn-p578
 
 # Ring textures of Haumea, Quaoar, Chiron and Chariklo are by AstroChara.
+
+# Ring texture of Uranus created by Elvis O. Mendes from the PDS dataset
+ "Voyager photopolarimeter (PPS) ring profiles for Saturn, Uranus and Neptune":
+   https://pds-rings.seti.org/viewmaster/volumes/VG_28xx/VG_2801/
 
 # The O, B, A, F, G, K star and white dwarf textures were created by MrSpace43
   from Solar Dynamics Observatory (SDO) images, and calibrated to blackbody colors
