@@ -1351,10 +1351,12 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 
 # Size and shape from Mankovich et al. (2026), Planet. Sci. J. 7, 102
 #   "Can Radio Occultations Constrain Uranus or Neptune's Internal Rotation Periods?"
-#   https://ui.adsabs.harvard.edu/abs/2026PSJ.....7..102M/abstract
-# Bond albedo and internal heat flux from Irwin et al. (2025), arXiv:2502.18971
+#   https://iopscience.iop.org/article/10.3847/PSJ/ae6251
+#   https://scixplorer.org/abs/2026PSJ.....7..102M/abstract
+# Bond albedo and internal heat flux from Irwin et al. (2025), MNRAS 540 (2), pp. 1719-1729
 #   "The bolometric Bond albedo and energy balance of Uranus"
-#   https://arxiv.org/abs/2502.18971
+#   https://academic.oup.com/mnras/article/540/2/1719/8133900
+#   https://scixplorer.org/abs/2025MNRAS.540.1719I/abstract
 "Uranus" "Sol"
 {
 	Class	"planet"
@@ -1661,7 +1663,12 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 
 # Size and shape from Mankovich et al. (2026), Planet. Sci. J. 7, 102
 #   "Can Radio Occultations Constrain Uranus or Neptune's Internal Rotation Periods?"
-#   https://ui.adsabs.harvard.edu/abs/2026PSJ.....7..102M/abstract
+#   https://iopscience.iop.org/article/10.3847/PSJ/ae6251
+#   https://scixplorer.org/abs/2026PSJ.....7..102M/abstract
+# Bond albedo and internal heat flux from Wang et al. (2026), GeoRL 53 (23), id.e2026GL124572
+#   "Neptune's Changing Bond Albedo and Radiant Energy Budget Over Seven Decades (1950–2024)"
+#   https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124572
+#   https://scixplorer.org/abs/2026GeoRL..5324572W/abstract
 "Neptune" "Sol"
 {
 	Class	"planet"
@@ -1715,8 +1722,8 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	# }
 
 	GeomAlbedo	0.409338
-	BondAlbedo	0.290
-	InternalHeatFlux	0.433
+	BondAlbedo	0.307  # mean of values at 1963 and 2005
+	InternalHeatFlux	0.443
 	Rings
 	{
 		Inner	40900
