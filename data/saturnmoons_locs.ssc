@@ -5054,6 +5054,8 @@ Location "Zub Lacus" "Sol/Saturn/Titan"
 
 # 5 locations on Hyperion.
 
+# Coordinates taken from texture; Bahloo is held fixed at 196°W
+
 Location "Bahloo" "Sol/Saturn/Hyperion"
 {
 	LongLat	[ 164 13 0 ]
@@ -5585,114 +5587,118 @@ Location "Valterne Mons" "Sol/Saturn/Iapetus"
 
 # 25 locations on Phoebe.
 
+# As the IAU coordinates don't match the shape model or the texture,
+# they have been adjusted using the Weirich et al. height map:
+# https://doi.org/10.26033/3k3c-5713
+
 Location "Acastus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -148.5 9.6 0 ]
+	LongLat	[ -146 7 0 ]
 	Size	34
 	Type	"AA"
 }
 
 Location "Admetus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -39.1 11.4 0 ]
+	LongLat	[ -45 9 0 ]
 	Size	58
 	Type	"AA"
 }
 
 Location "Amphion" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -1.8 -27 0 ]
+	LongLat	[ -7 -30 0 ]
 	Size	18
 	Type	"AA"
 }
 
 Location "Butes" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 67.5 -49.6 0 ]
+	LongLat	[ 72 -58 0 ]
 	Size	29
 	Type	"AA"
 }
 
 Location "Calais" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 134.6 -38.7 0 ]
+	LongLat	[ 143 -38 0 ]
 	Size	31
 	Type	"AA"
 }
 
 Location "Canthus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 17.8 -69.6 0 ]
+	LongLat	[ -25 -74 0 ]
 	Size	44
 	Type	"AA"
 }
 
 Location "Clytius" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 166.9 46 0 ]
+	LongLat	[ 173 44 0 ]
 	Size	52
 	Type	"AA"
 }
 
 Location "Erginus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 22.9 31.6 0 ]
+	LongLat	[ 17 30 0 ]
 	Size	38
 	Type	"AA"
 }
 
 Location "Euphemus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 28.9 -31.3 0 ]
+	LongLat	[ 26 -36 0 ]
 	Size	23
 	Type	"AA"
 }
 
 Location "Eurydamas" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 78.4 -61.5 0 ]
+	LongLat	[ 88 -67 0 ]
 	Size	19
 	Type	"AA"
 }
 
 Location "Eurytion" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -8 -30.4 0 ]
+	LongLat	[ -12 -33 0 ]
 	Size	14
 	Type	"AA"
 }
 
 Location "Eurytus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -177.2 -39.7 0 ]
+	LongLat	[ -172 -37 0 ]
 	Size	89
 	Type	"AA"
 }
 
 Location "Hylas" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 5.5 7.9 0 ]
+	LongLat	[ 3 7 0 ]
 	Size	30
 	Type	"AA"
 }
 
 Location "Idmon" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 162.2 -67.1 0 ]
+	LongLat	[ -174 -62 0 ]
 	Size	61
 	Type	"AA"
 }
 
 Location "Iphitus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 66.7 -27.2 0 ]
+	LongLat	[ 68 -32 0 ]
 	Size	22
 	Type	"AA"
 }
 
 Location "Jason" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 42.3 16.2 0 ]
+	LongLat	[ 34 15 0 ]
 	Size	101
 	Type	"AA"
 }
@@ -5706,56 +5712,56 @@ Location "LETO REGIO" "Sol/Saturn/Phoebe"
 
 Location "Mopsus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -109.1 6.6 0 ]
+	LongLat	[ -110 4 0 ]
 	Size	37
 	Type	"AA"
 }
 
 Location "Nauplius" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 118.5 31.5 0 ]
+	LongLat	[ 126 32 0 ]
 	Size	24
 	Type	"AA"
 }
 
 Location "Oileus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -96.9 -77.1 0 ]
+	LongLat	[ -95 -66 0 ]
 	Size	56
 	Type	"AA"
 }
 
 Location "Peleus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 167.8 20.2 0 ]
+	LongLat	[ 174 18 0 ]
 	Size	44
 	Type	"AA"
 }
 
 Location "Phlias" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 0.9 1.6 0 ]
+	LongLat	[ -1 0 0 ]
 	Size	14
 	Type	"AA"
 }
 
 Location "Talaus" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 34.8 -52.3 0 ]
+	LongLat	[ 31 -58 0 ]
 	Size	15
 	Type	"AA"
 }
 
 Location "Telamon" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ -92.6 -48.1 0 ]
+	LongLat	[ -97 -47 0 ]
 	Size	28
 	Type	"AA"
 }
 
 Location "Zetes" "Sol/Saturn/Phoebe"
 {
-	LongLat	[ 137 -20 0 ]
+	LongLat	[ 143 -22 0 ]
 	Size	29
 	Type	"AA"
 }
