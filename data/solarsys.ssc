@@ -1300,12 +1300,19 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	InfoURL	"https://en.wikipedia.org/wiki/Iapetus_(moon)"
 }
 
+# Radius from Rambaux et al. (2020), A&A 643, id.L10
+#   "Phoebe's differentiated interior from refined shape analysis"
+#   https://www.aanda.org/articles/aa/full_html/2020/11/aa39189-20/aa39189-20.html
+#   https://scixplorer.org/abs/2020A&A...643L..10R/abstract
 "Phoebe:Saturn IX" "Sol/Saturn"
 {
 	Class	"minormoon"
 	Mesh	"phoebe.cmod"
-	Texture	"phoebe.*"
-	Radius	109.4  # maximum semi-axis
+	MeshCenter	[ 4.184 -0.3101 -2.568 ]
+	Texture	"phoebe.*"  # brightness: 0.36939
+	Color	[ 0.408 0.416 0.416 ]
+	BlendTexture	true
+	Radius	109.7  # maximum semi-axis
 	Mass<kg>	8.3123e18
 	Density	1642.8
 	OrbitFrame
@@ -1314,20 +1321,21 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 	}
 	EllipticalOrbit
 	{
-		Epoch	2453167.5  # 2004 Jun 11
-		Period	548.167596
-		SemiMajorAxis	12917060.944
-		Eccentricity	0.152921
-		Inclination	173.212514
-		AscendingNode	263.558611
-		ArgOfPericenter	2.526169
-		MeanAnomaly	31.167678
+		Epoch	2453168.316715        # 2004 Jun 11 19:35 UT (Cassini encounter)
+		Period	548.2122790           # mean (Jacobson, 1998A&AS..128....7J)
+		SemiMajorAxis	12915518.751  # at epoch
+		Eccentricity	0.152931      # at epoch
+		Inclination	173.209640        # at epoch
+		AscendingNode	263.534450    # at epoch
+		ArgOfPericenter	2.421713      # at epoch
+		MeanAnomaly	31.765990         # at epoch
 	}
 
-	# Period and meridian angle from Gomes-Júnior et al. (2020), MNRAS 492, 770-781
+	# Period and meridian angle from Gomes-Júnior et al. (2020), MNRAS 492 (1), p.770-781
 	#   "The first observed stellar occultations by the irregular satellite
 	#   Phoebe (Saturn IX) and improved rotational period"
-	#   https://ui.adsabs.harvard.edu/abs/2020MNRAS.492..770G/abstract
+	#   https://academic.oup.com/mnras/article/492/1/770/5681400
+	#   https://scixplorer.org/abs/2020MNRAS.492..770G/abstract
 	BodyFrame	{ EquatorJ2000 {} }
 	UniformRotation
 	{
@@ -1336,9 +1344,20 @@ AltSurface "Limit of knowledge" "Sol/Jupiter/Callisto"
 		AscendingNode	86.90
 		MeridianAngle	125.56
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.081
-	BondAlbedo	0.026
+
+	# Geometric and spherical albedos from Miller et al. (2011), Icarus 212 (2), p. 819-834
+	#   "Comparing Phoebe's 2005 opposition surge in four visible light filters"
+	#   https://www.sciencedirect.com/science/article/pii/S0019103510004926
+	#   https://scixplorer.org/abs/2011Icar..212..819M/abstract
+	# Bond albedo from Buratti et al. (2008), Icarus 193 (2), p. 309-322
+	#   "Infrared (0.83–5.1 μm) photometry of Phoebe from the Cassini
+	#   Visual Infrared Mapping Spectrometer"
+	#   https://www.sciencedirect.com/science/article/pii/S0019103507004642
+	#   https://scixplorer.org/abs/2008Icar..193..309B/abstract
+	LunarLambert	1
+	GeomAlbedo	0.0857  # g = -0.45
+	SphAlbedo	0.0204  # g = -0.45
+	BondAlbedo	0.023
 	InfoURL	"https://en.wikipedia.org/wiki/Phoebe_(moon)"
 }
 
@@ -1869,33 +1888,57 @@ AltSurface "Limit of knowledge" "Sol/Neptune"
 	InfoURL	"https://en.wikipedia.org/wiki/Triton_(moon)"
 }
 
-# Kiss et al. (2016), MNRAS 457, 2908-2917
-#   "Nereid from space: rotation, size and shape analysis from K2, Herschel and Spitzer observations"
-#   https://ui.adsabs.harvard.edu/abs/2016MNRAS.457.2908K/abstract
+# Kiss et al. (2016), MNRAS 457 (3), p.2908-2917
+#   "Nereid from space: rotation, size and shape analysis from K2, Herschel and
+#   Spitzer observations"
+#   https://academic.oup.com/mnras/article/457/3/2908/2588900
+#   https://scixplorer.org/abs/2016MNRAS.457.2908K/abstract
 "Nereid:Neptune II" "Sol/Neptune"
 {
 	Class	"minormoon"
 	Mesh	"roughsphere.cms"
 	Texture	"asteroid.*"
-	Color	[ 0.616 0.566 0.551 ]
+	Color	[ 0.523 0.525 0.527 ]
 	BlendTexture	true
-	Radius	172.5
+	Radius	170
 	SemiAxes	[ 1.140 1.006 0.872 ]  # a/b = 1.133, c/b = 0.867 (X = 0.133)
+
+	# Yuan et al. (2021), A&A 654, id.A66
+	#   "The orbits of Triton and Nereid and the pole orientation of Neptune from
+	#   Voyager, Hubble Space Telescope, and Earth-based astrometry in 1847-2020"
+	#   https://www.aanda.org/articles/aa/full_html/2021/10/aa40739-21/aa40739-21.html
+	#   https://scixplorer.org/abs/2021A%26A...654A..66Y/abstract
 	OrbitFrame
 	{
-		EclipticJ2000	{ Center "Sol/Neptune" }
+		TwoVector
+		{
+			Center	"Sol/Neptune"
+			Primary
+			{
+				# Laplace plane ascending node
+				Axis	"x"
+				ConstantVector	{ Vector [ 0.9999308 -0.01176377 0 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+			Secondary
+			{
+				# Laplace plane pole
+				Axis	"z"
+				ConstantVector	{ Vector [ -0.00419044 -0.35619105 0.93440376 ] Frame { EquatorJ2000 { Center "Sol/Neptune" } } }
+			}
+		}
 	}
 	EllipticalOrbit
 	{
-		Epoch	2447763.5  # 1989 Aug 25
-		Period	359.396374
-		SemiMajorAxis	5506217.008
-		Eccentricity	0.753882
-		Inclination	5.055101
-		AscendingNode	319.892917
-		ArgOfPericenter	296.451886
-		MeanAnomaly	36.055860
+		Epoch	2451545.0  # 2000 Jan 01 12:00 TDB
+		Period	360.13357815
+		SemiMajorAxis	5513782
+		Eccentricity	0.75066658
+		Inclination	7.10838
+		AscendingNode	335.53957
+		LongOfPericenter	256.66455
+		MeanLongitude	113.36741
 	}
+
 	BodyFrame	{ EclipticJ2000 {} }
 	UniformRotation
 	{
@@ -1903,7 +1946,13 @@ AltSurface "Limit of knowledge" "Sol/Neptune"
 		Inclination	58
 		AscendingNode	50
 	}
-	LunarLambert	0.5
-	GeomAlbedo	0.25
+
+	# Spherical albedo from Thomas et al. (1991), JGR 96, p. 19253-19259
+	#   "Voyager observations of Nereid"
+	#   https://agupubs.onlinelibrary.wiley.com/doi/10.1029/91JA01735
+	#   https://scixplorer.org/abs/1991JGR....9619253T/abstract
+	LunarLambert	1
+	GeomAlbedo	0.26  # 0.25-0.27
+	SphAlbedo	0.1
 	InfoURL	"https://en.wikipedia.org/wiki/Nereid_(moon)"
 }
